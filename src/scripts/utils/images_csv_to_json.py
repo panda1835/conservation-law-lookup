@@ -1,86 +1,59 @@
 #!/usr/bin/env python3
-"""
-Script to convert CSV file to JSON format similar to images.json
-with an additional 'source' field.
-"""
+"""Convert an image attribution CSV into the lookup's image index format."""
 
+import argparse
+from collections import defaultdict
 import csv
 import json
+from pathlib import Path
+import re
 import sys
+from urllib.parse import urlsplit
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from catalog import write_json  # noqa: E402
+
+COLUMNS = {"Tên khoa học", "URL ảnh", "Tác giả", "Nguồn"}
+
 
 def csv_to_json(csv_file_path, output_json_path=None):
-    """
-    Convert CSV file to JSON format with structure:
-    {
-        "Species Name": [
-            {
-                "image_url": "URL",
-                "attribute": "Attribution text",
-                "source": "Source text"
-            }
-        ]
-    }
-    
-    Args:
-        csv_file_path: Path to input CSV file
-        output_json_path: Path to output JSON file (optional)
-    """
-    # Dictionary to store the data
-    species_data = {}
-    
-    # Read CSV file
-    with open(csv_file_path, 'r', encoding='utf-8') as csvfile:
-        reader = csv.DictReader(csvfile)
-        
+    images = defaultdict(list)
+    with open(csv_file_path, encoding="utf-8-sig", newline="") as stream:
+        reader = csv.DictReader(stream)
+        missing = COLUMNS - set(reader.fieldnames or ())
+        if missing:
+            raise ValueError(f"Missing CSV fields: {', '.join(sorted(missing))}")
         for row in reader:
-            species_name = row['Tên khoa học'].strip()
-            image_url = row['URL ảnh'].strip()
-            author = row['Tác giả'].strip()
-            source = row['Nguồn'].strip()
-            
-            # Create the image data object
-            image_data = {
-                "image_url": image_url,
-                "attribute": author,
-                "source": source
+            name = re.sub(r"\s*\([^)]*\).*$", "", (row["Tên khoa học"] or "")).strip()
+            url = (row["URL ảnh"] or "").strip()
+            if not name and not url:
+                continue
+            parsed = urlsplit(url)
+            if not name or parsed.scheme not in {"https", "http"} or not parsed.hostname:
+                raise ValueError(f"CSV row {reader.line_num}: expected a name and an HTTP image URL")
+            image = {
+                "image_url": url,
+                "attribute": (row["Tác giả"] or "").strip(),
+                "source": (row["Nguồn"] or "").strip(),
             }
-            
-            # Add to species_data dictionary
-            if species_name in species_data:
-                # If species already exists, append to its list
-                species_data[species_name].append(image_data)
-            else:
-                # Create new entry with a list
-                species_data[species_name] = [image_data]
-    
-    # Convert to JSON
-    json_output = json.dumps(species_data, indent=4, ensure_ascii=False)
-    
-    # Output to file or stdout
+            if image not in images[name]:
+                images[name].append(image)
+    result = dict(images)
     if output_json_path:
-        with open(output_json_path, 'w', encoding='utf-8') as jsonfile:
-            jsonfile.write(json_output)
-        print(f"JSON file created successfully: {output_json_path}")
+        if Path(csv_file_path).resolve() == Path(output_json_path).resolve():
+            raise ValueError("input and output must be separate files")
+        write_json(output_json_path, result)
     else:
-        print(json_output)
-    
-    return species_data
+        print(json.dumps(result, indent=2, ensure_ascii=False))
+    return result
+
 
 if __name__ == "__main__":
-    # Get file paths from command line arguments
-    if len(sys.argv) < 2:
-        print("Usage: python csv_to_json.py <input_csv_file> [output_json_file]")
-        print("Example: python csv_to_json.py 'Rùa - Luật.csv' output.json")
-        sys.exit(1)
-    
-    input_csv = sys.argv[1]
-    output_json = sys.argv[2] if len(sys.argv) > 2 else None
-    
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("input", type=Path)
+    parser.add_argument("output", type=Path, nargs="?")
+    args = parser.parse_args()
     try:
-        csv_to_json(input_csv, output_json)
-    except FileNotFoundError:
-        print(f"Error: File '{input_csv}' not found.")
-        sys.exit(1)
-    except Exception as e:
-        print(f"Error: {e}")
-        sys.exit(1)
+        csv_to_json(args.input, args.output)
+    except (ValueError, OSError) as error:
+        parser.exit(1, f"{error}\n")

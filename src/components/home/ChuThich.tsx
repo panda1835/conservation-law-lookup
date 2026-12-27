@@ -103,7 +103,9 @@ export default function ChuThich({ selectedDocuments = [] }: ChuThichProps) {
                   </a>
                 </div>
                 <p className="text-xs mb-2">{doc.name[locale]}</p>
-                {/* <p className="text-xs">{doc.description[locale]}</p> */}
+                {doc.description?.[locale] && (
+                  <p className="mb-2 text-xs">{doc.description[locale]}</p>
+                )}
               </div>
             ))}
           </div>

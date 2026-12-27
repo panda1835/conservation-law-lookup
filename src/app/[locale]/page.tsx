@@ -8,6 +8,7 @@ import { SpeciesTable } from "@/components/species/SpeciesTable";
 import ChuThich from "@/components/home/ChuThich";
 import { useSpeciesData } from "@/hooks/useSpeciesData";
 import { useCSVExport } from "@/hooks/useCSVExport";
+import { documentsById, type Language } from "@/data/legalDocuments";
 import type { TaxonomicDetails } from "@/types/species";
 
 export default function Home() {
@@ -15,8 +16,9 @@ export default function Home() {
   const locale = useLocale();
   const [selectedDocuments, setSelectedDocuments] = useState<string[]>([
     "vnredlist",
-    "tt27",
+    "tt85",
   ]);
+  const cites = documentsById.get("cites");
   const [searchTerm, setSearchTerm] = useState("");
   const [showTaxonomicDetails, setShowTaxonomicDetails] =
     useState<TaxonomicDetails>({
@@ -28,18 +30,16 @@ export default function Home() {
     });
 
   // Use custom hooks for data processing
-  const { filteredData, documentLawCategories } = useSpeciesData({
+  const { filteredData } = useSpeciesData({
     selectedDocuments,
     searchTerm,
-    locale,
   });
 
   // Use custom hook for CSV export
   const { exportToCSV } = useCSVExport({
     filteredData,
     selectedDocuments,
-    documentLawCategories,
-    showTaxonomicDetails,
+      showTaxonomicDetails,
     locale,
     t,
   });
@@ -66,11 +66,19 @@ export default function Home() {
         t={t}
       />
 
+      {selectedDocuments.includes("cites") && cites && (
+        <p className="mb-3 text-sm text-muted-foreground">
+          {cites.description?.[locale as Language]}{" "}
+          <a className="underline" href={cites.url}>
+            {t("legalDocuments.openOfficialDocument")}
+          </a>
+        </p>
+      )}
+
       {/* Data Table */}
       <SpeciesTable
         filteredData={filteredData}
         selectedDocuments={selectedDocuments}
-        documentLawCategories={documentLawCategories}
         showTaxonomicDetails={showTaxonomicDetails}
         searchTerm={searchTerm}
         locale={locale}

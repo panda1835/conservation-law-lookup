@@ -2,7 +2,7 @@
 
 import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
-import { LEGAL_DOCUMENTS } from "@/data/legalDocuments";
+import { LEGAL_DOCUMENTS, type Language } from "@/data/legalDocuments";
 import type { TranslationFunction } from "@/types/species";
 
 interface DocumentSelectorProps {
@@ -34,9 +34,13 @@ export const DocumentSelector = ({
           />
           <Label
             htmlFor={doc.id}
-            className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+            className="text-sm font-medium leading-snug peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
           >
-            {doc.name[locale as "vi" | "en"].split(":")[0]} ({doc.data.length}{" "}
+            {doc.speciesGroup
+              ? `${doc.shortName[locale as Language]} · ${doc.speciesGroup[locale as Language]}`
+              : doc.name[locale as Language].split(":")[0]} ({doc.kind === "treaty"
+              ? new Set(doc.listings.map((listing) => listing.taxonId)).size
+              : doc.listings.length}{" "}
             {t("results.species")})
           </Label>
         </div>

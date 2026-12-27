@@ -1,283 +1,153 @@
 #!/usr/bin/env python3
-"""
-Fetch Vietnam Red List conservation status data for species.
+"""Refresh cataloged Vietnam Red List assessments from species pages."""
 
-This script fetches conservation status ("Phân hạng bảo tồn") from the Vietnamese Red List
-website (vnredlist.vast.vn) for species listed in the project's JSON data files.
-
-Output format matches the structure of other conservation law files in src/lib/
-"""
-
-import json
-import os
+import argparse
+from collections import defaultdict
+import csv
+from pathlib import Path
 import re
 import sys
 import time
-from typing import Dict, List, Optional, Set
-from urllib.parse import quote
+from urllib.parse import urlsplit
 
-import requests
 from bs4 import BeautifulSoup
+import requests
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from catalog import (  # noqa: E402
+    LIB_DIR,
+    assessment_listing,
+    assessment_targets,
+    read_json,
+    scientific_key,
+    source_registry,
+    taxon_catalog,
+    update_assessments,
+    validate_listings,
+    write_json,
+)
+from fetching import retrying_session  # noqa: E402
 
 BASE_URL = "http://vnredlist.vast.vn"
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
-}
-
-# Cache to avoid duplicate requests
-species_cache: Dict[str, Optional[str]] = {}
+STATUS = re.compile(r"\b(?:EX|EW|CR|EN|VU|NT|LC|DD|NE|NA|RE)\b")
+HEADINGS = {"phân hạng bảo tồn", "phân hạng"}
 
 
-def normalize_scientific_name(name: str) -> str:
-    """Normalize scientific name for URL construction."""
-    # Remove author names and years (e.g., "Linnaeus, 1758")
-    name = re.sub(r'\s+[A-Z][a-z]+.*\d{4}.*$', '', name)
-    # Remove subspecies indicators and extra info
-    name = re.sub(r'\s+(var\.|subsp\.|f\.).*$', '', name)
-    # Clean up extra whitespace
-    name = ' '.join(name.split())
-    return name.strip()
+def scientific_name_to_url_slug(scientific_name):
+    parts = scientific_key(scientific_name)
+    return "-".join(parts).lower() if parts else ""
 
 
-def scientific_name_to_url_slug(scientific_name: str) -> str:
-    """Convert scientific name to URL slug format."""
-    normalized = normalize_scientific_name(scientific_name)
-    # Convert to lowercase and replace spaces with hyphens
-    slug = normalized.lower().replace(' ', '-')
-    return slug
-
-
-def fetch_conservation_status(scientific_name: str) -> Optional[str]:
-    """
-    Fetch conservation status for a species from Vietnam Red List website.
-    
-    Args:
-        scientific_name: Scientific name of the species
-        
-    Returns:
-        Conservation status code (e.g., "CR", "EN", "VU", "NT", "LC") or None if not found
-    """
-    # Check cache first
-    if scientific_name in species_cache:
-        return species_cache[scientific_name]
-    
-    try:
-        slug = scientific_name_to_url_slug(scientific_name)
-        url = f"{BASE_URL}/{slug}/"
-        
-        print(f"  Fetching: {url}")
-        response = requests.get(url, headers=HEADERS, timeout=30)
-        
-        # If not found, try without the species epithet (for some edge cases)
-        if response.status_code == 404:
-            # Try with just genus
-            parts = scientific_name.split()
-            if len(parts) > 1:
-                genus_slug = parts[0].lower()
-                url = f"{BASE_URL}/{genus_slug}-{parts[1].lower()}/"
-                print(f"  Retry: {url}")
-                response = requests.get(url, headers=HEADERS, timeout=30)
-        
-        if response.status_code == 200:
-            soup = BeautifulSoup(response.content, 'html.parser')
-            
-            # Look for the conservation status section
-            # The structure is: <h3>Phân hạng bảo tồn</h3> followed by <p>STATUS</p>
-            headings = soup.find_all(['h3', 'h4'])
-            for heading in headings:
-                if 'Phân hạng bảo tồn' in heading.get_text():
-                    # Get the next sibling element
-                    next_elem = heading.find_next_sibling(['p', 'div'])
-                    if next_elem:
-                        status_text = next_elem.get_text().strip()
-                        # Extract status code (CR, EN, VU, NT, LC, DD, etc.)
-                        status_match = re.search(r'\b(CR|EN|VU|NT|LC|DD|EW|EX|NE)\b', status_text)
-                        if status_match:
-                            status = status_match.group(1)
-                            species_cache[scientific_name] = status
-                            print(f"    ✓ Found: {status}")
-                            return status
-            
-            # Alternative: Look in the assessment information section
-            assessment_section = soup.find('h2', string=re.compile(r'Thông tin đánh giá'))
-            if assessment_section:
-                # Look for "Phân hạng" subsection
-                section_content = assessment_section.find_next('div')
-                if section_content:
-                    status_text = section_content.get_text()
-                    status_match = re.search(r'Phân hạng[:\s]+([A-Z]{1,2})', status_text)
-                    if status_match:
-                        status = status_match.group(1)
-                        species_cache[scientific_name] = status
-                        print(f"    ✓ Found: {status}")
-                        return status
-            
-            print(f"    ✗ No status found on page")
-        else:
-            print(f"    ✗ HTTP {response.status_code}")
-            
-    except requests.exceptions.RequestException as e:
-        print(f"    ✗ Error: {e}")
-    except Exception as e:
-        print(f"    ✗ Unexpected error: {e}")
-    
-    species_cache[scientific_name] = None
+def extract_status(soup):
+    for heading in soup.find_all(["h2", "h3", "h4", "h5", "strong"]):
+        text = heading.get_text(" ", strip=True).casefold().rstrip(":")
+        if text not in HEADINGS:
+            continue
+        sibling = heading.find_next_sibling(["p", "div", "span"])
+        if sibling is None and heading.parent.name == "p":
+            sibling = heading.parent.find_next_sibling(["p", "div"])
+        if sibling:
+            match = STATUS.search(sibling.get_text(" ", strip=True))
+            if match:
+                return match.group()
     return None
 
 
-def load_species_from_json_files(lib_dir: str) -> List[Dict]:
-    """
-    Load all unique species from JSON files in the lib directory.
-    
-    Args:
-        lib_dir: Path to the lib directory containing JSON files
-        
-    Returns:
-        List of unique species with their scientific names and taxonomic info
-    """
-    species_set: Set[str] = set()
-    species_list: List[Dict] = []
-    
-    json_files = [
-        'nd06_2019.json',
-        'nd160_2013.json',
-        'nd64_2019.json',
-        'nd84_2021.json',
-        'tt27_2025.json',
-        'iucn_status.json'
-    ]
-    
-    for json_file in json_files:
-        file_path = os.path.join(lib_dir, json_file)
-        if not os.path.exists(file_path):
-            print(f"Warning: {json_file} not found, skipping...")
-            continue
-            
-        try:
-            with open(file_path, 'r', encoding='utf-8') as f:
-                data = json.load(f)
-                
-            for entry in data:
-                sci_name = entry.get('scientific_name', {}).get('value', '').strip()
-                if sci_name and sci_name not in species_set:
-                    species_set.add(sci_name)
-                    
-                    # Extract taxonomic information
-                    species_info = {
-                        'scientific_name': {
-                            'value': sci_name,
-                            'note': entry.get('scientific_name', {}).get('note', '')
-                        },
-                        'common_name': entry.get('common_name', {
-                            'value': '',
-                            'note': ''
-                        }),
-                        'kingdom_latin': entry.get('kingdom_latin', ''),
-                        'kingdom_vi': entry.get('kingdom_vi', ''),
-                        'phylum_latin': entry.get('phylum_latin', ''),
-                        'phylum_vi': entry.get('phylum_vi', ''),
-                        'class_latin': entry.get('class_latin', ''),
-                        'class_vi': entry.get('class_vi', ''),
-                        'order_latin': entry.get('order_latin', ''),
-                        'order_vi': entry.get('order_vi', ''),
-                        'family_latin': entry.get('family_latin', ''),
-                        'family_vi': entry.get('family_vi', ''),
-                        'note': entry.get('note', ''),
-                    }
-                    species_list.append(species_info)
-                    
-        except json.JSONDecodeError as e:
-            print(f"Error reading {json_file}: {e}")
-        except Exception as e:
-            print(f"Error processing {json_file}: {e}")
-    
-    return species_list
+def read_link_index(path):
+    pages = defaultdict(list)
+    if path is None:
+        return pages
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        reader = csv.DictReader(stream)
+        if not {"scientific_name", "url"} <= set(reader.fieldnames or ()):
+            raise ValueError(f"Missing scientific_name or url column in {path}")
+        for row in reader:
+            key = scientific_key(row["scientific_name"])
+            uri = urlsplit(row["url"])
+            if key and uri.scheme in {"https", "http"} and uri.hostname == "vnredlist.vast.vn":
+                if row["url"] not in pages[key]:
+                    pages[key].append(row["url"])
+    return pages
 
 
-def create_vnredlist_json(species_list: List[Dict], output_path: str, delay: float = 1.0):
-    """
-    Fetch conservation status for all species and create output JSON file.
-    
-    Args:
-        species_list: List of species to fetch data for
-        output_path: Path to save the output JSON file
-        delay: Delay in seconds between requests to avoid overwhelming the server
-    """
-    results = []
-    total = len(species_list)
-    
-    print(f"\nFetching Vietnam Red List status for {total} species...\n")
-    
-    for idx, species in enumerate(species_list, 1):
-        sci_name = species['scientific_name']['value']
-        print(f"[{idx}/{total}] {sci_name}")
-        
-        status = fetch_conservation_status(sci_name)
-        
-        if status:
-            species_entry = species.copy()
-            species_entry['laws'] = [
-                {
-                    'name': {
-                        'vi': 'Danh lục Đỏ Việt Nam',
-                        'en': 'Vietnam Red List'
-                    },
-                    'value': status,
-                    'note': f"{BASE_URL}/{scientific_name_to_url_slug(sci_name)}/"
-                }
-            ]
-            results.append(species_entry)
-        
-        # Be polite to the server
-        if idx < total:
-            time.sleep(delay)
-    
-    # Save results
-    print(f"\n\nSaving {len(results)} entries to {output_path}...")
-    with open(output_path, 'w', encoding='utf-8') as f:
-        json.dump(results, f, ensure_ascii=False, indent=2)
-    
-    print(f"✓ Done! Found status for {len(results)} out of {total} species.")
-    print(f"\nSummary:")
-    print(f"  - Total species checked: {total}")
-    print(f"  - Species with status: {len(results)}")
-    print(f"  - Species without status: {total - len(results)}")
+def fetch_conservation_status(session, name, indexed_url=None):
+    slug = scientific_name_to_url_slug(" ".join(name))
+    if not slug:
+        return None
+    url = indexed_url or f"{BASE_URL}/{slug}/"
+    response = session.get(url, timeout=(10, 40))
+    if response.status_code == 404:
+        return None
+    response.raise_for_status()
+    if urlsplit(response.url).hostname != "vnredlist.vast.vn":
+        return None
+    soup = BeautifulSoup(response.content, "html.parser")
+    title = soup.find("h1")
+    if title is None or scientific_key(title.get_text(" ", strip=True)) != name:
+        return None
+    code = extract_status(soup)
+    return (code, response.url) if code else None
 
 
-def main():
-    """Main entry point."""
-    # Determine paths
-    script_dir = os.path.dirname(os.path.abspath(__file__))
-    project_root = os.path.dirname(script_dir)
-    lib_dir = os.path.join(project_root, 'lib')
-    output_path = os.path.join(lib_dir, 'vnredlist_status.json')
-    
-    print("Vietnam Red List Status Fetcher")
-    print("=" * 50)
-    print(f"Library directory: {lib_dir}")
-    print(f"Output file: {output_path}")
-    
-    # Check if requests and beautifulsoup4 are available
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--links", type=Path, help="Species link CSV from the discovery notebook")
+    parser.add_argument("--output", type=Path, help="Write a preview instead of updating the app")
+    parser.add_argument("--dry-run", action="store_true", help="Show planned lookups without network access")
+    parser.add_argument("--limit", type=int)
+    parser.add_argument("--delay", type=float, default=1.5)
+    args = parser.parse_args(argv)
+    if args.delay < 0 or (args.limit is not None and args.limit < 1):
+        parser.error("--delay must be nonnegative and --limit must be positive")
+
+    source = source_registry()["vnredlist"]
+    taxa = taxon_catalog()
+    path = LIB_DIR / source["listingFile"]
+    validate_listings(read_json(path), source, taxa)
+    urls = read_link_index(args.links)
+    targets = assessment_targets(taxa, exclude_source="vnredlist")[:args.limit]
+    if args.dry_run:
+        print(f"{len(targets)} taxa eligible for Vietnam Red List lookup")
+        return
+
+    updates = {}
+    cached = {}
+    request_count = 0
+    with retrying_session() as session:
+        for number, (taxon_id, names) in enumerate(targets, 1):
+            print(f"[{number}/{len(targets)}] {' '.join(names[0])}", flush=True)
+            for name in names:
+                if name not in cached:
+                    matches = {}
+                    for page in urls.get(name) or [None]:
+                        if request_count:
+                            time.sleep(args.delay)
+                        request_count += 1
+                        result = fetch_conservation_status(session, name, page)
+                        if result:
+                            code, url = result
+                            matches.setdefault(code, url)
+                    if len(matches) > 1:
+                        print(f"Conflicting page statuses for {' '.join(name)}. Retained existing data.")
+                    cached[name] = next(iter(matches.items())) if len(matches) == 1 else None
+                match = cached[name]
+                if match:
+                    code, url = match
+                    updates[taxon_id] = assessment_listing(taxon_id, code, url)
+                    break
+
+    if not updates:
+        print("No assessments matched. The output file was left untouched.")
+        return
+    rows = update_assessments(read_json(path), updates)
+    validate_listings(rows, source, taxa)
+    output = args.output or path
+    write_json(output, rows)
+    print(f"Wrote {len(rows)} listings to {output} ({len(updates)} refreshed).")
+
+
+if __name__ == "__main__":
     try:
-        import requests
-        from bs4 import BeautifulSoup
-    except ImportError as e:
-        print("\n✗ Error: Required packages not installed.")
-        print("  Please install them with:")
-        print("  pip install requests beautifulsoup4")
-        sys.exit(1)
-    
-    # Load species from existing JSON files
-    species_list = load_species_from_json_files(lib_dir)
-    
-    if not species_list:
-        print("\n✗ No species found in JSON files.")
-        sys.exit(1)
-    
-    # Fetch data and create output file
-    create_vnredlist_json(species_list, output_path, delay=1.5)
-
-
-if __name__ == '__main__':
-    main()
+        main()
+    except (ValueError, OSError, requests.RequestException) as error:
+        raise SystemExit(f"Vietnam Red List update failed. Existing data retained. {error}") from None

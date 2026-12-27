@@ -42,7 +42,6 @@ import { SpeciesTableBody } from "./table-parts/SpeciesTableBody";
 interface SpeciesTableProps {
   filteredData: ExtendedSpecies[];
   selectedDocuments: string[];
-  documentLawCategories: Record<string, string[]>;
   showTaxonomicDetails: TaxonomicDetails;
   searchTerm: string;
   locale: string;
@@ -53,7 +52,6 @@ interface SpeciesTableProps {
 export const SpeciesTable = ({
   filteredData,
   selectedDocuments,
-  documentLawCategories,
   showTaxonomicDetails,
   searchTerm,
   locale,
@@ -83,7 +81,6 @@ export const SpeciesTable = ({
     cols.push(
       ...createLegalDocumentColumns(
         selectedDocuments,
-        documentLawCategories,
         locale,
         t
       )
@@ -93,7 +90,6 @@ export const SpeciesTable = ({
   }, [
     selectedDocuments,
     showTaxonomicDetails,
-    documentLawCategories,
     locale,
     t,
   ]);

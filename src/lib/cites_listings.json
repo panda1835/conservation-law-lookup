@@ -1,0 +1,5426 @@
+[
+  {
+    "id": "sp_aceros-nipalensis:527:1:I",
+    "taxonId": "sp_aceros-nipalensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_aceros-undulatus:526:1:II",
+    "taxonId": "sp_aceros-undulatus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Aceros spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-aculeus:1532:1:II",
+    "taxonId": "sp_acropora-aculeus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-acuminata:1532:1:II",
+    "taxonId": "sp_acropora-acuminata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-anthocercis:1532:1:II",
+    "taxonId": "sp_acropora-anthocercis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-aspera:1532:1:II",
+    "taxonId": "sp_acropora-aspera",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-austera:1532:1:II",
+    "taxonId": "sp_acropora-austera",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-awi:1532:1:II",
+    "taxonId": "sp_acropora-awi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-cerealis:1532:1:II",
+    "taxonId": "sp_acropora-cerealis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-dendrum:1532:1:II",
+    "taxonId": "sp_acropora-dendrum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-divaricata:1532:1:II",
+    "taxonId": "sp_acropora-divaricata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-donei:1532:1:II",
+    "taxonId": "sp_acropora-donei",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-florida:1532:1:II",
+    "taxonId": "sp_acropora-florida",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-formosa:1532:1:II",
+    "taxonId": "sp_acropora-formosa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-globiceps:1532:1:II",
+    "taxonId": "sp_acropora-globiceps",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-horrida:1532:1:II",
+    "taxonId": "sp_acropora-horrida",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-hyacinthus:1532:1:II",
+    "taxonId": "sp_acropora-hyacinthus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-jacquelineae:1532:1:II",
+    "taxonId": "sp_acropora-jacquelineae",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-listeri:1532:1:II",
+    "taxonId": "sp_acropora-listeri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-microclados:1532:1:II",
+    "taxonId": "sp_acropora-microclados",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-millepora:1532:1:II",
+    "taxonId": "sp_acropora-millepora",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-nana:1532:1:II",
+    "taxonId": "sp_acropora-nana",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-nobilis:1532:1:II",
+    "taxonId": "sp_acropora-nobilis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-paniculata:1532:1:II",
+    "taxonId": "sp_acropora-paniculata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-polystoma:1532:1:II",
+    "taxonId": "sp_acropora-polystoma",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-tenella:1532:1:II",
+    "taxonId": "sp_acropora-tenella",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-tenuis:1532:1:II",
+    "taxonId": "sp_acropora-tenuis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-teres:1532:1:II",
+    "taxonId": "sp_acropora-teres",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-vaughani:1532:1:II",
+    "taxonId": "sp_acropora-vaughani",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-verweyi:1532:1:II",
+    "taxonId": "sp_acropora-verweyi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_acropora-willisae:1532:1:II",
+    "taxonId": "sp_acropora-willisae",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_alopias-pelagicus:1317:1:II",
+    "taxonId": "sp_alopias-pelagicus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Alopias spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_alopias-spp:1317:1:II",
+    "taxonId": "sp_alopias-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_alopias-superciliosus:1317:1:II",
+    "taxonId": "sp_alopias-superciliosus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Alopias spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_alveopora-allingi:1532:1:II",
+    "taxonId": "sp_alveopora-allingi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_alveopora-marionensis:1532:1:II",
+    "taxonId": "sp_alveopora-marionensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_alveopora-spongiosa:1532:1:II",
+    "taxonId": "sp_alveopora-spongiosa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_alveopora-verrilliana:1532:1:II",
+    "taxonId": "sp_alveopora-verrilliana",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-acalcaratus:1751:1:II",
+    "taxonId": "sp_anoectochilus-acalcaratus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-albolineatus:1751:1:II",
+    "taxonId": "sp_anoectochilus-albolineatus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-brevilabris:1751:1:II",
+    "taxonId": "sp_anoectochilus-brevilabris",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-calcareus:1751:1:II",
+    "taxonId": "sp_anoectochilus-calcareus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-lylei:1751:1:II",
+    "taxonId": "sp_anoectochilus-lylei",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-papillosus:1751:1:II",
+    "taxonId": "sp_anoectochilus-papillosus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-roxburghii:1751:1:II",
+    "taxonId": "sp_anoectochilus-roxburghii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-setaceus:1751:1:II",
+    "taxonId": "sp_anoectochilus-setaceus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-tridentatus:1751:1:II",
+    "taxonId": "sp_anoectochilus-tridentatus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_anorrhinus-austeni:528:1:II",
+    "taxonId": "sp_anorrhinus-austeni",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Anorrhinus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_anorrhinus-tickelli:528:1:II",
+    "taxonId": "sp_anorrhinus-tickelli",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Anorrhinus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_anoxypristis-cuspidata:1352:1:I",
+    "taxonId": "sp_anoxypristis-cuspidata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "PRISTIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_anthracoceros-albirostris:529:1:II",
+    "taxonId": "sp_anthracoceros-albirostris",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Anthracoceros spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_aonyx-cinereus:181:1:I",
+    "taxonId": "sp_aonyx-cinereus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_aphyllorchis-caudata:1751:1:II",
+    "taxonId": "sp_aphyllorchis-caudata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_aquila-heliaca:546:1:I",
+    "taxonId": "sp_aquila-heliaca",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_aquilaria-banaense:1822:1:II",
+    "taxonId": "sp_aquilaria-banaense",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Aquilaria spp.",
+        "condition": "#14"
+      }
+    ]
+  },
+  {
+    "id": "sp_aquilaria-crassna:1822:1:II",
+    "taxonId": "sp_aquilaria-crassna",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Aquilaria spp.",
+        "condition": "#14"
+      }
+    ]
+  },
+  {
+    "id": "sp_aquilaria-rugosa:1822:1:II",
+    "taxonId": "sp_aquilaria-rugosa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Aquilaria spp.",
+        "condition": "#14"
+      }
+    ]
+  },
+  {
+    "id": "sp_arctictis-binturong:223:1:III",
+    "taxonId": "sp_arctictis-binturong",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "III",
+        "condition": "(India)"
+      }
+    ]
+  },
+  {
+    "id": "sp_asarcornis-scutulata:476:1:I",
+    "taxonId": "sp_asarcornis-scutulata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_asio-flammeus:834:1:II",
+    "taxonId": "sp_asio-flammeus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_athene-brama:834:1:II",
+    "taxonId": "sp_athene-brama",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_axis-porcinus:78:1:III",
+    "taxonId": "sp_axis-porcinus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "III",
+        "condition": "(Except the subspecies included in Appendix I) (Pakistan)"
+      }
+    ]
+  },
+  {
+    "id": "sp_axis-porcinus-annamiticus:79:1:I",
+    "taxonId": "sp_axis-porcinus-annamiticus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_batagur-affinis:1130:1:I",
+    "taxonId": "sp_batagur-affinis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_bos-gaurus:11:1:I",
+    "taxonId": "sp_bos-gaurus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "condition": "{Excludes the domesticated form, which is referenced as Bos frontalis, and is not subject to the provisions of the Convention}"
+      }
+    ]
+  },
+  {
+    "id": "sp_bos-sauveli:13:1:I",
+    "taxonId": "sp_bos-sauveli",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_brachypeza-semiteretifolia:1751:1:II",
+    "taxonId": "sp_brachypeza-semiteretifolia",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_bubalus-arnee:15:1:III",
+    "taxonId": "sp_bubalus-arnee",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "III",
+        "condition": "{Excludes the domesticated form, which is referenced as Bubalus bubalis and is not subject to the provisions of the Convention} (Nepal)"
+      }
+    ]
+  },
+  {
+    "id": "sp_bubo-nipalensis:834:1:II",
+    "taxonId": "sp_bubo-nipalensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_buceros-bicornis:532:1:I",
+    "taxonId": "sp_buceros-bicornis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_bulbophyllum-astelidum:1751:1:II",
+    "taxonId": "sp_bulbophyllum-astelidum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_bulbophyllum-atrosanguineum:1751:1:II",
+    "taxonId": "sp_bulbophyllum-atrosanguineum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_bulbophyllum-averyanovii:1751:1:II",
+    "taxonId": "sp_bulbophyllum-averyanovii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_bulbophyllum-hiepii:1751:1:II",
+    "taxonId": "sp_bulbophyllum-hiepii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_bulbophyllum-longibrachiatum:1751:1:II",
+    "taxonId": "sp_bulbophyllum-longibrachiatum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_bulbophyllum-ngoclinhensis:1751:1:II",
+    "taxonId": "sp_bulbophyllum-ngoclinhensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_bulbophyllum-pallidulum:1751:1:II",
+    "taxonId": "sp_bulbophyllum-pallidulum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_bulbophyllum-tixieri:1751:1:II",
+    "taxonId": "sp_bulbophyllum-tixieri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_caloenas-nicobarica:519:1:I",
+    "taxonId": "sp_caloenas-nicobarica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_canis-aureus:117:1:III",
+    "taxonId": "sp_canis-aureus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "III",
+        "condition": "(India)"
+      }
+    ]
+  },
+  {
+    "id": "sp_capricornis-milneedwardsii:25:1:I",
+    "taxonId": "sp_capricornis-milneedwardsii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_carcharhinus-amblyrhynchoides:1308:1:II",
+    "taxonId": "sp_carcharhinus-amblyrhynchoides",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CARCHARHINIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_carcharhinus-amblyrhynchos:1308:1:II",
+    "taxonId": "sp_carcharhinus-amblyrhynchos",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CARCHARHINIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_carcharhinus-brevipinna:1308:1:II",
+    "taxonId": "sp_carcharhinus-brevipinna",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CARCHARHINIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_carcharhinus-falciformis:1308:1:II",
+    "taxonId": "sp_carcharhinus-falciformis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CARCHARHINIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_carcharhinus-longimanus:1309:1:I",
+    "taxonId": "sp_carcharhinus-longimanus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_carcharhinus-melanopterus:1308:1:II",
+    "taxonId": "sp_carcharhinus-melanopterus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CARCHARHINIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_carcharodon-carcharias:1321:1:II",
+    "taxonId": "sp_carcharodon-carcharias",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_caretta-caretta:1106:1:I",
+    "taxonId": "sp_caretta-caretta",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "CHELONIIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_catalaphyllia-jardinei:1532:1:II",
+    "taxonId": "sp_catalaphyllia-jardinei",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_catopuma-temminckii:142:1:I",
+    "taxonId": "sp_catopuma-temminckii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_caulastrea-tumida:1532:1:II",
+    "taxonId": "sp_caulastrea-tumida",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_cheilinus-undulatus:1383:1:II",
+    "taxonId": "sp_cheilinus-undulatus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_cheirostylis-bipunctata:1751:1:II",
+    "taxonId": "sp_cheirostylis-bipunctata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cheirostylis-serpens:1751:1:II",
+    "taxonId": "sp_cheirostylis-serpens",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_chelonia-mydas:1106:1:I",
+    "taxonId": "sp_chelonia-mydas",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "CHELONIIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_cibotium-barometz:1651:1:II",
+    "taxonId": "sp_cibotium-barometz",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "#4"
+      }
+    ]
+  },
+  {
+    "id": "sp_ciconia-nigra:506:1:II",
+    "taxonId": "sp_ciconia-nigra",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_cleisostoma-equestre:1751:1:II",
+    "taxonId": "sp_cleisostoma-equestre",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cnemaspis-psychedelica:941:1:I",
+    "taxonId": "sp_cnemaspis-psychedelica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_coelogyne-eberhardtii:1751:1:II",
+    "taxonId": "sp_coelogyne-eberhardtii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_coelogyne-filipeda:1751:1:II",
+    "taxonId": "sp_coelogyne-filipeda",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_coelogyne-speciosa:1751:1:II",
+    "taxonId": "sp_coelogyne-speciosa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_copsychus-malabaricus:692:1:II",
+    "taxonId": "sp_copsychus-malabaricus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_crepidium-tixieri:1751:1:II",
+    "taxonId": "sp_crepidium-tixieri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_crocodylus-porosus:866:1:I",
+    "taxonId": "sp_crocodylus-porosus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "condition": "(Except the populations of Australia, Indonesia, Malaysia A18, Papua New Guinea and the Philippines [population of the Palawan Islands] A19, which are included in Appendix II)"
+      }
+    ]
+  },
+  {
+    "id": "sp_crocodylus-siamensis:868:1:I",
+    "taxonId": "sp_crocodylus-siamensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuon-alpinus:122:1:II",
+    "taxonId": "sp_cuon-alpinus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-amboinensis:1136:1:II",
+    "taxonId": "sp_cuora-amboinensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Cuora spp.",
+        "condition": "A23 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-bourreti:1137:1:I",
+    "taxonId": "sp_cuora-bourreti",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-cyclornata:1136:1:II",
+    "taxonId": "sp_cuora-cyclornata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Cuora spp.",
+        "condition": "A23 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-galbinifrons:1138:1:I",
+    "taxonId": "sp_cuora-galbinifrons",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-mouhotii:1136:1:II",
+    "taxonId": "sp_cuora-mouhotii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Cuora spp.",
+        "condition": "A23 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-picturata:1139:1:I",
+    "taxonId": "sp_cuora-picturata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-trifasciata:1136:1:II",
+    "taxonId": "sp_cuora-trifasciata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Cuora spp.",
+        "condition": "A23 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cyathea-spp:1646:1:II",
+    "taxonId": "sp_cyathea-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "#4"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-aculeata:1648:1:II",
+    "taxonId": "sp_cycas-aculeata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-balansae:1648:1:II",
+    "taxonId": "sp_cycas-balansae",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-bifida:1648:1:II",
+    "taxonId": "sp_cycas-bifida",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-brachycantha:1648:1:II",
+    "taxonId": "sp_cycas-brachycantha",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-chevalieri:1648:1:II",
+    "taxonId": "sp_cycas-chevalieri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-clivicola:1648:1:II",
+    "taxonId": "sp_cycas-clivicola",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-collina:1648:1:II",
+    "taxonId": "sp_cycas-collina",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-condaoensis:1648:1:II",
+    "taxonId": "sp_cycas-condaoensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-dolichophylla:1648:1:II",
+    "taxonId": "sp_cycas-dolichophylla",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-edentata:1648:1:II",
+    "taxonId": "sp_cycas-edentata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-elongata:1648:1:II",
+    "taxonId": "sp_cycas-elongata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-ferruginea:1648:1:II",
+    "taxonId": "sp_cycas-ferruginea",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-fugax:1648:1:II",
+    "taxonId": "sp_cycas-fugax",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-hoabinhensis:1648:1:II",
+    "taxonId": "sp_cycas-hoabinhensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-inermis:1648:1:II",
+    "taxonId": "sp_cycas-inermis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-lindstromii:1648:1:II",
+    "taxonId": "sp_cycas-lindstromii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-micholitzii:1648:1:II",
+    "taxonId": "sp_cycas-micholitzii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-multipinnata:1648:1:II",
+    "taxonId": "sp_cycas-multipinnata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-pachypoda:1648:1:II",
+    "taxonId": "sp_cycas-pachypoda",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-pectinata:1648:1:II",
+    "taxonId": "sp_cycas-pectinata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-siamensis:1648:1:II",
+    "taxonId": "sp_cycas-siamensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-simplicipinna:1648:1:II",
+    "taxonId": "sp_cycas-simplicipinna",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-tropophylla:1648:1:II",
+    "taxonId": "sp_cycas-tropophylla",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CYCADACEAE spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cyclemys-atripons:1140:1:II",
+    "taxonId": "sp_cyclemys-atripons",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Cyclemys spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_cyclemys-dentata:1140:1:II",
+    "taxonId": "sp_cyclemys-dentata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Cyclemys spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_cyclemys-oldhami:1140:1:II",
+    "taxonId": "sp_cyclemys-oldhami",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Cyclemys spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_cyclemys-oldhamii:1140:1:II",
+    "taxonId": "sp_cyclemys-oldhamii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Cyclemys spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_cyclemys-pulchristriata:1140:1:II",
+    "taxonId": "sp_cyclemys-pulchristriata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Cyclemys spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_cylindrolobus-bidupensis:1751:1:II",
+    "taxonId": "sp_cylindrolobus-bidupensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cymbidium-insigne:1751:1:II",
+    "taxonId": "sp_cymbidium-insigne",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_cyphastrea-agassizi:1532:1:II",
+    "taxonId": "sp_cyphastrea-agassizi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_dalbergia-cochinchinensis:1694:1:II",
+    "taxonId": "sp_dalbergia-cochinchinensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Dalbergia spp.",
+        "condition": "#15 (Except for the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dalbergia-oliveri:1694:1:II",
+    "taxonId": "sp_dalbergia-oliveri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Dalbergia spp.",
+        "condition": "#15 (Except for the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dalbergia-rimosa:1694:1:II",
+    "taxonId": "sp_dalbergia-rimosa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Dalbergia spp.",
+        "condition": "#15 (Except for the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dalbergia-tonkinensis:1694:1:II",
+    "taxonId": "sp_dalbergia-tonkinensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Dalbergia spp.",
+        "condition": "#15 (Except for the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_deceptor-bidoupensis:1751:1:II",
+    "taxonId": "sp_deceptor-bidoupensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-amabile:1751:1:II",
+    "taxonId": "sp_dendrobium-amabile",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-aphyllum:1751:1:II",
+    "taxonId": "sp_dendrobium-aphyllum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-bellatulum:1751:1:II",
+    "taxonId": "sp_dendrobium-bellatulum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-bilobulatum:1751:1:II",
+    "taxonId": "sp_dendrobium-bilobulatum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-blaoense:1751:1:II",
+    "taxonId": "sp_dendrobium-blaoense",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-chrysotoxum:1751:1:II",
+    "taxonId": "sp_dendrobium-chrysotoxum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-crepidatum:1751:1:II",
+    "taxonId": "sp_dendrobium-crepidatum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-crystallinum:1751:1:II",
+    "taxonId": "sp_dendrobium-crystallinum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-devonianum:1751:1:II",
+    "taxonId": "sp_dendrobium-devonianum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-draconis:1751:1:II",
+    "taxonId": "sp_dendrobium-draconis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-farmeri:1751:1:II",
+    "taxonId": "sp_dendrobium-farmeri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-harveyanum:1751:1:II",
+    "taxonId": "sp_dendrobium-harveyanum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-henryi:1751:1:II",
+    "taxonId": "sp_dendrobium-henryi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-heterocarpum:1751:1:II",
+    "taxonId": "sp_dendrobium-heterocarpum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-khanhoaense:1751:1:II",
+    "taxonId": "sp_dendrobium-khanhoaense",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-kontumense:1751:1:II",
+    "taxonId": "sp_dendrobium-kontumense",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-longicornu:1751:1:II",
+    "taxonId": "sp_dendrobium-longicornu",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-macrostachyum:1751:1:II",
+    "taxonId": "sp_dendrobium-macrostachyum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-moniliforme:1751:1:II",
+    "taxonId": "sp_dendrobium-moniliforme",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-moschatum:1751:1:II",
+    "taxonId": "sp_dendrobium-moschatum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-multilineatum:1751:1:II",
+    "taxonId": "sp_dendrobium-multilineatum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-ochraceum:1751:1:II",
+    "taxonId": "sp_dendrobium-ochraceum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-palpebrae:1751:1:II",
+    "taxonId": "sp_dendrobium-palpebrae",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-parishii:1751:1:II",
+    "taxonId": "sp_dendrobium-parishii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-primulinum:1751:1:II",
+    "taxonId": "sp_dendrobium-primulinum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-trantuanii:1751:1:II",
+    "taxonId": "sp_dendrobium-trantuanii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-wardianum:1751:1:II",
+    "taxonId": "sp_dendrobium-wardianum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-wattii:1751:1:II",
+    "taxonId": "sp_dendrobium-wattii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrobium-williamsonii:1751:1:II",
+    "taxonId": "sp_dendrobium-williamsonii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dendrolirium-lanigerum:1751:1:II",
+    "taxonId": "sp_dendrolirium-lanigerum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_dermochelys-coriacea:1113:1:I",
+    "taxonId": "sp_dermochelys-coriacea",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_dugong-dugon:462:1:I",
+    "taxonId": "sp_dugong-dugon",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_echinopora-mammiformis:1532:1:II",
+    "taxonId": "sp_echinopora-mammiformis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_elephas-maximus:436:1:I",
+    "taxonId": "sp_elephas-maximus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_eretmochelys-imbricata:1106:1:I",
+    "taxonId": "sp_eretmochelys-imbricata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "CHELONIIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_eulophia-terrestris:1751:1:II",
+    "taxonId": "sp_eulophia-terrestris",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_euphyllia-ancora:1532:1:II",
+    "taxonId": "sp_euphyllia-ancora",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_euphyllia-cristata:1532:1:II",
+    "taxonId": "sp_euphyllia-cristata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_euphyllia-glabrescens:1532:1:II",
+    "taxonId": "sp_euphyllia-glabrescens",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_falco-amurensis:543:1:II",
+    "taxonId": "sp_falco-amurensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FALCONIFORMES spp.",
+        "condition": "(Except the species included in Appendices I and III and Caracara lutosa, Cathartes aura, Cathartes burrovianus, Cathartes melambrotus and Coragyps atratus which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_falco-columbarius:543:1:II",
+    "taxonId": "sp_falco-columbarius",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FALCONIFORMES spp.",
+        "condition": "(Except the species included in Appendices I and III and Caracara lutosa, Cathartes aura, Cathartes burrovianus, Cathartes melambrotus and Coragyps atratus which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_falco-jugger:559:1:I",
+    "taxonId": "sp_falco-jugger",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_falco-peregrinus:561:1:I",
+    "taxonId": "sp_falco-peregrinus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_falco-severus:543:1:II",
+    "taxonId": "sp_falco-severus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FALCONIFORMES spp.",
+        "condition": "(Except the species included in Appendices I and III and Caracara lutosa, Cathartes aura, Cathartes burrovianus, Cathartes melambrotus and Coragyps atratus which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_falco-subbuteo:543:1:II",
+    "taxonId": "sp_falco-subbuteo",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FALCONIFORMES spp.",
+        "condition": "(Except the species included in Appendices I and III and Caracara lutosa, Cathartes aura, Cathartes burrovianus, Cathartes melambrotus and Coragyps atratus which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_falco-tinnunculus:543:1:II",
+    "taxonId": "sp_falco-tinnunculus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FALCONIFORMES spp.",
+        "condition": "(Except the species included in Appendices I and III and Caracara lutosa, Cathartes aura, Cathartes burrovianus, Cathartes melambrotus and Coragyps atratus which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_falconiformes-spp:543:1:II",
+    "taxonId": "sp_falconiformes-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "(Except the species included in Appendices I and III and Caracara lutosa, Cathartes aura, Cathartes burrovianus, Cathartes melambrotus and Coragyps atratus which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_favites-micropentagona:1532:1:II",
+    "taxonId": "sp_favites-micropentagona",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_felis-chaus:139:1:II",
+    "taxonId": "sp_felis-chaus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FELIDAE spp.",
+        "condition": "A1 A5 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_fungia-fungites:1532:1:II",
+    "taxonId": "sp_fungia-fungites",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_galaxea-longisepta:1532:1:II",
+    "taxonId": "sp_galaxea-longisepta",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_garrulax-canorus:698:1:II",
+    "taxonId": "sp_garrulax-canorus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_gastrodia-theana:1751:1:II",
+    "taxonId": "sp_gastrodia-theana",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_gekko-gecko:944:1:II",
+    "taxonId": "sp_gekko-gecko",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_geoemyda-spengleri:1143:1:II",
+    "taxonId": "sp_geoemyda-spengleri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_glaucidium-brodiei:834:1:II",
+    "taxonId": "sp_glaucidium-brodiei",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_glaucidium-cuculoides:834:1:II",
+    "taxonId": "sp_glaucidium-cuculoides",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_glaucostegus-spp:1350:1:II",
+    "taxonId": "sp_glaucostegus-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "A25"
+      }
+    ]
+  },
+  {
+    "id": "sp_glaucostegus-thouin:1350:1:II",
+    "taxonId": "sp_glaucostegus-thouin",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Glaucostegus spp.",
+        "condition": "A25"
+      }
+    ]
+  },
+  {
+    "id": "sp_glaucostegus-typus:1350:1:II",
+    "taxonId": "sp_glaucostegus-typus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Glaucostegus spp.",
+        "condition": "A25"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniopora-columna:1532:1:II",
+    "taxonId": "sp_goniopora-columna",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniopora-lobata:1532:1:II",
+    "taxonId": "sp_goniopora-lobata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniopora-planulata:1532:1:II",
+    "taxonId": "sp_goniopora-planulata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniurosaurus-araneus:931:1:II",
+    "taxonId": "sp_goniurosaurus-araneus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Goniurosaurus spp.",
+        "condition": "(Except the species native to Japan)"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniurosaurus-catbaensis:931:1:II",
+    "taxonId": "sp_goniurosaurus-catbaensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Goniurosaurus spp.",
+        "condition": "(Except the species native to Japan)"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniurosaurus-huulienensis:931:1:II",
+    "taxonId": "sp_goniurosaurus-huulienensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Goniurosaurus spp.",
+        "condition": "(Except the species native to Japan)"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniurosaurus-lichtenfelderi:931:1:II",
+    "taxonId": "sp_goniurosaurus-lichtenfelderi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Goniurosaurus spp.",
+        "condition": "(Except the species native to Japan)"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniurosaurus-luii:931:1:II",
+    "taxonId": "sp_goniurosaurus-luii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Goniurosaurus spp.",
+        "condition": "(Except the species native to Japan)"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniurosaurus-spp:931:1:II",
+    "taxonId": "sp_goniurosaurus-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "(Except the species native to Japan)"
+      }
+    ]
+  },
+  {
+    "id": "sp_goodyera-rhombodoides:1751:1:II",
+    "taxonId": "sp_goodyera-rhombodoides",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_gracula-religiosa:731:1:II",
+    "taxonId": "sp_gracula-religiosa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_grus-antigone:619:1:II",
+    "taxonId": "sp_grus-antigone",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "GRUIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_habenaria-praetermissa:1751:1:II",
+    "taxonId": "sp_habenaria-praetermissa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_haliaeetus-albicilla:550:1:I",
+    "taxonId": "sp_haliaeetus-albicilla",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_helarctos-malayanus:216:1:I",
+    "taxonId": "sp_helarctos-malayanus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_heliofungia-actiniformis:1532:1:II",
+    "taxonId": "sp_heliofungia-actiniformis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_heliopora-coerulea:1530:1:II",
+    "taxonId": "sp_heliopora-coerulea",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "HELIOPORIDAE spp.",
+        "condition": "A26 {Includes only the species Heliopora coerulea}"
+      }
+    ]
+  },
+  {
+    "id": "sp_heosemys-annandalii:1145:1:II",
+    "taxonId": "sp_heosemys-annandalii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "A23"
+      }
+    ]
+  },
+  {
+    "id": "sp_heosemys-grandis:1147:1:II",
+    "taxonId": "sp_heosemys-grandis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_hippocampus-comes:1396:1:II",
+    "taxonId": "sp_hippocampus-comes",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Hippocampus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_hippocampus-histrix:1396:1:II",
+    "taxonId": "sp_hippocampus-histrix",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Hippocampus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_hippocampus-japonicus:1396:1:II",
+    "taxonId": "sp_hippocampus-japonicus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Hippocampus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_hippocampus-kelloggi:1396:1:II",
+    "taxonId": "sp_hippocampus-kelloggi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Hippocampus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_hippocampus-kuda:1396:1:II",
+    "taxonId": "sp_hippocampus-kuda",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Hippocampus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_hippocampus-mohnikei:1396:1:II",
+    "taxonId": "sp_hippocampus-mohnikei",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Hippocampus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_hippocampus-spinosissimus:1396:1:II",
+    "taxonId": "sp_hippocampus-spinosissimus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Hippocampus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_hippocampus-trimaculatus:1396:1:II",
+    "taxonId": "sp_hippocampus-trimaculatus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Hippocampus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_holothuria-fuscogilva:1412:1:II",
+    "taxonId": "sp_holothuria-fuscogilva",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_holothuria-nobilis:1414:1:II",
+    "taxonId": "sp_holothuria-nobilis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_houbaropsis-bengalensis:634:1:I",
+    "taxonId": "sp_houbaropsis-bengalensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_indotestudo-elongata:1188:1:II",
+    "taxonId": "sp_indotestudo-elongata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "TESTUDINIDAE spp.",
+        "condition": "A24 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_isopora-cuneata:1532:1:II",
+    "taxonId": "sp_isopora-cuneata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_isurus-oxyrinchus:1322:1:II",
+    "taxonId": "sp_isurus-oxyrinchus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_isurus-paucus:1323:1:II",
+    "taxonId": "sp_isurus-paucus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_ketupa-flavipes:834:1:II",
+    "taxonId": "sp_ketupa-flavipes",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_ketupa-ketupu:834:1:II",
+    "taxonId": "sp_ketupa-ketupu",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_ketupa-zeylonensis:834:1:II",
+    "taxonId": "sp_ketupa-zeylonensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_lamna-nasus:1324:1:II",
+    "taxonId": "sp_lamna-nasus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_lecanorchis-vietnamica:1751:1:II",
+    "taxonId": "sp_lecanorchis-vietnamica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_leiothrix-argentauris:701:1:II",
+    "taxonId": "sp_leiothrix-argentauris",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_leiothrix-lutea:702:1:II",
+    "taxonId": "sp_leiothrix-lutea",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_lepidochelys-olivacea:1106:1:I",
+    "taxonId": "sp_lepidochelys-olivacea",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "CHELONIIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_leptoria-irregularis:1532:1:II",
+    "taxonId": "sp_leptoria-irregularis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_leptoseris-yabei:1532:1:II",
+    "taxonId": "sp_leptoseris-yabei",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_liparis-conopea:1751:1:II",
+    "taxonId": "sp_liparis-conopea",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_liparis-emarginata:1751:1:II",
+    "taxonId": "sp_liparis-emarginata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_liparis-sootenzanensis:1751:1:II",
+    "taxonId": "sp_liparis-sootenzanensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_liparis-sparsiflora:1751:1:II",
+    "taxonId": "sp_liparis-sparsiflora",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_lobophyllia-pachysepta:1532:1:II",
+    "taxonId": "sp_lobophyllia-pachysepta",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_lophura-edwardsi:593:1:I",
+    "taxonId": "sp_lophura-edwardsi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_loriculus-vernalis:767:1:II",
+    "taxonId": "sp_loriculus-vernalis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PSITTACIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Agapornis roseicollis, Melopsittacus undulatus, Nymphicus hollandicus and Psittacula krameri which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_lutra-lutra:186:1:I",
+    "taxonId": "sp_lutra-lutra",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_lutrogale-perspicillata:188:1:I",
+    "taxonId": "sp_lutrogale-perspicillata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-arctoides:364:1:II",
+    "taxonId": "sp_macaca-arctoides",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-assamensis:364:1:II",
+    "taxonId": "sp_macaca-assamensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-fascicularis:364:1:II",
+    "taxonId": "sp_macaca-fascicularis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-leonina:364:1:II",
+    "taxonId": "sp_macaca-leonina",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-mulatta:364:1:II",
+    "taxonId": "sp_macaca-mulatta",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_malayemys-subtrijuga:1152:1:II",
+    "taxonId": "sp_malayemys-subtrijuga",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_malayopython-reticulatus:1081:1:II",
+    "taxonId": "sp_malayopython-reticulatus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PYTHONIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_manis-javanica:348:1:I",
+    "taxonId": "sp_manis-javanica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_manis-pentadactyla:349:1:I",
+    "taxonId": "sp_manis-pentadactyla",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_manouria-impressa:1188:1:II",
+    "taxonId": "sp_manouria-impressa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "TESTUDINIDAE spp.",
+        "condition": "A24 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_mauremys-annamensis:1153:1:I",
+    "taxonId": "sp_mauremys-annamensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_mauremys-mutica:1155:1:II",
+    "taxonId": "sp_mauremys-mutica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_mauremys-nigricans:1156:1:II",
+    "taxonId": "sp_mauremys-nigricans",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_mauremys-sinensis:1158:1:III",
+    "taxonId": "sp_mauremys-sinensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "III",
+        "condition": "(China)"
+      }
+    ]
+  },
+  {
+    "id": "sp_microhierax-caerulescens:543:1:II",
+    "taxonId": "sp_microhierax-caerulescens",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FALCONIFORMES spp.",
+        "condition": "(Except the species included in Appendices I and III and Caracara lutosa, Cathartes aura, Cathartes burrovianus, Cathartes melambrotus and Coragyps atratus which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_microhierax-melanoleucos:543:1:II",
+    "taxonId": "sp_microhierax-melanoleucos",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FALCONIFORMES spp.",
+        "condition": "(Except the species included in Appendices I and III and Caracara lutosa, Cathartes aura, Cathartes burrovianus, Cathartes melambrotus and Coragyps atratus which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_mobula-birostris:1327:1:I",
+    "taxonId": "sp_mobula-birostris",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "MOBULIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_mobula-eregoodoo:1327:1:I",
+    "taxonId": "sp_mobula-eregoodoo",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "MOBULIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_monomeria-dichroma:1751:1:II",
+    "taxonId": "sp_monomeria-dichroma",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_montipora-angulata:1532:1:II",
+    "taxonId": "sp_montipora-angulata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_montipora-caliculata:1532:1:II",
+    "taxonId": "sp_montipora-caliculata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_montipora-crassituberculata:1532:1:II",
+    "taxonId": "sp_montipora-crassituberculata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_montipora-delicatula:1532:1:II",
+    "taxonId": "sp_montipora-delicatula",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_montipora-hodgsoni:1532:1:II",
+    "taxonId": "sp_montipora-hodgsoni",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_montipora-turtlensis:1532:1:II",
+    "taxonId": "sp_montipora-turtlensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_montipora-verruculosus:1532:1:II",
+    "taxonId": "sp_montipora-verruculosus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_montipora-vietnamensis:1532:1:II",
+    "taxonId": "sp_montipora-vietnamensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_moschus-berezovskii:102:1:II",
+    "taxonId": "sp_moschus-berezovskii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Moschus spp.",
+        "condition": "(Except the populations of Afghanistan, Bhutan, India, Myanmar, Nepal and Pakistan, which are included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_moseleya-latistellata:1532:1:II",
+    "taxonId": "sp_moseleya-latistellata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_muntiacus-vuquangensis:88:1:I",
+    "taxonId": "sp_muntiacus-vuquangensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_mustelus-griseus:1314:1:II",
+    "taxonId": "sp_mustelus-griseus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Mustelus spp.",
+        "condition": "<Entry into effect delayed by 18 months, i.e. until 5 June 2027>"
+      }
+    ]
+  },
+  {
+    "id": "sp_mustelus-manazo:1314:1:II",
+    "taxonId": "sp_mustelus-manazo",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Mustelus spp.",
+        "condition": "<Entry into effect delayed by 18 months, i.e. until 5 June 2027>"
+      }
+    ]
+  },
+  {
+    "id": "sp_mycteria-cinerea:508:1:I",
+    "taxonId": "sp_mycteria-cinerea",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_naja-atra:1066:1:II",
+    "taxonId": "sp_naja-atra",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_naja-kaouthia:1067:1:II",
+    "taxonId": "sp_naja-kaouthia",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_naja-siamensis:1074:1:II",
+    "taxonId": "sp_naja-siamensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_nautilus-pompilius:1507:1:II",
+    "taxonId": "sp_nautilus-pompilius",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "NAUTILIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_neofelis-nebulosa:153:1:I",
+    "taxonId": "sp_neofelis-nebulosa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_nepenthes-smilesii:1746:1:II",
+    "taxonId": "sp_nepenthes-smilesii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Nepenthes spp.",
+        "condition": "#4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_nervilia-concolor:1751:1:II",
+    "taxonId": "sp_nervilia-concolor",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_nervilia-fordii:1751:1:II",
+    "taxonId": "sp_nervilia-fordii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_nervilia-gracilis:1751:1:II",
+    "taxonId": "sp_nervilia-gracilis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_nervilia-simplex:1751:1:II",
+    "taxonId": "sp_nervilia-simplex",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_ninox-scutulata:834:1:II",
+    "taxonId": "sp_ninox-scutulata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-annamensis:422:1:I",
+    "taxonId": "sp_nomascus-annamensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "HYLOBATIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-concolor:422:1:I",
+    "taxonId": "sp_nomascus-concolor",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "HYLOBATIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-gabriellae:422:1:I",
+    "taxonId": "sp_nomascus-gabriellae",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "HYLOBATIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-leucogenys:422:1:I",
+    "taxonId": "sp_nomascus-leucogenys",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "HYLOBATIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-nasutus:422:1:I",
+    "taxonId": "sp_nomascus-nasutus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "HYLOBATIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-siki:422:1:I",
+    "taxonId": "sp_nomascus-siki",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "HYLOBATIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_nycticebus-bengalensis:430:1:I",
+    "taxonId": "sp_nycticebus-bengalensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Nycticebus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_nycticebus-pygmaeus:430:1:I",
+    "taxonId": "sp_nycticebus-pygmaeus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Nycticebus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_odontochilus-acalcaratus:1751:1:II",
+    "taxonId": "sp_odontochilus-acalcaratus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_ophiophagus-hannah:1077:1:II",
+    "taxonId": "sp_ophiophagus-hannah",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_orchidaceae-spp:1751:1:II",
+    "taxonId": "sp_orchidaceae-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_otus-lettia:834:1:II",
+    "taxonId": "sp_otus-lettia",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_otus-spilocephalus:834:1:II",
+    "taxonId": "sp_otus-spilocephalus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_otus-sunia:834:1:II",
+    "taxonId": "sp_otus-sunia",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_paguma-larvata:227:1:III",
+    "taxonId": "sp_paguma-larvata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "III",
+        "condition": "(India)"
+      }
+    ]
+  },
+  {
+    "id": "sp_palea-steindachneri:1221:1:II",
+    "taxonId": "sp_palea-steindachneri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_pangasianodon-gigas:1393:1:I",
+    "taxonId": "sp_pangasianodon-gigas",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_panthera-pardus:156:1:I",
+    "taxonId": "sp_panthera-pardus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_panthera-tigris:157:1:I",
+    "taxonId": "sp_panthera-tigris",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_panthera-tigris-corbetti:157:1:I",
+    "taxonId": "sp_panthera-tigris-corbetti",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Panthera tigris"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-appletonianum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-appletonianum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-callosum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-callosum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-canhii:1757:1:I",
+    "taxonId": "sp_paphiopedilum-canhii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-concolor:1757:1:I",
+    "taxonId": "sp_paphiopedilum-concolor",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-delenatii:1757:1:I",
+    "taxonId": "sp_paphiopedilum-delenatii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-dianthum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-dianthum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-emersonii:1757:1:I",
+    "taxonId": "sp_paphiopedilum-emersonii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-gratrixianum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-gratrixianum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-hangianum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-hangianum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-helenae:1757:1:I",
+    "taxonId": "sp_paphiopedilum-helenae",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-henryanum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-henryanum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-hirsutissimum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-hirsutissimum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-malipoense:1757:1:I",
+    "taxonId": "sp_paphiopedilum-malipoense",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-micranthum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-micranthum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-purpuratum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-purpuratum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-spp:1757:1:I",
+    "taxonId": "sp_paphiopedilum-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-tranlienianum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-tranlienianum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-trantuanhii:1757:1:I",
+    "taxonId": "sp_paphiopedilum-trantuanhii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-vejvarutianum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-vejvarutianum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-vietnamense:1757:1:I",
+    "taxonId": "sp_paphiopedilum-vietnamense",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-villosum:1757:1:I",
+    "taxonId": "sp_paphiopedilum-villosum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Paphiopedilum spp.",
+        "condition": "P4"
+      }
+    ]
+  },
+  {
+    "id": "sp_paradoxurus-hermaphroditus:228:1:III",
+    "taxonId": "sp_paradoxurus-hermaphroditus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "III",
+        "condition": "(India)"
+      }
+    ]
+  },
+  {
+    "id": "sp_paramesotriton-deloustali:1302:1:II",
+    "taxonId": "sp_paramesotriton-deloustali",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Paramesotriton spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_paramesotriton-guangxiensis:1302:1:II",
+    "taxonId": "sp_paramesotriton-guangxiensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Paramesotriton spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_paramesotriton-spp:1302:1:II",
+    "taxonId": "sp_paramesotriton-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_pardofelis-marmorata:159:1:I",
+    "taxonId": "sp_pardofelis-marmorata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_pavo-muticus:598:1:II",
+    "taxonId": "sp_pavo-muticus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_pavona-danai:1532:1:II",
+    "taxonId": "sp_pavona-danai",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_pectinia-alcicornis:1532:1:II",
+    "taxonId": "sp_pectinia-alcicornis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_pelochelys-cantorii:1222:1:II",
+    "taxonId": "sp_pelochelys-cantorii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Pelochelys spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_phodilus-badius:834:1:II",
+    "taxonId": "sp_phodilus-badius",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_pholidota-chinensis:1751:1:II",
+    "taxonId": "sp_pholidota-chinensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_physignathus-cocincinus:895:1:II",
+    "taxonId": "sp_physignathus-cocincinus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_physogyra-lichtensteini:1532:1:II",
+    "taxonId": "sp_physogyra-lichtensteini",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_pinalia-donnaiensis:1751:1:II",
+    "taxonId": "sp_pinalia-donnaiensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_pinalia-obscura:1751:1:II",
+    "taxonId": "sp_pinalia-obscura",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_pitta-nympha:727:1:II",
+    "taxonId": "sp_pitta-nympha",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_platysternon-megacephalum:1182:1:I",
+    "taxonId": "sp_platysternon-megacephalum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "PLATYSTERNIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_plerogyra-sinuosa:1532:1:II",
+    "taxonId": "sp_plerogyra-sinuosa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_pocillopora-damicornis:1532:1:II",
+    "taxonId": "sp_pocillopora-damicornis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_pocillopora-verrucosa:1532:1:II",
+    "taxonId": "sp_pocillopora-verrucosa",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_polihierax-insignis:543:1:II",
+    "taxonId": "sp_polihierax-insignis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FALCONIFORMES spp.",
+        "condition": "(Except the species included in Appendices I and III and Caracara lutosa, Cathartes aura, Cathartes burrovianus, Cathartes melambrotus and Coragyps atratus which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_polyplectron-bicalcaratum:599:1:II",
+    "taxonId": "sp_polyplectron-bicalcaratum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_polyplectron-germaini:600:1:II",
+    "taxonId": "sp_polyplectron-germaini",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_porites-cylindrica:1532:1:II",
+    "taxonId": "sp_porites-cylindrica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_porites-lobata:1532:1:II",
+    "taxonId": "sp_porites-lobata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_porites-nigrescens:1532:1:II",
+    "taxonId": "sp_porites-nigrescens",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_porpax-spirodela:1751:1:II",
+    "taxonId": "sp_porpax-spirodela",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_prionailurus-bengalensis:139:1:II",
+    "taxonId": "sp_prionailurus-bengalensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FELIDAE spp.",
+        "condition": "A1 A5 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_prionailurus-viverrinus:139:1:II",
+    "taxonId": "sp_prionailurus-viverrinus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "FELIDAE spp.",
+        "condition": "A1 A5 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_prionodon-pardicolor:231:1:I",
+    "taxonId": "sp_prionodon-pardicolor",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_pristidae-spp:1352:1:I",
+    "taxonId": "sp_pristidae-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_pristis-zijsron:1352:1:I",
+    "taxonId": "sp_pristis-zijsron",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "PRISTIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_probarbus-jullieni:1374:1:I",
+    "taxonId": "sp_probarbus-jullieni",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_psammocora-digitata:1532:1:II",
+    "taxonId": "sp_psammocora-digitata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_pseudoryx-nghetinhensis:68:1:I",
+    "taxonId": "sp_pseudoryx-nghetinhensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_psittacula-alexandri:767:1:II",
+    "taxonId": "sp_psittacula-alexandri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PSITTACIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Agapornis roseicollis, Melopsittacus undulatus, Nymphicus hollandicus and Psittacula krameri which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_psittacula-eupatria:767:1:II",
+    "taxonId": "sp_psittacula-eupatria",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PSITTACIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Agapornis roseicollis, Melopsittacus undulatus, Nymphicus hollandicus and Psittacula krameri which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_psittacula-finschii:767:1:II",
+    "taxonId": "sp_psittacula-finschii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PSITTACIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Agapornis roseicollis, Melopsittacus undulatus, Nymphicus hollandicus and Psittacula krameri which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_psittacula-roseata:767:1:II",
+    "taxonId": "sp_psittacula-roseata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PSITTACIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Agapornis roseicollis, Melopsittacus undulatus, Nymphicus hollandicus and Psittacula krameri which are not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_pteropus-hypomelanus:276:1:II",
+    "taxonId": "sp_pteropus-hypomelanus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Pteropus spp.",
+        "condition": "(Except the species included in Appendix I and Pteropus brunneus which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_pteropus-lylei:276:1:II",
+    "taxonId": "sp_pteropus-lylei",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Pteropus spp.",
+        "condition": "(Except the species included in Appendix I and Pteropus brunneus which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_pteropus-vampyrus:276:1:II",
+    "taxonId": "sp_pteropus-vampyrus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Pteropus spp.",
+        "condition": "(Except the species included in Appendix I and Pteropus brunneus which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_pygathrix-cinerea:397:1:I",
+    "taxonId": "sp_pygathrix-cinerea",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Pygathrix spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_pygathrix-nemaeus:397:1:I",
+    "taxonId": "sp_pygathrix-nemaeus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Pygathrix spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_pygathrix-nigripes:397:1:I",
+    "taxonId": "sp_pygathrix-nigripes",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Pygathrix spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_python-bivittatus:1081:1:II",
+    "taxonId": "sp_python-bivittatus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PYTHONIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_python-brongersmai:1081:1:II",
+    "taxonId": "sp_python-brongersmai",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PYTHONIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_rafetus-swinhoei:1227:1:II",
+    "taxonId": "sp_rafetus-swinhoei",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_ratufa-bicolor:457:1:II",
+    "taxonId": "sp_ratufa-bicolor",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Ratufa spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_rauvolfia-serpentina:1563:1:II",
+    "taxonId": "sp_rauvolfia-serpentina",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "#2"
+      }
+    ]
+  },
+  {
+    "id": "sp_renanthera-annamensis:1751:1:II",
+    "taxonId": "sp_renanthera-annamensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_renanthera-citrina:1751:1:II",
+    "taxonId": "sp_renanthera-citrina",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_rheinardia-ocellata:605:1:I",
+    "taxonId": "sp_rheinardia-ocellata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_rhina-ancylostomus:1354:1:II",
+    "taxonId": "sp_rhina-ancylostomus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "RHINIDAE spp.",
+        "condition": "A25"
+      }
+    ]
+  },
+  {
+    "id": "sp_rhincodon-typus:1347:1:I",
+    "taxonId": "sp_rhincodon-typus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_rhinidae-spp:1354:1:II",
+    "taxonId": "sp_rhinidae-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "A25"
+      }
+    ]
+  },
+  {
+    "id": "sp_rhinobatos-schlegelii:1356:1:II",
+    "taxonId": "sp_rhinobatos-schlegelii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "RHINOBATIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_rhinoceros-sondaicus:337:1:I",
+    "taxonId": "sp_rhinoceros-sondaicus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "RHINOCEROTIDAE spp.",
+        "condition": "(Except the subspecies included in Appendix II)"
+      }
+    ]
+  },
+  {
+    "id": "sp_rhinoceros-sondaicus-annamiticus:337:1:I",
+    "taxonId": "sp_rhinoceros-sondaicus-annamiticus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "RHINOCEROTIDAE spp.",
+        "condition": "(Except the subspecies included in Appendix II)"
+      }
+    ]
+  },
+  {
+    "id": "sp_rhinopithecus-avunculus:398:1:I",
+    "taxonId": "sp_rhinopithecus-avunculus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Rhinopithecus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_rhyticeros-undulatus:537:1:II",
+    "taxonId": "sp_rhyticeros-undulatus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Rhyticeros spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_rucervus-eldii:94:1:I",
+    "taxonId": "sp_rucervus-eldii",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_sacalia-quadriocellata:1169:1:II",
+    "taxonId": "sp_sacalia-quadriocellata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_sarkidiornis-melanotos:487:1:II",
+    "taxonId": "sp_sarkidiornis-melanotos",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_scleropages-formosus:1379:1:I",
+    "taxonId": "sp_scleropages-formosus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_seriatopora-caliendrum:1532:1:II",
+    "taxonId": "sp_seriatopora-caliendrum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_seriatopora-hystrix:1532:1:II",
+    "taxonId": "sp_seriatopora-hystrix",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_shinisaurus-crocodilurus:1038:1:I",
+    "taxonId": "sp_shinisaurus-crocodilurus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_siebenrockiella-crassicollis:1170:1:II",
+    "taxonId": "sp_siebenrockiella-crassicollis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_silvorchis-aurea:1751:1:II",
+    "taxonId": "sp_silvorchis-aurea",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_sousa-chinensis:252:1:I",
+    "taxonId": "sp_sousa-chinensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Sousa spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_sphyrna-lewini:1311:1:II",
+    "taxonId": "sp_sphyrna-lewini",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SPHYRNIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_sphyrna-mokarran:1311:1:II",
+    "taxonId": "sp_sphyrna-mokarran",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SPHYRNIDAE spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_strigiformes-spp:834:1:II",
+    "taxonId": "sp_strigiformes-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_strix-leptogrammica:834:1:II",
+    "taxonId": "sp_strix-leptogrammica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_strix-nivicola:834:1:II",
+    "taxonId": "sp_strix-nivicola",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_strix-seloputo:834:1:II",
+    "taxonId": "sp_strix-seloputo",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_stylophora-pistillata:1532:1:II",
+    "taxonId": "sp_stylophora-pistillata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_taxus-chinensis:1816:1:II",
+    "taxonId": "sp_taxus-chinensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "#2 {Includes infraspecific taxa of this species}"
+      }
+    ]
+  },
+  {
+    "id": "sp_taxus-wallichiana:1820:1:II",
+    "taxonId": "sp_taxus-wallichiana",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "condition": "#2"
+      }
+    ]
+  },
+  {
+    "id": "sp_teinopalpus-aureus:1458:1:II",
+    "taxonId": "sp_teinopalpus-aureus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Teinopalpus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_teinopalpus-aureus-aureus:1458:1:II",
+    "taxonId": "sp_teinopalpus-aureus-aureus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Teinopalpus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_teinopalpus-imperialis:1458:1:II",
+    "taxonId": "sp_teinopalpus-imperialis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Teinopalpus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_teinopalpus-imperialis-imperialis:1458:1:II",
+    "taxonId": "sp_teinopalpus-imperialis-imperialis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Teinopalpus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_thelenota-ananas:1409:1:II",
+    "taxonId": "sp_thelenota-ananas",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Thelenota spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_thelenota-anax:1409:1:II",
+    "taxonId": "sp_thelenota-anax",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Thelenota spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_thrixspermum-longipedicellatum:1751:1:II",
+    "taxonId": "sp_thrixspermum-longipedicellatum",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_trachyphyllia-geoffroyi:1532:1:II",
+    "taxonId": "sp_trachyphyllia-geoffroyi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-crepusculus:364:1:II",
+    "taxonId": "sp_trachypithecus-crepusculus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-delacouri:364:1:II",
+    "taxonId": "sp_trachypithecus-delacouri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-francoisi:364:1:II",
+    "taxonId": "sp_trachypithecus-francoisi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-germaini:364:1:II",
+    "taxonId": "sp_trachypithecus-germaini",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-hatinhensis:364:1:II",
+    "taxonId": "sp_trachypithecus-hatinhensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-margarita:364:1:II",
+    "taxonId": "sp_trachypithecus-margarita",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-poliocephalus:364:1:II",
+    "taxonId": "sp_trachypithecus-poliocephalus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-villosus:364:1:II",
+    "taxonId": "sp_trachypithecus-villosus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "PRIMATES spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_triaenodon-obesus:1308:1:II",
+    "taxonId": "sp_triaenodon-obesus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "CARCHARHINIDAE spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_tringa-guttifer:500:1:I",
+    "taxonId": "sp_tringa-guttifer",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_troides-aeacus:1460:1:II",
+    "taxonId": "sp_troides-aeacus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Troides spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_troides-aeacus-aeacus:1460:1:II",
+    "taxonId": "sp_troides-aeacus-aeacus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Troides spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_troides-helena:1460:1:II",
+    "taxonId": "sp_troides-helena",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Troides spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_troides-helena-cerberus:1460:1:II",
+    "taxonId": "sp_troides-helena-cerberus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Troides spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_turbinaria-bifrons:1532:1:II",
+    "taxonId": "sp_turbinaria-bifrons",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_turbinaria-mesenterina:1532:1:II",
+    "taxonId": "sp_turbinaria-mesenterina",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_turbinaria-reniformis:1532:1:II",
+    "taxonId": "sp_turbinaria-reniformis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_turbinaria-stellulata:1532:1:II",
+    "taxonId": "sp_turbinaria-stellulata",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "SCLERACTINIA spp.",
+        "condition": "A26"
+      }
+    ]
+  },
+  {
+    "id": "sp_tylototriton-anguliceps:1304:1:II",
+    "taxonId": "sp_tylototriton-anguliceps",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Tylototriton spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_tylototriton-pasmansi:1304:1:II",
+    "taxonId": "sp_tylototriton-pasmansi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Tylototriton spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_tylototriton-sparreboomi:1304:1:II",
+    "taxonId": "sp_tylototriton-sparreboomi",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Tylototriton spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_tylototriton-spp:1304:1:II",
+    "taxonId": "sp_tylototriton-spp",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II"
+      }
+    ]
+  },
+  {
+    "id": "sp_tylototriton-vietnamensis:1304:1:II",
+    "taxonId": "sp_tylototriton-vietnamensis",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Tylototriton spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_tylototriton-ziegleri:1304:1:II",
+    "taxonId": "sp_tylototriton-ziegleri",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Tylototriton spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_tyto-alba:834:1:II",
+    "taxonId": "sp_tyto-alba",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_tyto-longimembris:834:1:II",
+    "taxonId": "sp_tyto-longimembris",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "STRIGIFORMES spp.",
+        "condition": "(Except the species included in Appendix I and Sceloglaux albifacies which is not included in the Appendices)"
+      }
+    ]
+  },
+  {
+    "id": "sp_ursus-thibetanus:221:1:I",
+    "taxonId": "sp_ursus-thibetanus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_vanda-vietnamica:1751:1:II",
+    "taxonId": "sp_vanda-vietnamica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_vanilla-atropogon:1751:1:II",
+    "taxonId": "sp_vanilla-atropogon",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_varanus-nebulosus:1036:1:I",
+    "taxonId": "sp_varanus-nebulosus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "sp_varanus-salvator:1031:1:II",
+    "taxonId": "sp_varanus-salvator",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "Varanus spp.",
+        "condition": "(Except the species included in Appendix I)"
+      }
+    ]
+  },
+  {
+    "id": "sp_viverra-zibetha:233:1:III",
+    "taxonId": "sp_viverra-zibetha",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "III",
+        "condition": "(India)"
+      }
+    ]
+  },
+  {
+    "id": "sp_viverricula-indica:234:1:III",
+    "taxonId": "sp_viverricula-indica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "III",
+        "condition": "(India)"
+      }
+    ]
+  },
+  {
+    "id": "sp_xanthonycticebus-intermedius:430:1:I",
+    "taxonId": "sp_xanthonycticebus-intermedius",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Nycticebus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_xanthonycticebus-pygmaeus:430:1:I",
+    "taxonId": "sp_xanthonycticebus-pygmaeus",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "I",
+        "listedTaxon": "Nycticebus spp."
+      }
+    ]
+  },
+  {
+    "id": "sp_zeuxinella-vietnamica:1751:1:II",
+    "taxonId": "sp_zeuxinella-vietnamica",
+    "statuses": [
+      {
+        "categoryId": "appendix",
+        "code": "II",
+        "listedTaxon": "ORCHIDACEAE spp.",
+        "condition": "P3 #4 (Except the species included in Appendix I)"
+      }
+    ]
+  }
+]

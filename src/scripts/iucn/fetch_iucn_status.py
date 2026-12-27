@@ -1,318 +1,196 @@
 #!/usr/bin/env python3
-"""
-Script to fetch IUCN Red List conservation status for species in the conservation law lookup database.
-This script reads all species data from JSON files, queries the IUCN Red List API v4,
-and saves the conservation status to a JSON file.
-"""
+"""Refresh cataloged global IUCN assessments from the Red List API v4."""
 
-import json
+import argparse
 import os
-import time
 from pathlib import Path
-from typing import Dict, List, Set
+import sys
+import time
+
 import requests
 from dotenv import load_dotenv
 
-load_dotenv()  # Load environment variables from .env file
-# IUCN Red List API v4 configuration
-IUCN_API_BASE_URL = "https://api.iucnredlist.org/api/v4"
-# You'll need to get a free API token from https://api.iucnredlist.org/users/sign_up
-# For now, using a placeholder - user should replace this
-IUCN_API_TOKEN = os.environ.get("IUCN_API_TOKEN", "YOUR_API_TOKEN_HERE")
-print(IUCN_API_TOKEN)
-def read_species_from_json(file_path: str) -> List[str]:
-    """
-    Read species scientific names from a JSON file.
-    
-    Args:
-        file_path: Path to the JSON file
-        
-    Returns:
-        List of scientific names
-    """
-    try:
-        with open(file_path, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-            
-        scientific_names = []
-        for species in data:
-            if 'scientific_name' in species and 'value' in species['scientific_name']:
-                name = species['scientific_name']['value'].strip()
-                if name:
-                    scientific_names.append(name)
-        
-        return scientific_names
-    except Exception as e:
-        print(f"Error reading {file_path}: {e}")
-        return []
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from catalog import (  # noqa: E402
+    LIB_DIR,
+    assessment_listing,
+    assessment_targets,
+    read_json,
+    source_registry,
+    taxon_catalog,
+    update_assessments,
+    validate_listings,
+    write_json,
+)
+from fetching import retrying_session  # noqa: E402
 
-def get_iucn_status(scientific_name: str) -> Dict:
-    """
-    Query the IUCN Red List API v4 for a species' conservation status.
-    
-    Args:
-        scientific_name: Scientific name of the species (e.g., "Panthera tigris")
-        
-    Returns:
-        Dictionary containing IUCN status information
-    """
-    try:
-        # Split scientific name into genus and species (and optional infra_name)
-        name_parts = scientific_name.strip().split()
-        
-        if len(name_parts) < 2:
-            return {
-                "scientific_name": scientific_name,
-                "category": "Error",
-                "error": "Invalid scientific name format (needs at least genus and species)",
-                "status": "error"
-            }
-        
-        genus_name = name_parts[0]
-        species_name = name_parts[1]
-        infra_name = name_parts[2] if len(name_parts) > 2 else None
-        
-        # Build API v4 URL with query parameters
-        url = f"{IUCN_API_BASE_URL}/taxa/scientific_name"
-        params = {
-            "genus_name": genus_name,
-            "species_name": species_name
-        }
-        
-        if infra_name:
-            params["infra_name"] = infra_name
-        
-        # Use Bearer token authentication in header (API v4 requirement)
-        headers = {
-            "Authorization": f"Bearer {IUCN_API_TOKEN}"
-        }
-        
-        response = requests.get(url, params=params, headers=headers, timeout=10)
-        
-        if response.status_code == 200:
-            data = response.json()
-            
-            # API v4 actual response structure:
-            # - 'taxon' object contains species info
-            # - 'assessments' array contains assessment data
-            if 'assessments' in data and len(data['assessments']) > 0:
-                # Get the latest assessment (should have latest=True)
-                latest = None
-                for assessment in data['assessments']:
-                    if assessment.get('latest', False):
-                        latest = assessment
-                        break
-                
-                # If no latest found, use first one
-                if latest is None:
-                    latest = data['assessments'][0]
-                
-                # Get common name from taxon object
-                common_name = ''
-                if 'taxon' in data and 'common_names' in data['taxon']:
-                    for cn in data['taxon']['common_names']:
-                        if cn.get('main', False):
-                            common_name = cn.get('name', '')
-                            break
-                    # If no main common name, use first one
-                    if not common_name and len(data['taxon']['common_names']) > 0:
-                        common_name = data['taxon']['common_names'][0].get('name', '')
-                
-                # Get scope description
-                scope = ''
-                if 'scopes' in latest and len(latest['scopes']) > 0:
-                    scope = latest['scopes'][0].get('description', {}).get('en', '')
-                
-                # Extract taxonomy data from taxon object
-                taxon = data.get('taxon', {})
-                
-                return {
-                    "scientific_name": scientific_name,
-                    "assessment_id": latest.get('assessment_id'),
-                    "category": latest.get('red_list_category_code', 'Unknown'),
-                    "common_name": common_name,
-                    "sis_id": taxon.get('sis_id', ''),
-                    "year_published": latest.get('year_published', ''),
-                    "scope": scope,
-                    "url": latest.get('url', ''),
-                    "kingdom_name": taxon.get('kingdom_name', ''),
-                    "phylum_name": taxon.get('phylum_name', ''),
-                    "class_name": taxon.get('class_name', ''),
-                    "order_name": taxon.get('order_name', ''),
-                    "family_name": taxon.get('family_name', ''),
-                    "genus_name": taxon.get('genus_name', ''),
-                    "species_name": taxon.get('species_name', ''),
-                    "status": "success"
-                }
-            else:
-                return {
-                    "scientific_name": scientific_name,
-                    "category": "Not Found",
-                    "status": "not_found"
-                }
-        elif response.status_code == 401:
-            return {
-                "scientific_name": scientific_name,
-                "category": "Error",
-                "error": "Unauthorized - check your API token",
-                "status": "error"
-            }
-        elif response.status_code == 404:
-            return {
-                "scientific_name": scientific_name,
-                "category": "Not Found",
-                "status": "not_found"
-            }
-        else:
-            return {
-                "scientific_name": scientific_name,
-                "category": "Error",
-                "error": f"HTTP {response.status_code}",
-                "status": "error"
-            }
-            
-    except Exception as e:
-        return {
-            "scientific_name": scientific_name,
-            "category": "Error",
-            "error": str(e),
-            "status": "error"
-        }
+API_URL = "https://api.iucnredlist.org/api/v4/taxa/scientific_name"
 
-def main():
-    """Main function to process all species and fetch IUCN status."""
-    
-    # Get the project root directory
-    script_dir = Path(__file__).parent.parent
-    # Go up from scripts to src, then to lib
-    lib_dir = script_dir.parent / "lib"
-    print(f"Library directory: {lib_dir}")
-    
-    # Define the JSON files to read
-    json_files = [
-        "nd06_2019.json",
-        "nd160_2013.json",
-        "nd64_2019.json",
-        "nd84_2021.json",
-        "tt27_2025.json",
-        "vnredlist_status.json"
+
+def load_api_token(project_dir):
+    for path in (
+        project_dir / ".env.local",
+        project_dir / ".env",
+        project_dir / "src" / "scripts" / ".env",
+    ):
+        load_dotenv(path)
+    return os.environ.get("IUCN_API_TOKEN", "").strip()
+
+
+def global_assessment(payload):
+    assessments = payload.get("assessments")
+    if not isinstance(assessments, list):
+        raise ValueError("The IUCN response is missing its assessments array")
+    global_records = [
+        record for record in assessments
+        if any(
+            str(scope.get("code")) == "1"
+            or scope.get("description", {}).get("en", "").casefold() == "global"
+            for scope in record.get("scopes", [])
+        )
     ]
-    
-    # Collect all unique scientific names
-    all_species: Set[str] = set()
-    
-    print("Reading species data from JSON files...")
-    for json_file in json_files:
-        file_path = lib_dir / json_file
-        if file_path.exists():
-            species_names = read_species_from_json(str(file_path))
-            all_species.update(species_names)
-            print(f"  {json_file}: {len(species_names)} species")
-        else:
-            print(f"  Warning: {json_file} not found")
-    
-    print(f"\nTotal unique species: {len(all_species)}")
-    
-    # Check if API token is set
-    if IUCN_API_TOKEN == "YOUR_API_TOKEN_HERE":
-        print("\n⚠️  WARNING: IUCN_API_TOKEN is not set!")
-        print("Please set the IUCN_API_TOKEN environment variable or update the script.")
-        print("You can get a free token at: https://api.iucnredlist.org/users/sign_up")
-        response = input("\nDo you want to continue anyway? (y/n): ")
-        if response.lower() != 'y':
-            return
-    
-    # Fetch IUCN status for each species
-    iucn_data = []
-    formatted_data = []
-    total = len(all_species)
-    
-    print(f"\nFetching IUCN status for {total} species...")
-    print("This may take a while. Please be patient.\n")
-    
-    for i, scientific_name in enumerate(sorted(all_species), 1):
-        print(f"[{i}/{total}] Querying: {scientific_name}")
-        
-        status_data = get_iucn_status(scientific_name)
-        iucn_data.append(status_data)
-        
-        # Print the result
-        if status_data['status'] == 'success':
-            print(f"  ✓ Status: {status_data['category']}")
-            
-            # Format the data in the required structure
-            formatted_entry = {
-                "scientific_name": {
-                    "value": status_data['scientific_name'],
-                    "note": ""
-                },
-                "common_name": {
-                    "value": "",  # Will be filled by merge_common_names.py
-                    "note": ""
-                },
-                "common_name_en": {
-                    "value": status_data.get('common_name', ''),  # IUCN English name
-                    "note": ""
-                },
-                "kingdom_latin": status_data.get('kingdom_name', ''),
-                "kingdom_vi": "",
-                "phylum_latin": status_data.get('phylum_name', ''),
-                "phylum_vi": "",
-                "class_latin": status_data.get('class_name', ''),
-                "class_vi": "",
-                "order_latin": status_data.get('order_name', ''),
-                "order_vi": "",
-                "family_latin": status_data.get('family_name', ''),
-                "family_vi": "",
-                "note": "",
-                "laws": [
-                    {
-                        "name": {
-                            "vi": "IUCN",
-                            "en": "IUCN"
-                        },
-                        "value": status_data['category'],
-                        "note": status_data.get('url', '')
-                    }
-                ]
-            }
-            formatted_data.append(formatted_entry)
-            
-            # Save the formatted results to a JSON file
-            output_file = lib_dir / "iucn_status_new.json"
-            
-            with open(output_file, 'w', encoding='utf-8') as f:
-                json.dump(formatted_data, f, indent=4, ensure_ascii=False)
-                
-        elif status_data['status'] == 'not_found':
-            print(f"  ⚠ Not found in IUCN database")
-        else:
-            print(f"  ✗ Error: {status_data.get('error', 'Unknown error')}")
-        
-        # Rate limiting: IUCN API allows reasonable request rates
-        # Add a small delay to be respectful
-        time.sleep(0.5)
-    
-    
-    
-    print(f"\n✓ IUCN status data saved to: {output_file}")
-    print(f"  Format: Structured JSON matching existing data format")
-    print(f"  Species with IUCN status: {len(formatted_data)}")
-    
-    # Print summary statistics
-    categories = {}
-    for item in iucn_data:
-        category = item.get('category', 'Unknown')
-        categories[category] = categories.get(category, 0) + 1
-    
-    print("\nSummary:")
-    print("-" * 50)
-    for category, count in sorted(categories.items()):
-        print(f"  {category}: {count}")
-    print("-" * 50)
-    print(f"  Total queried: {len(iucn_data)}")
-    print(f"  Successfully found: {len(formatted_data)}")
-    print(f"  Not found: {categories.get('Not Found', 0)}")
+    return max(
+        global_records,
+        key=lambda record: (
+            record.get("latest") is True,
+            int(record.get("year_published") or 0),
+            record.get("assessment_date") or "",
+            str(record.get("assessment_id") or ""),
+        ),
+        default=None,
+    )
+
+
+def fetch_assessment(session, name):
+    params = {"genus_name": name[0], "species_name": name[1]}
+    if len(name) == 3:
+        params["infra_name"] = name[2]
+
+    response = session.get(API_URL, params=params, timeout=(10, 45))
+    if response.status_code == 404:
+        return None
+    if response.status_code in (401, 403):
+        raise ValueError("IUCN rejected the API token. Check IUCN_API_TOKEN and your API access.")
+    response.raise_for_status()
+    payload = response.json()
+    assessment = global_assessment(payload)
+    if assessment is None:
+        return None
+
+    taxon = payload.get("taxon") or {}
+    # A species-level result must never replace an infraspecific assessment.
+    returned = tuple(
+        str(value).casefold() for value in
+        (taxon.get("genus_name"), taxon.get("species_name"), taxon.get("infra_name"))
+        if value
+    )
+    if returned != tuple(part.casefold() for part in name):
+        return None
+
+    code = assessment.get("red_list_category_code")
+    if not code:
+        raise ValueError("The global IUCN assessment has no category code")
+    url = assessment.get("url") or ""
+    assessment_id = assessment.get("assessment_id")
+    sis_id = taxon.get("sis_id")
+    if not url and sis_id and assessment_id:
+        url = f"https://www.iucnredlist.org/species/{sis_id}/{assessment_id}"
+    metadata = {
+        key: value for key, value in (
+            ("assessmentId", assessment_id),
+            ("sisId", sis_id),
+            ("year", assessment.get("year_published")),
+            ("scientificName", taxon.get("scientific_name") or " ".join(name)),
+            ("scope", "Global"),
+        )
+        if value not in (None, "")
+    }
+    return code, url, metadata
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--dry-run", action="store_true", help="Show planned lookups without the API")
+    parser.add_argument("--output", type=Path, help="Write a preview JSON instead of updating the app")
+    parser.add_argument("--taxon-id", action="append", help="Refresh only these catalog taxon IDs")
+    parser.add_argument("--limit", type=int, help="Maximum number of catalog taxa to refresh")
+    parser.add_argument("--delay", type=float, default=0.5, help="Delay between requests in seconds")
+    args = parser.parse_args(argv)
+    if args.delay < 0 or (args.limit is not None and args.limit < 1):
+        parser.error("--delay must be nonnegative and --limit must be positive")
+
+    source = source_registry()["iucn"]
+    taxa = taxon_catalog()
+    active = LIB_DIR / source["listingFile"]
+    existing = read_json(active)
+    validate_listings(existing, source, taxa)
+    targets = assessment_targets(taxa, exclude_source="iucn")
+    if args.taxon_id:
+        requested = set(args.taxon_id)
+        targets = [target for target in targets if target[0] in requested]
+        unknown = requested - {target[0] for target in targets}
+        if unknown:
+            parser.error(f"Unknown or ineligible taxon IDs: {', '.join(sorted(unknown))}")
+    targets = targets[:args.limit]
+    if args.dry_run:
+        print(f"{len(targets)} taxa eligible for IUCN lookup ({len(existing)} current listings)")
+        if args.taxon_id or args.limit:
+            for taxon_id, names in targets:
+                print(f"{taxon_id}: " + " / ".join(" ".join(name) for name in names))
+        return
+
+    output = args.output or active
+    checkpoint = output.with_name(f"{output.name}.iucn-checkpoint.json")
+    cached = read_json(checkpoint) if checkpoint.exists() else {}
+    if cached:
+        print(f"Loaded {len(cached)} saved lookups from {checkpoint}", flush=True)
+    updates = {}
+    used_names = set()
+    made_request = False
+    with retrying_session() as session:
+        for number, (taxon_id, names) in enumerate(targets, 1):
+            print(f"[{number}/{len(targets)}] {' '.join(names[0])}", flush=True)
+            for name in names:
+                key = " ".join(name)
+                if key not in cached:
+                    if made_request:
+                        time.sleep(args.delay)
+                    else:
+                        token = load_api_token(LIB_DIR.parents[1])
+                        if not token or token == "YOUR_API_TOKEN_HERE":
+                            parser.error("Set IUCN_API_TOKEN in the environment, .env.local, .env, or src/scripts/.env.")
+                        session.headers["Authorization"] = f"Bearer {token}"
+                    cached[key] = fetch_assessment(session, name)
+                    made_request = True
+                    write_json(checkpoint, cached)
+                used_names.add(key)
+                match = cached[key]
+                if match is not None:
+                    code, url, metadata = match
+                    if code == "V":
+                        code = "VU"
+                    updates[taxon_id] = assessment_listing(taxon_id, code, url, **metadata)
+                    break
+
+    if updates:
+        existing = read_json(active)
+        rows = update_assessments(existing, updates)
+        validate_listings(rows, source, taxa)
+        write_json(output, rows)
+        print(f"Wrote {len(rows)} listings to {output} ({len(updates)} refreshed; "
+              f"{len(targets) - len(updates)} without a match).")
+    else:
+        print("No global assessments matched. The output file was left untouched.")
+
+    remaining = {key: match for key, match in cached.items() if key not in used_names}
+    if remaining:
+        write_json(checkpoint, remaining)
+    else:
+        checkpoint.unlink(missing_ok=True)
+
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (ValueError, OSError, requests.RequestException) as error:
+        raise SystemExit(f"IUCN update failed. Existing data retained. {error}") from None

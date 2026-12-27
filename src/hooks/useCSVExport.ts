@@ -1,5 +1,6 @@
 import { useMemo } from "react";
-import { LEGAL_DOCUMENTS } from "@/data/legalDocuments";
+import { documentsById, type Language } from "@/data/legalDocuments";
+import { getSpeciesLawEntries } from "@/utils/species";
 import type {
   TaxonomicDetails,
   TranslationFunction,
@@ -9,7 +10,6 @@ import type {
 interface UseCSVExportProps {
   filteredData: ExtendedSpecies[];
   selectedDocuments: string[];
-  documentLawCategories: Record<string, string[]>;
   showTaxonomicDetails: TaxonomicDetails;
   locale: string;
   t: TranslationFunction;
@@ -18,7 +18,6 @@ interface UseCSVExportProps {
 export const useCSVExport = ({
   filteredData,
   selectedDocuments,
-  documentLawCategories,
   showTaxonomicDetails,
   locale,
   t,
@@ -51,22 +50,16 @@ export const useCSVExport = ({
         headers.push(t("table.familyLatin"), t("table.familyVietnamese"));
       }
 
-      // Add legal document headers
-      selectedDocuments.forEach((docId) => {
-        const doc = LEGAL_DOCUMENTS.find((d) => d.id === docId);
-        if (doc) {
-          const categories = documentLawCategories[docId] || [];
-          if (categories.length === 0) {
-            headers.push(doc.shortName[locale as "vi" | "en"]);
-          } else {
-            categories.forEach((category) => {
-              headers.push(
-                `"${doc.shortName[locale as "vi" | "en"]} - ${category}"`
-              );
-            });
-          }
-        }
+      const language = locale as Language;
+      const documents = selectedDocuments.flatMap((id) => {
+        const doc = documentsById.get(id);
+        return doc ? [doc] : [];
       });
+      for (const doc of documents) {
+        for (const category of doc.categories) {
+          headers.push(`"${doc.shortName[language]} - ${category.name[language]}"`);
+        }
+      }
 
       // Create CSV rows
       const csvRows = [headers.join(",")];
@@ -107,45 +100,14 @@ export const useCSVExport = ({
           row.push(`"${species.family_latin}"`, `"${species.family_vi}"`);
         }
 
-        // Add legal status data
-        selectedDocuments.forEach((docId) => {
-          const doc = LEGAL_DOCUMENTS.find((d) => d.id === docId);
-          if (doc) {
-            const categories = documentLawCategories[docId] || [];
-            // Fix Issue 2: Only show data if the species actually exists in this document
-            // For shared species, check if this specific document contains the species
-            const shouldShowData = species.isSharedSpecies
-              ? species.documentIds?.has(docId) ?? false
-              : species.documentId === docId;
-
-            if (categories.length === 0) {
-              let status = "";
-              let note = "";
-              if (shouldShowData && species.laws.length > 0) {
-                status = species.laws[0]?.value || "";
-                note = species.laws[0]?.note || "";
-              }
-              row.push(`"${status}${note ? ` (${note})` : ""}"`);
-            } else {
-              categories.forEach((category) => {
-                let status = "";
-                let note = "";
-                if (shouldShowData) {
-                  const relevantLaw = species.laws.find((law) => {
-                    const lawName =
-                      typeof law.name === "string"
-                        ? law.name
-                        : law.name[locale as "vi" | "en"];
-                    return lawName === category;
-                  });
-                  status = relevantLaw?.value || "";
-                  note = relevantLaw?.note || "";
-                }
-                row.push(`"${status}${note ? ` (${note})` : ""}"`);
-              });
-            }
+        for (const doc of documents) {
+          for (const category of doc.categories) {
+            const status = getSpeciesLawEntries(species, doc.id, category.id, language)
+              .map(({ value, note }) => note ? `${value} (${note})` : value)
+              .join(" / ");
+            row.push(`"${status.replaceAll('"', '""')}"`);
           }
-        });
+        }
 
         csvRows.push(row.join(","));
       });
@@ -173,7 +135,6 @@ export const useCSVExport = ({
     [
       filteredData,
       selectedDocuments,
-      documentLawCategories,
       showTaxonomicDetails,
       locale,
       t,
