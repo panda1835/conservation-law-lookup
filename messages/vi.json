@@ -118,6 +118,7 @@
     "treaty": "Điều ước quốc tế",
     "assessment": "Đánh giá bảo tồn",
     "viewDetails": "Xem chi tiết",
-    "opensInNewTab": "(mở trong thẻ mới)"
+    "opensInNewTab": "(mở trong thẻ mới)",
+    "dataLastUpdated": "Dữ liệu cập nhật ngày {date}"
   }
 }

@@ -88,6 +88,12 @@ function createDocumentColumns(
           ),
         enableSorting: true,
         enableColumnFilter: true,
+        filterFn: (row, columnId, value: string) => {
+          const code = value.trim().toUpperCase();
+          return !code || row.getValue<string>(columnId)
+            .split(" / ")
+            .some((status) => status.toUpperCase() === code);
+        },
         size: 120,
         minSize: 80,
         maxSize: 200,

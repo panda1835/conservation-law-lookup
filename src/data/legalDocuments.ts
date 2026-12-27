@@ -93,6 +93,7 @@ interface LegalDocument {
   listings: Listing[];
   url: string;
   issuedOn?: string;
+  lastUpdatedOn?: string;
   description?: LocalizedName;
 }
 

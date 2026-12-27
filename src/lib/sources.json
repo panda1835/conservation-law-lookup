@@ -358,6 +358,7 @@
     "id": "iucn",
     "kind": "assessment",
     "listingFile": "iucn_status.json",
+    "lastUpdatedOn": "2026-12-26",
     "name": {
       "vi": "Danh sách đỏ IUCN: là hệ thống phân loại toàn diện nhất thế giới về tình trạng bảo tồn của các loài sinh vật của Liên minh Bảo tồn Thiên nhiên Quốc tế (IUCN).",
       "en": "The IUCN Red List of Threatened Species: is the world's most comprehensive inventory of the global conservation status of biological species."

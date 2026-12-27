@@ -118,6 +118,7 @@
     "treaty": "International treaties",
     "assessment": "Conservation assessments",
     "viewDetails": "View details",
-    "opensInNewTab": "(opens in a new tab)"
+    "opensInNewTab": "(opens in a new tab)",
+    "dataLastUpdated": "Data last updated {date}"
   }
 }

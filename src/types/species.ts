@@ -1,4 +1,5 @@
 import type { ListingStatus, Species } from "@/data/legalDocuments";
+import type { TranslationValues } from "next-intl";
 
 // Types for better type safety
 export interface TaxonomicDetails {
@@ -10,7 +11,7 @@ export interface TaxonomicDetails {
 }
 
 export interface TranslationFunction {
-  (key: string): string;
+  (key: string, values?: TranslationValues): string;
 }
 
 export interface ExtendedSpecies extends Species {

@@ -41,7 +41,7 @@ export const DocumentSelector = ({
                 />
                 <Label
                   htmlFor={doc.id}
-                  className="text-sm font-medium leading-snug peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                  className="block text-sm font-medium leading-snug peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
                 >
                   {doc.speciesGroup
                     ? `${doc.shortName[locale as Language]} · ${doc.speciesGroup[locale as Language]}`
@@ -49,6 +49,16 @@ export const DocumentSelector = ({
                     ? new Set(doc.listings.map((listing) => listing.taxonId)).size
                     : doc.listings.length}{" "}
                   {t("results.species")})
+                  {doc.lastUpdatedOn && (
+                    <span className="mt-1 block text-xs font-normal text-muted-foreground">
+                      {t("lookup.dataLastUpdated", {
+                        date: new Intl.DateTimeFormat(locale, {
+                          dateStyle: "medium",
+                          timeZone: "UTC",
+                        }).format(new Date(doc.lastUpdatedOn)),
+                      })}
+                    </span>
+                  )}
                 </Label>
               </div>
             ))}

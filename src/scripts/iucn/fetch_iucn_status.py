@@ -2,6 +2,7 @@
 """Refresh cataloged global IUCN assessments from the Red List API v4."""
 
 import argparse
+from datetime import date
 import os
 from pathlib import Path
 import sys
@@ -177,6 +178,12 @@ def main(argv=None):
         rows = update_assessments(existing, updates)
         validate_listings(rows, source, taxa)
         write_json(output, rows)
+        if output.resolve() == active.resolve():
+            registry_path = LIB_DIR / "sources.json"
+            registry = read_json(registry_path)
+            iucn_source = next(entry for entry in registry if entry["id"] == "iucn")
+            iucn_source["lastUpdatedOn"] = date.today().isoformat()
+            write_json(registry_path, registry)
         print(f"Wrote {len(rows)} listings to {output} ({len(updates)} refreshed; "
               f"{len(targets) - len(updates)} without a match).")
     else:
