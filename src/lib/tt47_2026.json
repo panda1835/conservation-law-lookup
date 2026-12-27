@@ -1,0 +1,1197 @@
+[
+  {
+    "id": "A-1",
+    "taxonId": "sp_phytophthora-cinnamomi",
+    "publishedCommonName": "Nấm gây bệnh thối rễ",
+    "reference": {
+      "appendix": "VI",
+      "section": "A",
+      "number": 1,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "A-2",
+    "taxonId": "sp_yersinia-pestis",
+    "publishedCommonName": "Vi khuẩn gây bệnh dịch hạch ở chuột và động vật",
+    "reference": {
+      "appendix": "VI",
+      "section": "A",
+      "number": 2,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "A-3",
+    "taxonId": "sp_banana-bunchy-top-virus",
+    "publishedCommonName": "Vi-rút gây bệnh chùn ngọn chuối",
+    "reference": {
+      "appendix": "VI",
+      "section": "A",
+      "number": 3,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-1",
+    "taxonId": "sp_brontispa-longissima",
+    "publishedCommonName": "Bọ cánh cứng hại lá dừa",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 1,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-2",
+    "taxonId": "sp_gambusia-affinis",
+    "publishedCommonName": "Cá ăn muỗi",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 2,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-3",
+    "taxonId": "sp_pygocentrus-nattereri",
+    "publishedCommonName": "Cá hổ",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 3,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-4",
+    "taxonId": "sp_salmo-trutta",
+    "publishedCommonName": "Cá hồi nâu",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 4,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-5",
+    "taxonId": "sp_oreochromis-mossambicus",
+    "publishedCommonName": "Cá rô phi đen",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 5,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-6",
+    "taxonId": "sp_hypostomus-plecostomus",
+    "publishedCommonName": "Cá tỳ bà bé (cá dọn bể bé)",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 6,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-7-1",
+    "taxonId": "sp_pterygoplichthys-pardalis",
+    "publishedCommonName": "Cá tỳ bà lớn (cá dọn bể lớn)",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 7,
+      "page": 69,
+      "part": 1
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-7-2",
+    "taxonId": "sp_pterygoplichthys-multiradiatus",
+    "publishedCommonName": "Cá tỳ bà lớn (cá dọn bể lớn)",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 7,
+      "page": 69,
+      "part": 2
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-7-3",
+    "taxonId": "sp_pterygoplichthys-disjunctivus",
+    "publishedCommonName": "Cá tỳ bà lớn (cá dọn bể lớn)",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 7,
+      "page": 69,
+      "part": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-7-4",
+    "taxonId": "sp_pterygoplichthys-anisitsi",
+    "publishedCommonName": "Cá tỳ bà lớn (cá dọn bể lớn)",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 7,
+      "page": 69,
+      "part": 4
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-8",
+    "taxonId": "sp_micropterus-dolomieu",
+    "publishedCommonName": "Cá vược miệng bé",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 8,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-9",
+    "taxonId": "sp_micropterus-salmoides",
+    "publishedCommonName": "Cá vược miệng rộng",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 9,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-10",
+    "taxonId": "sp_lates-niloticus",
+    "publishedCommonName": "Cá vược sông Nile",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 10,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-11",
+    "taxonId": "sp_mustela-erminea",
+    "publishedCommonName": "Chồn ecmin",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 11,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-12",
+    "taxonId": "sp_bufo-marinus",
+    "publishedCommonName": "Cóc mía",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 12,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-13",
+    "taxonId": "sp_carcinus-maenas",
+    "publishedCommonName": "Cua xanh (cua ven bờ châu Âu)",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 13,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-14",
+    "taxonId": "sp_eleutherodactylus-coqui",
+    "publishedCommonName": "Ếch Ca-ri-bê",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 14,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-15",
+    "taxonId": "sp_rana-catesbeiana",
+    "publishedCommonName": "Ếch ương beo",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 15,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-16",
+    "taxonId": "sp_cercopagis-pengoi",
+    "publishedCommonName": "Giáp xác râu ngành pengoi",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 16,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-17",
+    "taxonId": "sp_myocastor-coypus",
+    "publishedCommonName": "Hải ly Nam Mỹ",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 17,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-18",
+    "taxonId": "sp_linepithema-humile",
+    "publishedCommonName": "Kiến Ac-hen-ti-na",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 18,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-19",
+    "taxonId": "sp_pheidole-megacephala",
+    "publishedCommonName": "Kiến đầu to",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 19,
+      "page": 69
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-20",
+    "taxonId": "sp_solenopsis-invicta",
+    "publishedCommonName": "Kiến lửa đỏ nhập khẩu (kiến lửa đỏ)",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 20,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-21",
+    "taxonId": "sp_pomacea-canaliculata",
+    "publishedCommonName": "Ốc bươu vàng",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 21,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-22",
+    "taxonId": "sp_achatina-fulica",
+    "publishedCommonName": "Ốc sên châu Phi",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 22,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-23",
+    "taxonId": "sp_boiga-irregularis",
+    "publishedCommonName": "Rắn nâu leo cây",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 23,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-24",
+    "taxonId": "sp_trachemys-scripta",
+    "publishedCommonName": "Rùa tai đỏ",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 24,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-25",
+    "taxonId": "sp_platydemus-manokwari",
+    "publishedCommonName": "Sán ốc sên",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 25,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-26",
+    "taxonId": "sp_asterias-amurensis",
+    "publishedCommonName": "Sao biển Bắc Thái Bình Dương",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 26,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-27",
+    "taxonId": "sp_euglandina-rosea",
+    "publishedCommonName": "Sên sói tía",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 27,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-28",
+    "taxonId": "sp_sciurus-carolinensis",
+    "publishedCommonName": "Sóc nâu, sóc xám",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 28,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-29",
+    "taxonId": "sp_mnemiopsis-leidyi",
+    "publishedCommonName": "Sứa lược Leidyi",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 29,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-30",
+    "taxonId": "sp_trichosurus-vulpecula",
+    "publishedCommonName": "Thú opốt",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 30,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-31",
+    "taxonId": "sp_cherax-quadricarinatus",
+    "publishedCommonName": "Tôm càng đỏ",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 31,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-32",
+    "taxonId": "sp_procambarus-clarkii",
+    "publishedCommonName": "Tôm hùm nước ngọt",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 32,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-33",
+    "taxonId": "sp_mytilus-galloprovincialis",
+    "publishedCommonName": "Trai Địa Trung Hải",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 33,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-34",
+    "taxonId": "sp_potamocorbula-amurensis",
+    "publishedCommonName": "Trai Trung Hoa",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 34,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-35",
+    "taxonId": "sp_dreissena-polymorpha",
+    "publishedCommonName": "Trai vằn",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 35,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "B-36",
+    "taxonId": "sp_anoplophora-glabripennis",
+    "publishedCommonName": "Xén tóc hại gỗ châu Á",
+    "reference": {
+      "appendix": "VI",
+      "section": "B",
+      "number": 36,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-1",
+    "taxonId": "sp_salvinia-molesta",
+    "publishedCommonName": "Bèo tai chuột lớn",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 1,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-2",
+    "taxonId": "sp_eichhornia-crassipes",
+    "publishedCommonName": "Bèo tây (bèo Lục bình, bèo Nhật Bản)",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 2,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-3",
+    "taxonId": "sp_lythrum-salicaria",
+    "publishedCommonName": "Cây chân châu tía",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 3,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-4",
+    "taxonId": "sp_sphagneticola-trilobata",
+    "publishedCommonName": "Cây cúc bò (cúc xuyến chi)",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 4,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-5",
+    "taxonId": "sp_mikania-micrantha",
+    "publishedCommonName": "Cây cúc leo",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 5,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-6",
+    "taxonId": "sp_ageratum-conyzoides",
+    "publishedCommonName": "Cây cứt lợn (cỏ cứt heo)",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 6,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-7",
+    "taxonId": "sp_prosopis-glandulosa",
+    "publishedCommonName": "Cây đương Prosopis",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 7,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-8",
+    "taxonId": "sp_spathodea-campanulata",
+    "publishedCommonName": "Cây hoa Tulip châu Phi (cây Uất kim hương châu Phi)",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 8,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-9",
+    "taxonId": "sp_ulex-europaeus",
+    "publishedCommonName": "Cây kim tước",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 9,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-10",
+    "taxonId": "sp_callisia-fragrans",
+    "publishedCommonName": "Cây lược vàng",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 10,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-11",
+    "taxonId": "sp_miconia-calvescens",
+    "publishedCommonName": "Cây Micona",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 11,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-12",
+    "taxonId": "sp_lantana-camara",
+    "publishedCommonName": "Cây ngũ sắc (bông ổi)",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 12,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-13",
+    "taxonId": "sp_tamarix-ramosissima",
+    "publishedCommonName": "Cây thánh liễu",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 13,
+      "page": 70
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-14",
+    "taxonId": "sp_opuntia-stricta",
+    "publishedCommonName": "Cây xương rồng đất",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 14,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-15",
+    "taxonId": "sp_fallopia-japonica",
+    "publishedCommonName": "Chút chít nhật",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 15,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-16",
+    "taxonId": "sp_pennisetum-setaceum",
+    "publishedCommonName": "Cỏ đuôi chồn",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 16,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-17",
+    "taxonId": "sp_cenchrus-echinatus",
+    "publishedCommonName": "Cỏ echin",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 17,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-18",
+    "taxonId": "sp_urochloa-maxima",
+    "publishedCommonName": "Cỏ kê Guinea",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 18,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-19",
+    "taxonId": "sp_urochloa-mutica",
+    "publishedCommonName": "Cỏ kê Para",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 19,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-20",
+    "taxonId": "sp_chromolaena-odorata",
+    "publishedCommonName": "Cỏ lào",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 20,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-21",
+    "taxonId": "sp_ageratina-adenophora",
+    "publishedCommonName": "Cỏ lào đỏ",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 21,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-22",
+    "taxonId": "sp_paspalum-vaginatum",
+    "publishedCommonName": "Cỏ nước lợ",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 22,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-23",
+    "taxonId": "sp_parthenium-hysterophorus",
+    "publishedCommonName": "Cúc liên chi",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 23,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-24",
+    "taxonId": "sp_jatropha-gossypiifolia",
+    "publishedCommonName": "Dầu mè tía",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 24,
+      "page": 71
+    },
+    "publishedName": "Jatropha gossypiifolia L.",
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-25",
+    "taxonId": "sp_hedychium-gardnerianum",
+    "publishedCommonName": "Gừng dại (ngải tiên dại)",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 25,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-26",
+    "taxonId": "sp_cabomba-caroliniana",
+    "publishedCommonName": "Rong lá ngò",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 26,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-27",
+    "taxonId": "sp_mimosa-diplotricha",
+    "publishedCommonName": "Trinh nữ móc",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 27,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  },
+  {
+    "id": "C-28",
+    "taxonId": "sp_mimosa-pigra",
+    "publishedCommonName": "Trinh nữ thân gỗ (mai dương)",
+    "reference": {
+      "appendix": "VI",
+      "section": "C",
+      "number": 28,
+      "page": 71
+    },
+    "statuses": [
+      {
+        "categoryId": "invasive",
+        "code": "X"
+      }
+    ]
+  }
+]

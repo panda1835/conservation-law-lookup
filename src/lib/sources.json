@@ -1,0 +1,469 @@
+[
+  {
+    "id": "nd160",
+    "kind": "legal",
+    "listingFile": "nd160_2013.json",
+    "name": {
+      "vi": "Nghị định số 160/2013/NĐ-CP của Chính phủ: Về tiêu chí xác định loài và chế độ quản lý loài thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ.",
+      "en": "Decree No. 160/2013/ND-CP of the Government: On the criteria for identifying species and the management regime for species in the List of endangered, precious and rare species prioritized for protection."
+    },
+    "shortName": {
+      "vi": "NĐ 160/2013",
+      "en": "Decree 160/2013"
+    },
+    "speciesGroup": {
+      "vi": "Loài ưu tiên bảo vệ",
+      "en": "Priority protected species"
+    },
+    "url": "https://chinhphu.vn/default.aspx?pageid=27160&docid=170893",
+    "issuedOn": "2013-11-12",
+    "effectiveOn": "2014-01-01",
+    "categories": [
+      {
+        "id": "priority",
+        "name": {
+          "vi": "Loài nguy cấp, quý, hiếm được ưu tiên bảo vệ",
+          "en": "Endangered, precious, rare species prioritized for protection"
+        },
+        "codes": [
+          "X"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nd06",
+    "kind": "legal",
+    "listingFile": "nd06_2019.json",
+    "name": {
+      "vi": "Nghị định số 06/2019/NĐ-CP của Chính phủ: Về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
+      "en": "Decree No. 06/2019/ND-CP of the Government: On the management of endangered, precious and rare forest plants and animals and the implementation of the Convention on International Trade in Endangered Species of Wild Fauna and Flora."
+    },
+    "shortName": {
+      "vi": "NĐ 06/2019",
+      "en": "Decree 06/2019"
+    },
+    "speciesGroup": {
+      "vi": "Động, thực vật rừng nguy cấp",
+      "en": "Threatened forest plants & animals"
+    },
+    "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=196022",
+    "issuedOn": "2019-01-22",
+    "effectiveOn": "2019-03-10",
+    "categories": [
+      {
+        "id": "forest-group",
+        "name": {
+          "vi": "Nhóm",
+          "en": "Group"
+        },
+        "codes": [
+          "IA",
+          "IB",
+          "IIA",
+          "IIB"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nd64",
+    "kind": "legal",
+    "listingFile": "nd64_2019.json",
+    "name": {
+      "vi": "Nghị định số 64/2019/NĐ-CP của Chính phủ: Sửa đổi Điều 7 Nghị định số 160/2013/NĐ-CP ngày 12 tháng 11 năm 2013 của Chính phủ về tiêu chí xác định loài và chế độ quản lý loài thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ.",
+      "en": "Decree No. 64/2019/ND-CP of the Government: Amending Article 7 of Decree No. 160/2013/ND-CP dated November 12, 2013 of the Government on the criteria for identifying species and the management regime for species in the List of endangered, precious and rare species prioritized for protection."
+    },
+    "shortName": {
+      "vi": "NĐ 64/2019",
+      "en": "Decree 64/2019"
+    },
+    "speciesGroup": {
+      "vi": "Loài ưu tiên bảo vệ",
+      "en": "Priority protected species"
+    },
+    "url": "https://chinhphu.vn/default.aspx?pageid=27160&docid=197392",
+    "issuedOn": "2019-07-16",
+    "effectiveOn": "2019-09-05",
+    "categories": [
+      {
+        "id": "priority",
+        "name": {
+          "vi": "Loài nguy cấp, quý, hiếm được ưu tiên bảo vệ",
+          "en": "Endangered, precious, rare species prioritized for protection"
+        },
+        "codes": [
+          "X"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nd84",
+    "kind": "legal",
+    "listingFile": "nd84_2021.json",
+    "name": {
+      "vi": "Nghị định số 84/2021/NĐ-CP của Chính phủ: Sửa đổi, bổ sung một số điều của Nghị định số 06/2019/NĐ-CP ngày 22 tháng 01 năm 2019 của Chính phủ về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
+      "en": "Decree No. 84/2021/ND-CP of the Government: Amending and supplementing a number of articles of Decree No. 06/2019/ND-CP dated January 22, 2019 of the Government on the management of endangered, precious and rare forest plants and animals and the implementation of the Convention on International Trade in Endangered Species of Wild Fauna and Flora."
+    },
+    "shortName": {
+      "vi": "NĐ 84/2021",
+      "en": "Decree 84/2021"
+    },
+    "speciesGroup": {
+      "vi": "Động, thực vật rừng nguy cấp",
+      "en": "Threatened forest plants & animals"
+    },
+    "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=204157",
+    "issuedOn": "2021-09-22",
+    "effectiveOn": "2021-11-30",
+    "categories": [
+      {
+        "id": "forest-group",
+        "name": {
+          "vi": "Nhóm",
+          "en": "Group"
+        },
+        "codes": [
+          "IA",
+          "IB",
+          "IIA",
+          "IIB"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tt27",
+    "kind": "legal",
+    "listingFile": "tt27_2025.json",
+    "name": {
+      "vi": "Thông tư số 27/2025/TT-BNNMT của Bộ Nông nghiệp và Môi trường: Quy định về quản lý loài nguy cấp, quý, hiếm; nuôi động vật rừng thông thường và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
+      "en": "Circular No. 27/2025/TT-BNNMT of the Ministry of Agriculture and Rural Development: Regulations on the management of endangered, precious and rare species; breeding of common forest animals and the implementation of the Convention on International Trade in Endangered Species of Wild Fauna and Flora."
+    },
+    "shortName": {
+      "vi": "TT 27/2025",
+      "en": "Circular 27/2025"
+    },
+    "speciesGroup": {
+      "vi": "Loài ưu tiên & loài rừng nguy cấp",
+      "en": "Priority & threatened forest species"
+    },
+    "url": "https://chinhphu.vn/?pageid=27160&docid=214371&classid=1&orggroupid=4",
+    "issuedOn": "2025-06-24",
+    "effectiveOn": "2025-07-01",
+    "listingUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/27-bnnmt-kem.pdf",
+    "categories": [
+      {
+        "id": "priority",
+        "name": {
+          "vi": "Loài nguy cấp, quý, hiếm được ưu tiên bảo vệ",
+          "en": "Endangered, precious, rare species prioritized for protection"
+        },
+        "codes": [
+          "X"
+        ]
+      },
+      {
+        "id": "forest-group",
+        "name": {
+          "vi": "Loài thực vật rừng, động vật rừng nguy cấp, quý, hiếm",
+          "en": "Endangered, precious, rare forest plants and animals"
+        },
+        "codes": [
+          "IA",
+          "IB",
+          "IIA",
+          "IIB"
+        ]
+      }
+    ],
+    "expectedListingCount": 420
+  },
+  {
+    "id": "tt85",
+    "kind": "legal",
+    "listingFile": "tt85_2025.json",
+    "name": {
+      "vi": "Thông tư số 85/2025/TT-BNNMT của Bộ Nông nghiệp và Môi trường: Quy định về quản lý loài nguy cấp, quý, hiếm, loài động vật rừng thông thường và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
+      "en": "Circular No. 85/2025/TT-BNNMT of the Ministry of Agriculture and Environment: Regulations on the management of endangered, precious and rare species, common forest animals, and the implementation of CITES."
+    },
+    "shortName": {
+      "vi": "TT 85/2025",
+      "en": "Circular 85/2025"
+    },
+    "speciesGroup": {
+      "vi": "Loài ưu tiên & loài rừng nguy cấp",
+      "en": "Priority & threatened forest species"
+    },
+    "description": {
+      "vi": "Có hiệu lực từ ngày 01/01/2026 và thay thế Thông tư 27/2025/TT-BNNMT.",
+      "en": "Effective January 1, 2026 and supersedes Circular 27/2025/TT-BNNMT."
+    },
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216525",
+    "issuedOn": "2025-12-31",
+    "effectiveOn": "2026-01-01",
+    "listingUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/85-bnnmt-pl1.pdf",
+    "supersedes": [
+      "tt27"
+    ],
+    "categories": [
+      {
+        "id": "priority",
+        "name": {
+          "vi": "Loài nguy cấp, quý, hiếm được ưu tiên bảo vệ",
+          "en": "Endangered, precious, rare species prioritized for protection"
+        },
+        "codes": [
+          "X"
+        ]
+      },
+      {
+        "id": "forest-group",
+        "name": {
+          "vi": "Loài thực vật rừng, động vật rừng nguy cấp, quý, hiếm",
+          "en": "Endangered, precious, rare forest plants and animals"
+        },
+        "codes": [
+          "IA",
+          "IB",
+          "IIA",
+          "IIB"
+        ]
+      }
+    ],
+    "expectedListingCount": 421
+  },
+  {
+    "id": "tt88",
+    "kind": "legal",
+    "listingFile": "tt88_2025.json",
+    "name": {
+      "vi": "Thông tư số 88/2025/TT-BNNMT của Bộ Nông nghiệp và Môi trường: Hướng dẫn về bảo vệ và phát triển nguồn lợi thủy sản.",
+      "en": "Circular No. 88/2025/TT-BNNMT of the Ministry of Agriculture and Environment: Guidelines on the protection and development of aquatic resources."
+    },
+    "shortName": {
+      "vi": "TT 88/2025",
+      "en": "Circular 88/2025"
+    },
+    "speciesGroup": {
+      "vi": "Thủy sản được bảo vệ",
+      "en": "Protected aquatic species"
+    },
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/79-vbhn-bnnmt.signed.pdf#page=58",
+    "listingUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/79-vbhn-bnnmt.signed.pdf#page=58",
+    "issuedOn": "2025-12-31",
+    "effectiveOn": "2026-01-01",
+    "description": {
+      "vi": "Phụ lục III theo Văn bản hợp nhất 79/2026/VBHN-TT-BNNMT, bao gồm các sửa đổi của Thông tư 33/2026/TT-BNNMT có hiệu lực từ 19/09/2026.",
+      "en": "Appendix III of consolidated text 79/2026/VBHN-TT-BNNMT, including Circular 33/2026 amendments effective September 19, 2026."
+    },
+    "categories": [
+      {
+        "id": "aquatic-group",
+        "name": {
+          "vi": "Nhóm thủy sản nguy cấp, quý, hiếm",
+          "en": "Protected aquatic group"
+        },
+        "codes": [
+          "I",
+          "II"
+        ]
+      }
+    ],
+    "expectedListingCount": 191,
+    "amendedBy": [
+      "33/2026/TT-BNNMT"
+    ]
+  },
+  {
+    "id": "luat143",
+    "kind": "legal",
+    "listingFile": "luat143_2025.json",
+    "name": {
+      "vi": "Luật Đầu tư số 143/2025/QH15: Danh mục loài thực vật rừng, động vật rừng, thủy sản nguy cấp, quý, hiếm Nhóm I.",
+      "en": "Investment Law No. 143/2025/QH15: Group I endangered, precious and rare forest and aquatic taxa."
+    },
+    "shortName": {
+      "vi": "Luật Đầu tư 2025",
+      "en": "Investment Law 2025"
+    },
+    "speciesGroup": {
+      "vi": "Loài rừng & thủy sản Nhóm I",
+      "en": "Group I forest & aquatic species"
+    },
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf#page=53",
+    "listingUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf#page=53",
+    "issuedOn": "2025-12-11",
+    "effectiveOn": "2026-03-01",
+    "description": {
+      "vi": "Phụ lục III áp dụng cho mẫu vật có nguồn gốc khai thác từ tự nhiên theo điểm c khoản 1 Điều 6.",
+      "en": "Appendix III applies to wild-sourced specimens under Article 6(1)(c)."
+    },
+    "categories": [
+      {
+        "id": "investment-group",
+        "name": {
+          "vi": "Nhóm tại Phụ lục III",
+          "en": "Appendix III group"
+        },
+        "codes": [
+          "IA",
+          "IB",
+          "I"
+        ]
+      }
+    ],
+    "expectedListingCount": 258
+  },
+  {
+    "id": "tt47",
+    "kind": "legal",
+    "listingFile": "tt47_2026.json",
+    "name": {
+      "vi": "Thông tư số 47/2026/TT-BNNMT của Bộ Nông nghiệp và Môi trường: Danh mục loài ngoại lai xâm hại.",
+      "en": "Circular No. 47/2026/TT-BNNMT of the Ministry of Agriculture and Environment: List of invasive alien species."
+    },
+    "shortName": {
+      "vi": "TT 47/2026",
+      "en": "Circular 47/2026"
+    },
+    "speciesGroup": {
+      "vi": "Loài ngoại lai xâm hại",
+      "en": "Invasive alien species"
+    },
+    "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/11/13/470913-1794391714_v1_1794531658_signed.pdf#page=69",
+    "listingUrl": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/11/13/470913-1794391714_v1_1794531658_signed.pdf#page=69",
+    "issuedOn": "2026-10-30",
+    "effectiveOn": "2026-12-15",
+    "description": {
+      "vi": "Phụ lục VI. Có hiệu lực từ 15/12/2026, thay thế danh mục theo Thông tư 69/2025/TT-BNNMT.",
+      "en": "Appendix VI. Effective December 15, 2026, replacing the list under Circular 69/2025/TT-BNNMT."
+    },
+    "categories": [
+      {
+        "id": "invasive",
+        "name": {
+          "vi": "Loài ngoại lai xâm hại",
+          "en": "Invasive alien species"
+        },
+        "codes": [
+          "X"
+        ]
+      }
+    ],
+    "expectedListingCount": 70
+  },
+  {
+    "id": "iucn",
+    "kind": "assessment",
+    "listingFile": "iucn_status.json",
+    "lastUpdatedOn": "2026-12-26",
+    "name": {
+      "vi": "Danh sách đỏ IUCN: là hệ thống phân loại toàn diện nhất thế giới về tình trạng bảo tồn của các loài sinh vật của Liên minh Bảo tồn Thiên nhiên Quốc tế (IUCN).",
+      "en": "The IUCN Red List of Threatened Species: is the world's most comprehensive inventory of the global conservation status of biological species."
+    },
+    "shortName": {
+      "vi": "IUCN",
+      "en": "IUCN"
+    },
+    "url": "https://www.iucnredlist.org/",
+    "categories": [
+      {
+        "id": "assessment",
+        "name": {
+          "vi": "IUCN",
+          "en": "IUCN"
+        },
+        "codes": [
+          "EX",
+          "EW",
+          "CR",
+          "EN",
+          "VU",
+          "NT",
+          "LC",
+          "DD",
+          "NE",
+          "NA",
+          "RE",
+          "LR/lc",
+          "LR/nt",
+          "LR/cd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vnredlist",
+    "kind": "assessment",
+    "listingFile": "vnredlist_status.json",
+    "name": {
+      "vi": "Danh lục Đỏ Việt Nam: là hệ thống đánh giá chính thức về tình trạng bảo tồn các loài sinh vật ở Việt Nam, được xây dựng và quản lý bởi Viện Hàn lâm Khoa học và Công nghệ Việt Nam (VAST) và Viện Sinh thái và Tài nguyên Sinh vật (IEBR).",
+      "en": "The Vietnam Red List: is the official assessment of the conservation status of species in Vietnam, developed and managed by the Vietnam Academy of Science and Technology (VAST) and the Institute of Ecology and Biological Resources (IEBR)."
+    },
+    "shortName": {
+      "vi": "Danh lục Đỏ VN",
+      "en": "VN Red List"
+    },
+    "url": "http://vnredlist.vast.vn/",
+    "categories": [
+      {
+        "id": "assessment",
+        "name": {
+          "vi": "Danh lục Đỏ Việt Nam",
+          "en": "Vietnam Red List"
+        },
+        "codes": [
+          "EX",
+          "EW",
+          "CR",
+          "EN",
+          "VU",
+          "NT",
+          "LC",
+          "DD",
+          "NE",
+          "NA",
+          "RE",
+          "LR/lc",
+          "LR/nt",
+          "LR/cd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cites",
+    "kind": "treaty",
+    "listingFile": "cites_listings.json",
+    "name": {
+      "vi": "CITES",
+      "en": "CITES"
+    },
+    "shortName": {
+      "vi": "CITES",
+      "en": "CITES"
+    },
+    "url": "https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf",
+    "effectiveOn": "2026-03-05",
+    "description": {
+      "vi": "Phụ lục CITES có hiệu lực từ 05/03/2026, đối chiếu với các đơn vị phân loại trong cơ sở dữ liệu này cho mẫu vật có nguồn gốc Việt Nam. Các mục chỉ áp dụng cho quần thể ngoài Việt Nam đã được loại khỏi kết quả. Quốc gia ghi tại Phụ lục III là Bên đề nghị liệt kê. Xem văn bản gốc để kiểm tra chú giải và quy định đối với mẫu vật nhập khẩu hoặc tái xuất.",
+      "en": "CITES Appendices effective 5 March 2026, matched to catalog taxa for specimens of Vietnamese origin. Entries limited to other populations are excluded. Countries named in Appendix III identify the listing Parties. See the official text for annotation definitions and rules for imported or re-exported specimens."
+    },
+    "categories": [
+      {
+        "id": "appendix",
+        "name": {
+          "vi": "Phụ lục (05/03/2026)",
+          "en": "Appendix (5 Mar 2026)"
+        },
+        "codes": [
+          "I",
+          "II",
+          "III"
+        ]
+      }
+    ]
+  }
+]

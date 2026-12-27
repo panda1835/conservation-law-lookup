@@ -33,7 +33,10 @@ export function Footer() {
             Website
           </a>
         </div>
-        <p className="mt-2">
+        <div className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs">
+          <a href={`/${locale}/api-docs`} className="hover:text-foreground transition-colors">
+            {locale === "vi" ? "Tài liệu API" : "API documentation"}
+          </a>
           <a
             href={`/${locale}/privacy-policy`}
             className="hover:text-foreground transition-colors text-xs"
@@ -42,7 +45,7 @@ export function Footer() {
           >
             {locale === "vi" ? "Chính sách Bảo mật" : "Privacy Policy"}
           </a>
-        </p>
+        </div>
       </div>
     </footer>
   );

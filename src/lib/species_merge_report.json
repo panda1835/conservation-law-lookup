@@ -1,0 +1,46 @@
+{
+  "total_species": 1573,
+  "split_species_count": 3,
+  "split_scientific_names": [
+    "Colocasia esculenta",
+    "Oryza sativa",
+    "Sus scrofa"
+  ],
+  "documents": [
+    {
+      "id": "nd160",
+      "file": "nd160_2013.json",
+      "output_rows": 121
+    },
+    {
+      "id": "nd06",
+      "file": "nd06_2019.json",
+      "output_rows": 273
+    },
+    {
+      "id": "nd64",
+      "file": "nd64_2019.json",
+      "output_rows": 145
+    },
+    {
+      "id": "nd84",
+      "file": "nd84_2021.json",
+      "output_rows": 260
+    },
+    {
+      "id": "tt27",
+      "file": "tt27_2025.json",
+      "output_rows": 420
+    },
+    {
+      "id": "iucn",
+      "file": "iucn_status.json",
+      "output_rows": 1026
+    },
+    {
+      "id": "vnredlist",
+      "file": "vnredlist_status.json",
+      "output_rows": 1357
+    }
+  ]
+}

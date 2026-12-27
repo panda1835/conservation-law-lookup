@@ -48,6 +48,7 @@
     "multipleDocuments": "Có trong nhiều văn bản",
     "multipleDocumentsTooltip": "Loài này có mặt trong nhiều văn bản pháp luật",
     "note": "Ghi chú",
+    "alias": "Tên khác",
     "exportCSV": "Xuất CSV",
     "exportSuccess": "Dữ liệu đã được xuất thành công!",
     "exportFileName": "danh-sach-loai"
@@ -104,10 +105,20 @@
     "DD": "Thiếu dữ liệu",
     "NE": "Chưa được đánh giá",
     "NA": "Không áp dụng",
-    "LR/nt": "Ít rủi ro/gần bị đe dọa"
+    "LR/nt": "Ít rủi ro/gần bị đe dọa",
+    "LR/lc": "Ít rủi ro/ít quan tâm",
+    "V": "Sắp nguy cấp (ký hiệu cũ)"
   },
   "iucnLegend": {
     "title": "Các hạng mục Danh sách Đỏ IUCN",
     "description": "Các hạng mục của Danh sách Đỏ IUCN thể hiện mức độ nguy cơ tuyệt chủng của các loài trên toàn cầu."
+  },
+  "lookup": {
+    "legal": "Văn bản pháp luật Việt Nam",
+    "treaty": "Điều ước quốc tế",
+    "assessment": "Đánh giá bảo tồn",
+    "viewDetails": "Xem chi tiết",
+    "opensInNewTab": "(mở trong thẻ mới)",
+    "dataLastUpdated": "Dữ liệu cập nhật ngày {date}"
   }
 }

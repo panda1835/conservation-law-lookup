@@ -1,0 +1,4469 @@
+[
+  {
+    "id": "IA-1",
+    "taxonId": "sp_xanthocyparis-vietnamensis",
+    "publishedCommonName": "Bách vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 1,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-2",
+    "taxonId": "sp_taiwania-cryptomerioides",
+    "publishedCommonName": "Bách đài loan",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 2,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-3",
+    "taxonId": "sp_cupressus-tonkinensis",
+    "publishedCommonName": "Hoàng đàn hữu liên",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 3,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-4",
+    "taxonId": "sp_cunninghamia-konishii",
+    "publishedCommonName": "Sa mộc dầu",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 4,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-5",
+    "taxonId": "sp_glyptostrobus-pensilis",
+    "publishedCommonName": "Thông nước",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 5,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-6",
+    "taxonId": "sp_keteleeria-davidiana",
+    "publishedCommonName": "Du sam đá vôi",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 6,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-7",
+    "taxonId": "sp_abies-delavayi-subsp-fansipanensis",
+    "publishedCommonName": "Vân sam fan si pang",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 7,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-8",
+    "taxonId": "sp_berberis-spp",
+    "publishedCommonName": "Các loài Hoàng liên gai thuộc chi Berberis",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 8,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-9",
+    "taxonId": "sp_coptis-quinquesecta",
+    "publishedCommonName": "Hoàng liên chân gà",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 9,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-10",
+    "taxonId": "sp_coptis-chinensis",
+    "publishedCommonName": "Hoàng liên bắc",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 10,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-11",
+    "taxonId": "sp_panax-bipinnatifidus",
+    "publishedCommonName": "Sâm vũ diệp (Vũ diệp tam thất)",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 11,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-12",
+    "taxonId": "sp_panax-stipuleanatus",
+    "publishedCommonName": "Tam thất hoang",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 12,
+      "page": 53
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-13",
+    "taxonId": "sp_anoectochilus-setaceus",
+    "publishedCommonName": "Lan kim tuyến",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 13,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-14",
+    "taxonId": "sp_anoectochilus-acalcaratus",
+    "publishedCommonName": "Lan kim tuyến",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 14,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-15",
+    "taxonId": "sp_anoectochilus-calcareus",
+    "publishedCommonName": "Lan kim tuyến",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 15,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-16",
+    "taxonId": "sp_paphiopedilum-vietnamense",
+    "publishedCommonName": "Lan hài bóng",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 16,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-17",
+    "taxonId": "sp_paphiopedilum-villosum",
+    "publishedCommonName": "Lan hài vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 17,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-18",
+    "taxonId": "sp_paphiopedilum-appletonianum",
+    "publishedCommonName": "Lan hài đài cuộn",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 18,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-19",
+    "taxonId": "sp_paphiopedilum-callosum",
+    "publishedCommonName": "Lan hài chai",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 19,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-20",
+    "taxonId": "sp_paphiopedilum-dianthum",
+    "publishedCommonName": "Lan hài râu",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 20,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-21",
+    "taxonId": "sp_paphiopedilum-helenae",
+    "publishedCommonName": "Lan hài hê len",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 21,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-22",
+    "taxonId": "sp_paphiopedilum-henryanum",
+    "publishedCommonName": "Lan hài henry",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 22,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-23",
+    "taxonId": "sp_paphiopedilum-malipoense",
+    "publishedCommonName": "Lan hài xanh",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 23,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-24",
+    "taxonId": "sp_paphiopedilum-tranlienianum",
+    "publishedCommonName": "Lan hài chân tím",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 24,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-25",
+    "taxonId": "sp_paphiopedilum-hirsutissimum",
+    "publishedCommonName": "Lan hài lông",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 25,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-26",
+    "taxonId": "sp_paphiopedilum-hangianum",
+    "publishedCommonName": "Lan hài hằng",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 26,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-27",
+    "taxonId": "sp_paphiopedilum-delenatii",
+    "publishedCommonName": "Lan hài đỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 27,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-28",
+    "taxonId": "sp_paphiopedilum-emersonii",
+    "publishedCommonName": "Lan hài trân châu",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 28,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-29",
+    "taxonId": "sp_paphiopedilum-micranthum",
+    "publishedCommonName": "Lan hài hồng",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 29,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-30",
+    "taxonId": "sp_paphiopedilum-canhii",
+    "publishedCommonName": "Lan hài xuân cảnh",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 30,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-31",
+    "taxonId": "sp_paphiopedilum-purpuratum",
+    "publishedCommonName": "Lan hài tía",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 31,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-32",
+    "taxonId": "sp_paphiopedilum-trantuanhii",
+    "publishedCommonName": "Lan hài trần tuấn",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 32,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-33",
+    "taxonId": "sp_paphiopedilum-concolor",
+    "publishedCommonName": "Lan hài đốm",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 33,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-34",
+    "taxonId": "sp_paphiopedilum-gratrixianum",
+    "publishedCommonName": "Lan hài tam đảo",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 34,
+      "page": 54
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-35",
+    "taxonId": "sp_shorea-falcata",
+    "publishedCommonName": "Chai lá cong",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 35,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-36",
+    "taxonId": "sp_hopea-pierrei",
+    "publishedCommonName": "Kiền kiền phú quốc",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 36,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-37",
+    "taxonId": "sp_hopea-cordata",
+    "publishedCommonName": "Sao hình tim",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 37,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-38",
+    "taxonId": "sp_hopea-reticulata",
+    "publishedCommonName": "Sao mạng cà ná",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 38,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IA-39",
+    "taxonId": "sp_panax-vietnamensis",
+    "publishedCommonName": "Sâm ngọc linh",
+    "reference": {
+      "appendix": "III",
+      "section": "IA",
+      "number": 39,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "IB-1",
+    "taxonId": "sp_nycticebus-bengalensis",
+    "publishedCommonName": "Cu li lớn",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 1,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-2",
+    "taxonId": "sp_nycticebus-pygmaeus",
+    "publishedCommonName": "Cu li nhỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 2,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-3",
+    "taxonId": "sp_pygathrix-nigripes",
+    "publishedCommonName": "Chà vá chân đen",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 3,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-4",
+    "taxonId": "sp_pygathrix-nemaeus",
+    "publishedCommonName": "Chà vá chân nâu",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 4,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-5",
+    "taxonId": "sp_pygathrix-cinerea",
+    "publishedCommonName": "Chà vá chân xám",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 5,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-6",
+    "taxonId": "sp_trachypithecus-germaini",
+    "publishedCommonName": "Voọc bạc đông dương",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 6,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-7",
+    "taxonId": "sp_trachypithecus-margarita",
+    "publishedCommonName": "Voọc bạc trường sơn",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 7,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-8",
+    "taxonId": "sp_trachypithecus-poliocephalus",
+    "publishedCommonName": "Voọc cát bà",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 8,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-9",
+    "taxonId": "sp_trachypithecus-francoisi",
+    "publishedCommonName": "Voọc đen má trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 9,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-10",
+    "taxonId": "sp_trachypithecus-hatinhensis",
+    "publishedCommonName": "Voọc hà tĩnh",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 10,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-11",
+    "taxonId": "sp_trachypithecus-delacouri",
+    "publishedCommonName": "Voọc mông trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 11,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-12",
+    "taxonId": "sp_rhinopithecus-avunculus",
+    "publishedCommonName": "Voọc mũi hếch",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 12,
+      "page": 55
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-13",
+    "taxonId": "sp_trachypithecus-crepusculus",
+    "publishedCommonName": "Voọc xám",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 13,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-14",
+    "taxonId": "sp_nomascus-nasutus",
+    "publishedCommonName": "Vượn cao vít",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 14,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-15",
+    "taxonId": "sp_nomascus-concolor",
+    "publishedCommonName": "Vượn đen tuyền",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 15,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-16",
+    "taxonId": "sp_nomascus-gabriellae",
+    "publishedCommonName": "Vượn má hung",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 16,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-17",
+    "taxonId": "sp_nomascus-leucogenys",
+    "publishedCommonName": "Vượn má trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 17,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-18",
+    "taxonId": "sp_nomascus-annamensis",
+    "publishedCommonName": "Vượn má vàng trung bộ",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 18,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-19",
+    "taxonId": "sp_nomascus-siki",
+    "publishedCommonName": "Vượn siki",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 19,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-20",
+    "taxonId": "sp_cuon-alpinus",
+    "publishedCommonName": "Sói đỏ (Chó sói lửa)",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 20,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-21",
+    "taxonId": "sp_helarctos-malayanus",
+    "publishedCommonName": "Gấu chó",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 21,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-22",
+    "taxonId": "sp_ursus-thibetanus",
+    "publishedCommonName": "Gấu ngựa",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 22,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-23",
+    "taxonId": "sp_lutrogale-perspicillata",
+    "publishedCommonName": "Rái cá lông mượt",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 23,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-24",
+    "taxonId": "sp_lutra-lutra",
+    "publishedCommonName": "Rái cá thường",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 24,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-25",
+    "taxonId": "sp_aonyx-cinereus",
+    "publishedCommonName": "Rái cá vuốt bé",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 25,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-26",
+    "taxonId": "sp_lutra-sumatrana",
+    "publishedCommonName": "Rái cá lông mũi",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 26,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-27",
+    "taxonId": "sp_arctictis-binturong",
+    "publishedCommonName": "Cầy mực",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 27,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-28",
+    "taxonId": "sp_prionodon-pardicolor",
+    "publishedCommonName": "Cầy gấm",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 28,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-29",
+    "taxonId": "sp_neofelis-nebulosa",
+    "publishedCommonName": "Báo gấm",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 29,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-30",
+    "taxonId": "sp_panthera-pardus",
+    "publishedCommonName": "Báo hoa mai",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 30,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-31",
+    "taxonId": "sp_catopuma-temminckii",
+    "publishedCommonName": "Beo lửa",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 31,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-32",
+    "taxonId": "sp_panthera-tigris-corbetti",
+    "publishedCommonName": "Hổ đông dương",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 32,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-33",
+    "taxonId": "sp_prionailurus-viverrinus",
+    "publishedCommonName": "Mèo cá",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 33,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-34",
+    "taxonId": "sp_pardofelis-marmorata",
+    "publishedCommonName": "Mèo gấm",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 34,
+      "page": 56
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-35",
+    "taxonId": "sp_elephas-maximus",
+    "publishedCommonName": "Voi châu á",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 35,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-36",
+    "taxonId": "sp_rhinoceros-sondaicus",
+    "publishedCommonName": "Tê giác một sừng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 36,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-37",
+    "taxonId": "sp_bos-javanicus",
+    "publishedCommonName": "Bò rừng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 37,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-38",
+    "taxonId": "sp_bos-gaurus",
+    "publishedCommonName": "Bò tót",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 38,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-39",
+    "taxonId": "sp_axis-porcinus-annamiticus",
+    "publishedCommonName": "Hươu vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 39,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-40",
+    "taxonId": "sp_moschus-berezovskii",
+    "publishedCommonName": "Hươu xạ",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 40,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-41",
+    "taxonId": "sp_megamuntiacus-vuquangensis",
+    "publishedCommonName": "Mang lớn",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 41,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-42",
+    "taxonId": "sp_muntiacus-truongsonensis",
+    "publishedCommonName": "Mang trường sơn",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 42,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-43",
+    "taxonId": "sp_rucervus-eldii",
+    "publishedCommonName": "Nai cà tong",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 43,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-44",
+    "taxonId": "sp_pseudoryx-nghetinhensis",
+    "publishedCommonName": "Sao la",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 44,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-45",
+    "taxonId": "sp_naemorhedus-milneedwardsii",
+    "publishedCommonName": "Sơn dương",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 45,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-46",
+    "taxonId": "sp_manis-javanica",
+    "publishedCommonName": "Tê tê java",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 46,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-47",
+    "taxonId": "sp_manis-pentadactyla",
+    "publishedCommonName": "Tê tê vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 47,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-48",
+    "taxonId": "sp_nesolagus-timminsi",
+    "publishedCommonName": "Thỏ vằn",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 48,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-49",
+    "taxonId": "sp_pelecanus-philippensis",
+    "publishedCommonName": "Bồ nông chân xám",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 49,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-50",
+    "taxonId": "sp_platalea-minor",
+    "publishedCommonName": "Cò thìa",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 50,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-51",
+    "taxonId": "sp_pseudibis-davisoni",
+    "publishedCommonName": "Quắm cánh xanh",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 51,
+      "page": 57
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-52",
+    "taxonId": "sp_thaumatibis-gigantea",
+    "publishedCommonName": "Quắm lớn (Cò quắm lớn)",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 52,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-53",
+    "taxonId": "sp_gorsachius-magnificus",
+    "publishedCommonName": "Vạc hoa",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 53,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-54",
+    "taxonId": "sp_anhinga-melanogaster",
+    "publishedCommonName": "Cổ rắn",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 54,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-55",
+    "taxonId": "sp_egretta-eulophotes",
+    "publishedCommonName": "Cò trắng trung quốc",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 55,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-56",
+    "taxonId": "sp_leptoptilos-javanicus",
+    "publishedCommonName": "Già đẫy nhỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 56,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-57",
+    "taxonId": "sp_ciconia-episcopus",
+    "publishedCommonName": "Hạc cổ trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 57,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-58",
+    "taxonId": "sp_mycteria-cinerea",
+    "publishedCommonName": "Hạc xám",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 58,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-59",
+    "taxonId": "sp_aquila-heliaca",
+    "publishedCommonName": "Đại bàng đầu nâu",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 59,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-60",
+    "taxonId": "sp_gyps-indicus",
+    "publishedCommonName": "Kền kền ấn độ",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 60,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-61",
+    "taxonId": "sp_gyps-bengalensis",
+    "publishedCommonName": "Kền kền ben gan",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 61,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-62",
+    "taxonId": "sp_falco-peregrinus",
+    "publishedCommonName": "Cắt lớn",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 62,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-63",
+    "taxonId": "sp_tringa-guttifer",
+    "publishedCommonName": "Choắt lớn mỏ vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 63,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-64",
+    "taxonId": "sp_asarcornis-scutulata",
+    "publishedCommonName": "Ngan cánh trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 64,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-65",
+    "taxonId": "sp_lophura-edwardsi",
+    "publishedCommonName": "Gà lôi lam mào trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 65,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-66",
+    "taxonId": "sp_tragopan-temminckii",
+    "publishedCommonName": "Gà lôi tía",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 66,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-67",
+    "taxonId": "sp_lophura-nycthemera",
+    "publishedCommonName": "Gà lôi trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 67,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-68",
+    "taxonId": "sp_arborophila-davidi",
+    "publishedCommonName": "Gà so cổ hung",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 68,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-69",
+    "taxonId": "sp_polyplectron-germaini",
+    "publishedCommonName": "Gà tiền mặt đỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 69,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-70",
+    "taxonId": "sp_polyplectron-bicalcaratum",
+    "publishedCommonName": "Gà tiền mặt vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 70,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-71",
+    "taxonId": "sp_rheinardia-ocellata",
+    "publishedCommonName": "Trĩ sao",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 71,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-72",
+    "taxonId": "sp_grus-antigone",
+    "publishedCommonName": "Sếu đầu đỏ (Sếu cổ trụi)",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 72,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-73",
+    "taxonId": "sp_houbaropsis-bengalensis",
+    "publishedCommonName": "Ô tác",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 73,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-74",
+    "taxonId": "sp_caloenas-nicobarica",
+    "publishedCommonName": "Bồ câu ni cô ba",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 74,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-75",
+    "taxonId": "sp_buceros-bicornis",
+    "publishedCommonName": "Hồng hoàng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 75,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-76",
+    "taxonId": "sp_aceros-nipalensis",
+    "publishedCommonName": "Niệc cổ hung",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 76,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-77",
+    "taxonId": "sp_rhyticeros-undulatus",
+    "publishedCommonName": "Niệc mỏ vằn",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 77,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-78",
+    "taxonId": "sp_anorrhinus-austeni",
+    "publishedCommonName": "Niệc nâu",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 78,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-79",
+    "taxonId": "sp_trochalopteron-ngoclinhense",
+    "publishedCommonName": "Khướu ngọc linh",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 79,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-80",
+    "taxonId": "sp_cnemaspis-psychedelica",
+    "publishedCommonName": "Tắc kè đuôi vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 80,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-81",
+    "taxonId": "sp_shinisaurus-crocodilurus",
+    "publishedCommonName": "Thằn lằn cá sấu",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 81,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-82",
+    "taxonId": "sp_varanus-nebulosus",
+    "publishedCommonName": "Kỳ đà vân",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 82,
+      "page": 59
+    },
+    "publishedName": "Varanus nebulosus (Varanus bengalensis)",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-83",
+    "taxonId": "sp_ophiophagus-hannah",
+    "publishedCommonName": "Rắn hổ chúa",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 83,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-84",
+    "taxonId": "sp_batagur-affinis",
+    "publishedCommonName": "Rùa ba-ta-gua miền nam",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 84,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-85",
+    "taxonId": "sp_cuora-bourreti",
+    "publishedCommonName": "Rùa hộp trán vàng miền trung (Cuora bourreti)",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 85,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-86",
+    "taxonId": "sp_cuora-picturata",
+    "publishedCommonName": "Rùa hộp trán vàng miền nam (Cuora picturata)",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 86,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-87",
+    "taxonId": "sp_cuora-galbinifrons",
+    "publishedCommonName": "Rùa hộp trán vàng miền bắc",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 87,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-88",
+    "taxonId": "sp_mauremys-annamensis",
+    "publishedCommonName": "Rùa trung bộ",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 88,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-89",
+    "taxonId": "sp_platysternon-megacephalum",
+    "publishedCommonName": "Rùa đầu to",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 89,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-90",
+    "taxonId": "sp_rafetus-swinhoei",
+    "publishedCommonName": "Giải sin-hoe",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 90,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-91",
+    "taxonId": "sp_pelochelys-cantorii",
+    "publishedCommonName": "Giải",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 91,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-92",
+    "taxonId": "sp_crocodylus-porosus",
+    "publishedCommonName": "Cá sấu nước lợ (Cá sấu hoa cà)",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 92,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "IB-93",
+    "taxonId": "sp_crocodylus-siamensis",
+    "publishedCommonName": "Cá sấu nước ngọt (Cá sấu xiêm)",
+    "reference": {
+      "appendix": "III",
+      "section": "IB",
+      "number": 93,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "I-1",
+    "taxonId": "sp_delphinidae",
+    "publishedCommonName": "Họ cá heo biển (tất cả các loài, trừ cá heo trắng trung hoa - Sousa chinensis)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 1,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-2",
+    "taxonId": "sp_phocoenidae",
+    "publishedCommonName": "Họ cá heo chuột (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 2,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-3",
+    "taxonId": "sp_platanistidae",
+    "publishedCommonName": "Họ cá heo nước ngọt (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 3,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-4",
+    "taxonId": "sp_balaenopteridae",
+    "publishedCommonName": "Họ cá voi lưng gù (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 4,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-5",
+    "taxonId": "sp_ziphiidae",
+    "publishedCommonName": "Họ cá voi mõm khoằm (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 5,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-6",
+    "taxonId": "sp_physeteridae",
+    "publishedCommonName": "Họ cá voi nhỏ (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 6,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-7",
+    "taxonId": "sp_anguilla-bicolor",
+    "publishedCommonName": "Cá chình mun",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 7,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-8",
+    "taxonId": "sp_anguilla-japonica",
+    "publishedCommonName": "Cá chình nhật",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 8,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-9",
+    "taxonId": "sp_tenualosa-reevesii",
+    "publishedCommonName": "Cá cháy bắc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 9,
+      "page": 61
+    },
+    "sourceScientificName": "Tenualosareevesii",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-10",
+    "taxonId": "sp_albula-vulpes",
+    "publishedCommonName": "Cá mòi đường",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 10,
+      "page": 61
+    },
+    "sourceScientificName": "Albulavulpes",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-11",
+    "taxonId": "sp_ilisha-elongata",
+    "publishedCommonName": "Cá đé",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 11,
+      "page": 61
+    },
+    "sourceScientificName": "Ilishaelongata",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-12",
+    "taxonId": "sp_chitala-lopis",
+    "publishedCommonName": "Cá thát lát khổng lồ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 12,
+      "page": 61
+    },
+    "sourceScientificName": "Chitalalopis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-13",
+    "taxonId": "sp_semilabeo-obscurus",
+    "publishedCommonName": "Cá anh vũ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 13,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-14",
+    "taxonId": "sp_procypris-merus",
+    "publishedCommonName": "Cá chép gốc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 14,
+      "page": 61
+    },
+    "sourceScientificName": "Procyprismerus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-15",
+    "taxonId": "sp_catlocarpio-siamensis",
+    "publishedCommonName": "Cá hô",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 15,
+      "page": 61
+    },
+    "sourceScientificName": "Catlocarpiosiamensis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-16",
+    "taxonId": "sp_balantiocheilos-ambusticauda",
+    "publishedCommonName": "Cá học trò",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 16,
+      "page": 61
+    },
+    "sourceScientificName": "Balantiocheilosambusticauda",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-17",
+    "taxonId": "sp_cyprinus-hyperdorsalis",
+    "publishedCommonName": "Cá lợ thân cao (Cá lợ)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 17,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-18",
+    "taxonId": "sp_cyprinus-multitaeniata",
+    "publishedCommonName": "Cá lợ thân thấp",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 18,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-19",
+    "taxonId": "sp_luciocyprinus-langsoni",
+    "publishedCommonName": "Cá măng giả",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 19,
+      "page": 61
+    },
+    "sourceScientificName": "Luciocyprinuslangsoni",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-20",
+    "taxonId": "sp_gyrinocheilus-aymonieri",
+    "publishedCommonName": "Cá may",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 20,
+      "page": 61
+    },
+    "sourceScientificName": "Gyrinocheilusaymonieri",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-21",
+    "taxonId": "sp_chanodichthys-flavipinnis",
+    "publishedCommonName": "Cá mè huế",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 21,
+      "page": 61
+    },
+    "sourceScientificName": "Chanodichthysflavpinnis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-22",
+    "taxonId": "sp_scleropages-formosus",
+    "publishedCommonName": "Cá mơn (Cá rồng)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 22,
+      "page": 61
+    },
+    "publishedName": "Scleropages Formosus",
+    "sourceScientificName": "Scleropagesformosus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-23",
+    "taxonId": "sp_sinilabeo-graffeuilli",
+    "publishedCommonName": "Cá pạo (Cá mị)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 23,
+      "page": 61
+    },
+    "sourceScientificName": "Sinilabeograffeuilli",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-24",
+    "taxonId": "sp_neolisochilus-benasi",
+    "publishedCommonName": "Cá rai",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 24,
+      "page": 61
+    },
+    "sourceScientificName": "Neolisochilusbenasi",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-25",
+    "taxonId": "sp_acrossocheilus-annamensis",
+    "publishedCommonName": "Cá trốc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 25,
+      "page": 61
+    },
+    "sourceScientificName": "Acrossocheilusannamensis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-26",
+    "taxonId": "sp_cyprinus-dai",
+    "publishedCommonName": "Cá trữ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 26,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-27",
+    "taxonId": "sp_plecoglossus-altivelis",
+    "publishedCommonName": "Cá thơm",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 27,
+      "page": 61
+    },
+    "sourceScientificName": "Plecoglossusaltivelis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-28",
+    "taxonId": "sp_pterocryptis-cucphuongensis",
+    "publishedCommonName": "Cá niết cúc phương",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 28,
+      "page": 61
+    },
+    "sourceScientificName": "Pterocryptiscucphuongensis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-29",
+    "taxonId": "sp_pangasianodon-gigas",
+    "publishedCommonName": "Cá tra dầu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 29,
+      "page": 62
+    },
+    "sourceScientificName": "Pangasianodongigas",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-30",
+    "taxonId": "sp_ompok-bimaculatus",
+    "publishedCommonName": "Cá chen bầu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 30,
+      "page": 62
+    },
+    "sourceScientificName": "Ompokbimaculatus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-31",
+    "taxonId": "sp_pangasius-sanitwongsei",
+    "publishedCommonName": "Cá vồ cờ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 31,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-32",
+    "taxonId": "sp_ompok-miostoma",
+    "publishedCommonName": "Cá sơn đài",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 32,
+      "page": 62
+    },
+    "sourceScientificName": "Ompokmiostoma",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-33",
+    "taxonId": "sp_gyrinocheilus-pennocki",
+    "publishedCommonName": "Cá bám đá",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 33,
+      "page": 62
+    },
+    "sourceScientificName": "Gyrinocheiluspennocki",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-34",
+    "taxonId": "sp_clarias-meladerma",
+    "publishedCommonName": "Cá trê tối",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 34,
+      "page": 62
+    },
+    "sourceScientificName": "Clariasmeladerma",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-35",
+    "taxonId": "sp_clarias-batrachus",
+    "publishedCommonName": "Cá trê trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 35,
+      "page": 62
+    },
+    "sourceScientificName": "Clariasbatrachus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-36",
+    "taxonId": "sp_channa-asiatica",
+    "publishedCommonName": "Cá trèo đồi",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 36,
+      "page": 62
+    },
+    "sourceScientificName": "Chana asiatica",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-37",
+    "taxonId": "sp_cheilinus-undulatus",
+    "publishedCommonName": "Cá bàng chài vân sóng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 37,
+      "page": 62
+    },
+    "sourceScientificName": "Cheilinusundulatus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-38",
+    "taxonId": "sp_solenostomus-paradoxus",
+    "publishedCommonName": "Cá dao cạo",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 38,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-39",
+    "taxonId": "sp_cyttopsis-cypho",
+    "publishedCommonName": "Cá dây lưng gù",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 39,
+      "page": 62
+    },
+    "sourceScientificName": "Cyttopsiscypho",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-40",
+    "taxonId": "sp_aulostomus-chinensis",
+    "publishedCommonName": "Cá kèn trung quốc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 40,
+      "page": 62
+    },
+    "sourceScientificName": "Aulostomuschinensis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-41",
+    "taxonId": "sp_scorpaenopsis-diabolus",
+    "publishedCommonName": "Cá mặt quỷ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 41,
+      "page": 62
+    },
+    "sourceScientificName": "Scorpaenopsisdiabolus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-42",
+    "taxonId": "sp_mola-mola",
+    "publishedCommonName": "Cá mặt trăng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 42,
+      "page": 62
+    },
+    "sourceScientificName": "Molamola",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-43",
+    "taxonId": "sp_masturus-lanceolatus",
+    "publishedCommonName": "Cá mặt trăng đuôi nhọn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 43,
+      "page": 62
+    },
+    "sourceScientificName": "Masturuslanceolatus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-44",
+    "taxonId": "sp_ateleopus-japonicus",
+    "publishedCommonName": "Cá nòng nọc nhật bản",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 44,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-45",
+    "taxonId": "sp_hippocampus-japonicus",
+    "publishedCommonName": "Cá ngựa nhật",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 45,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-46",
+    "taxonId": "sp_otolithoides-biauratus",
+    "publishedCommonName": "Cá đường (Cá sủ giấy)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 46,
+      "page": 62
+    },
+    "sourceScientificName": "Otolithoidesbiauratus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-47",
+    "taxonId": "sp_plectorhynchus-flavomaculatus",
+    "publishedCommonName": "Cá kẽm chấm vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 47,
+      "page": 62
+    },
+    "sourceScientificName": "Plectorhynchusflavomaculatus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-48",
+    "taxonId": "sp_plectorhynchus-gibbosus",
+    "publishedCommonName": "Cá kẽm mép vẩy đen",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 48,
+      "page": 62
+    },
+    "sourceScientificName": "Plectorhynchusgibbosus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-49",
+    "taxonId": "sp_epinephelus-undulatostriatus",
+    "publishedCommonName": "Cá song vân giun",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 49,
+      "page": 62
+    },
+    "sourceScientificName": "Epinephelusundulatostriatus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-50",
+    "taxonId": "sp_bolbometopon-muricatum",
+    "publishedCommonName": "Cá mó đầu u",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 50,
+      "page": 62
+    },
+    "sourceScientificName": "Bolbometoponmuricatum",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-51",
+    "taxonId": "sp_cromileptes-altivelis",
+    "publishedCommonName": "Cá mú dẹt",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 51,
+      "page": 62
+    },
+    "sourceScientificName": "Cromileptesaltivelis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-52",
+    "taxonId": "sp_plectropomus-leopardus",
+    "publishedCommonName": "Cá mú chấm bé",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 52,
+      "page": 62
+    },
+    "sourceScientificName": "Plectropomusleopardus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-53",
+    "taxonId": "sp_anyperodon-leucogrammicus",
+    "publishedCommonName": "Cá mú sọc trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 53,
+      "page": 63
+    },
+    "sourceScientificName": "Anyperodonleucogrammicus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-54",
+    "taxonId": "sp_pomacanthus-imperator",
+    "publishedCommonName": "Cá hoàng đế",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 54,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-55",
+    "taxonId": "sp_mobula-spp",
+    "publishedCommonName": "Các loài cá đuối nạng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 55,
+      "page": 63
+    },
+    "publishedName": "Mobula ssp.",
+    "sourceScientificName": "Mobula sp.",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-56",
+    "taxonId": "sp_manta-spp",
+    "publishedCommonName": "Các loài cá đuối ó mặt quỷ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 56,
+      "page": 63
+    },
+    "publishedName": "Manta ssp.",
+    "sourceScientificName": "Manta sp.",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-57",
+    "taxonId": "sp_okamejei-kenojei",
+    "publishedCommonName": "Cá đuối quạt",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 57,
+      "page": 63
+    },
+    "sourceScientificName": "Okamejeikenojei",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-58",
+    "taxonId": "sp_rhina-ancylostoma",
+    "publishedCommonName": "Cá giống mõm tròn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 58,
+      "page": 63
+    },
+    "sourceScientificName": "Rhinaancylostoma",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-59",
+    "taxonId": "sp_carcharhinus-albimarginatus",
+    "publishedCommonName": "Cá mập đầu bạc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 59,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-60",
+    "taxonId": "sp_sphyrna-lewini",
+    "publishedCommonName": "Cá mập đầu búa hình vỏ sò",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 60,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-61",
+    "taxonId": "sp_sphyrna-mokarran",
+    "publishedCommonName": "Cá mập đầu búa lớn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 61,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-62",
+    "taxonId": "sp_sphyrna-zygaena",
+    "publishedCommonName": "Cá mập đầu búa trơn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 62,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-63",
+    "taxonId": "sp_carcharhinus-longimanus",
+    "publishedCommonName": "Cá mập đầu vây trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 63,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-64",
+    "taxonId": "sp_carcharhinus-melanopterus",
+    "publishedCommonName": "Cá mập đốm đen đỉnh đuôi",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 64,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-65",
+    "taxonId": "sp_carcharhinus-amblyrhynchoides",
+    "publishedCommonName": "Cá mập hiền",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 65,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-66",
+    "taxonId": "sp_carcharhinus-leucas",
+    "publishedCommonName": "Cá mập lơ cát",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 66,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-67",
+    "taxonId": "sp_carcharhinus-falciformis",
+    "publishedCommonName": "Cá mập lụa",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 67,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-68",
+    "taxonId": "sp_carcharodon-carcharias",
+    "publishedCommonName": "Cá mập trắng lớn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 68,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-69",
+    "taxonId": "sp_cephaloscyllium-umbratile",
+    "publishedCommonName": "Cá nhám lông nhung",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 69,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-70",
+    "taxonId": "sp_etmopterus-lucifer",
+    "publishedCommonName": "Cá nhám nâu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 70,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-71",
+    "taxonId": "sp_stegostoma-fasciatum",
+    "publishedCommonName": "Cá nhám nhu mì",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 71,
+      "page": 63
+    },
+    "sourceScientificName": "Stegostomafasciatum",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-72",
+    "taxonId": "sp_rhizoprionodon-acutus",
+    "publishedCommonName": "Cá nhám rang",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 72,
+      "page": 63
+    },
+    "sourceScientificName": "Rhinzoprionodonacutus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-73",
+    "taxonId": "sp_lamna-nasus",
+    "publishedCommonName": "Cá nhám thu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 73,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-74",
+    "taxonId": "sp_pseudocarcharias-kamoharai",
+    "publishedCommonName": "Cá nhám thu/cá mập sâu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 74,
+      "page": 63
+    },
+    "sourceScientificName": "Pseudocarchariaskamoharai",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-75",
+    "taxonId": "sp_rhincodon-typus",
+    "publishedCommonName": "Cá nhám voi",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 75,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-76",
+    "taxonId": "sp_pristidae-spp",
+    "publishedCommonName": "Các loài cá đao",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 76,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-77",
+    "taxonId": "sp_alopias-spp",
+    "publishedCommonName": "Các loài cá mập đuôi dài",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 77,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-78",
+    "taxonId": "sp_margaritanopsis-laosensis",
+    "publishedCommonName": "Trai bầu dục cánh cung",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 78,
+      "page": 64
+    },
+    "sourceScientificName": "Margaritanopsislaosensis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-79",
+    "taxonId": "sp_gibbosula-crassa",
+    "publishedCommonName": "Trai cóc dày",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 79,
+      "page": 64
+    },
+    "sourceScientificName": "Gibbosulacrassa",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-80",
+    "taxonId": "sp_lamprotula-blaisei",
+    "publishedCommonName": "Trai cóc hình lá",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 80,
+      "page": 64
+    },
+    "sourceScientificName": "Lamprotulablaisei",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-81",
+    "taxonId": "sp_cuneopsis-demangei",
+    "publishedCommonName": "Trai cóc nhẵn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 81,
+      "page": 64
+    },
+    "sourceScientificName": "Cuneopsisdemangei",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-82",
+    "taxonId": "sp_protunio-messageri",
+    "publishedCommonName": "Trai cóc vuông",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 82,
+      "page": 64
+    },
+    "sourceScientificName": "Protuniomessageri",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-83",
+    "taxonId": "sp_contradens-fultoni",
+    "publishedCommonName": "Trai mẫu sơn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 83,
+      "page": 64
+    },
+    "sourceScientificName": "Contradensfultoni",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-84",
+    "taxonId": "sp_pseudobaphia-banggiangensis",
+    "publishedCommonName": "Trai sông bằng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 84,
+      "page": 64
+    },
+    "sourceScientificName": "Pseudobaphiabanggiangensis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-85",
+    "taxonId": "sp_tridacna-spp",
+    "publishedCommonName": "Các loài trai tai tượng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 85,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-86",
+    "taxonId": "sp_nautilidae",
+    "publishedCommonName": "Họ ốc anh vũ (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 86,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-87",
+    "taxonId": "sp_tectus-niloticus",
+    "publishedCommonName": "Ốc đụn cái",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 87,
+      "page": 64
+    },
+    "sourceScientificName": "Tectusniloticus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-88",
+    "taxonId": "sp_tectus-pyramis",
+    "publishedCommonName": "Ốc đụn đực",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 88,
+      "page": 64
+    },
+    "sourceScientificName": "Tectuspyramis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-89",
+    "taxonId": "sp_cremnoconchus-messageri",
+    "publishedCommonName": "Ốc mút vệt nâu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 89,
+      "page": 64
+    },
+    "sourceScientificName": "Cremnoconchusmessageri",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-90",
+    "taxonId": "sp_cypraea-argus",
+    "publishedCommonName": "Ốc sứ mắt trĩ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 90,
+      "page": 64
+    },
+    "sourceScientificName": "Cypraeaargus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-91",
+    "taxonId": "sp_charonia-tritonis",
+    "publishedCommonName": "Ốc tù và",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 91,
+      "page": 64
+    },
+    "sourceScientificName": "Charoniatritonis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-92",
+    "taxonId": "sp_turbo-marmoratus",
+    "publishedCommonName": "Ốc xà cừ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 92,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-93",
+    "taxonId": "sp_scleractinia",
+    "publishedCommonName": "Bộ san hô đá (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 93,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-94",
+    "taxonId": "sp_stolonifera",
+    "publishedCommonName": "Bộ san hô cứng (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 94,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-95",
+    "taxonId": "sp_antipatharia",
+    "publishedCommonName": "Bộ san hô đen (tất cảcác loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 95,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-96",
+    "taxonId": "sp_gorgonacea",
+    "publishedCommonName": "Bộ san hô sừng (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 96,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-97",
+    "taxonId": "sp_helioporacea",
+    "publishedCommonName": "Bộ san hô xanh (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 97,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-98",
+    "taxonId": "sp_heterocentrotus-mammillatus",
+    "publishedCommonName": "Cầu gai đá",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 98,
+      "page": 65
+    },
+    "sourceScientificName": "Heterocentrotusmammillatus",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-99",
+    "taxonId": "sp_thelenota-anax",
+    "publishedCommonName": "Hải sâm hổ phách",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 99,
+      "page": 65
+    },
+    "sourceScientificName": "Thelenotaanax",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-100",
+    "taxonId": "sp_thelenota-ananas",
+    "publishedCommonName": "Hải sâm lựu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 100,
+      "page": 65
+    },
+    "sourceScientificName": "Thelenotaananas",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-101",
+    "taxonId": "sp_actinopyga-mauritiana",
+    "publishedCommonName": "Hải sâm mít hoa (Hải sâm dừa)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 101,
+      "page": 65
+    },
+    "sourceScientificName": "Actinopygamauritiana",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-102",
+    "taxonId": "sp_holothuria-scabra",
+    "publishedCommonName": "Hải sâm trắng (Hải sâm cát)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 102,
+      "page": 65
+    },
+    "publishedName": "Holothuria (Metriatyla) scabra",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-103",
+    "taxonId": "sp_microthele-nobilis",
+    "publishedCommonName": "Hải sâm vú",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 103,
+      "page": 65
+    },
+    "sourceScientificName": "Microthelenobilis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-104",
+    "taxonId": "sp_halophila-beccarii",
+    "publishedCommonName": "Cỏ nàn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 104,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-105",
+    "taxonId": "sp_halophila-decipiens",
+    "publishedCommonName": "Cỏ xoan đơn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 105,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-106",
+    "taxonId": "sp_syringodium-izoetifolium",
+    "publishedCommonName": "Cỏ lăn biển",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 106,
+      "page": 65
+    },
+    "sourceScientificName": "Syringodiumizoetifolium",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-107",
+    "taxonId": "sp_kappaphycus-striatum",
+    "publishedCommonName": "Rong bắp sú",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 107,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-108",
+    "taxonId": "sp_scinaia-boergesenii",
+    "publishedCommonName": "Rong bong bóng đỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 108,
+      "page": 65
+    },
+    "sourceScientificName": "Scinaiaboergesenii",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-109",
+    "taxonId": "sp_hydropuntia-eucheumoides",
+    "publishedCommonName": "Rong câu chân vịt",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 109,
+      "page": 65
+    },
+    "sourceScientificName": "Hydropuntiaeucheumoides",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-110",
+    "taxonId": "sp_gracilaria-arcuata",
+    "publishedCommonName": "Rong câu cong",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 110,
+      "page": 65
+    },
+    "sourceScientificName": "Gracilariaarcuata",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-111",
+    "taxonId": "sp_gracilaria-textorii",
+    "publishedCommonName": "Rong câu dẹp",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 111,
+      "page": 65
+    },
+    "sourceScientificName": "Gracilariatextorii",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-112",
+    "taxonId": "sp_gracilaria-rubra",
+    "publishedCommonName": "Rong câu đỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 112,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-113",
+    "taxonId": "sp_gracilaria-blodgettii",
+    "publishedCommonName": "Rong câu gậy",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 113,
+      "page": 65
+    },
+    "sourceScientificName": "Gracilariablodgettii",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-114",
+    "taxonId": "sp_cryptonemia-undulata",
+    "publishedCommonName": "Rong chân vịt nhăn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 114,
+      "page": 65
+    },
+    "sourceScientificName": "Cryptonemiaundulata",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-115",
+    "taxonId": "sp_hypnea-boergesenii",
+    "publishedCommonName": "Rong đông gai dày",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 115,
+      "page": 65
+    },
+    "sourceScientificName": "Hypneaboergesenii",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-116",
+    "taxonId": "sp_hypnea-cornuta",
+    "publishedCommonName": "Rong đông sao",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 116,
+      "page": 65
+    },
+    "sourceScientificName": "Hypneacornuta",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-117",
+    "taxonId": "sp_halymenia-dilatata",
+    "publishedCommonName": "Rong hồng mạc nhăn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 117,
+      "page": 65
+    },
+    "sourceScientificName": "Halymeniadilatata",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-118",
+    "taxonId": "sp_halymenia-maculata",
+    "publishedCommonName": "Rong hồng mạc trơn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 118,
+      "page": 65
+    },
+    "sourceScientificName": "Halymeniamaculata",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-119",
+    "taxonId": "sp_betaphycus-gelatinum",
+    "publishedCommonName": "Rong hồng vân",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 119,
+      "page": 66
+    },
+    "sourceScientificName": "Betaphycusgelatinum",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-120",
+    "taxonId": "sp_eucheuma-arnoldii",
+    "publishedCommonName": "Rong hồng vân thỏi",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 120,
+      "page": 66
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-121",
+    "taxonId": "sp_kappaphycus-cottonii",
+    "publishedCommonName": "Rong kỳ lân",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 121,
+      "page": 66
+    },
+    "sourceScientificName": "Kappaphycuscottonii",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-122",
+    "taxonId": "sp_sargassum-quinhonensis",
+    "publishedCommonName": "Rong mơ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 122,
+      "page": 66
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-123",
+    "taxonId": "sp_sargassum-tenerrimum",
+    "publishedCommonName": "Rong mơ mềm",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 123,
+      "page": 66
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-124",
+    "taxonId": "sp_helminthocladia-australis",
+    "publishedCommonName": "Rong nhớt",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 124,
+      "page": 66
+    },
+    "sourceScientificName": "Helminthodadiaaustralis",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-125",
+    "taxonId": "sp_eucheuma-denticulatum",
+    "publishedCommonName": "Rong sụn gai",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 125,
+      "page": 66
+    },
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-126",
+    "taxonId": "sp_bangia-fuscopurpurea",
+    "publishedCommonName": "Rong tóc tiên",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 126,
+      "page": 66
+    },
+    "sourceScientificName": "Bangiafuscopurpurea",
+    "statuses": [
+      {
+        "categoryId": "investment-group",
+        "code": "I"
+      }
+    ]
+  }
+]

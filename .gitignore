@@ -42,3 +42,6 @@ next-env.d.ts
 python
 .venv
 ai-agents
+# Data extraction environment
+.venv-data/
+*.iucn-checkpoint.json

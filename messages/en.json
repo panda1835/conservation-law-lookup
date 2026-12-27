@@ -48,6 +48,7 @@
     "multipleDocuments": "In multiple documents",
     "multipleDocumentsTooltip": "This species appears in multiple legal documents",
     "note": "Note",
+    "alias": "Alias",
     "exportCSV": "Export to CSV",
     "exportSuccess": "Data exported successfully!",
     "exportFileName": "species-legal-status"
@@ -104,10 +105,20 @@
     "DD": "Data Deficient",
     "NE": "Not Evaluated",
     "NA": "Not Applicable",
-    "LR/nt": "Lower Risk/near threatened"
+    "LR/nt": "Lower Risk/near threatened",
+    "LR/lc": "Lower Risk/least concern",
+    "V": "Vulnerable (legacy code)"
   },
   "iucnLegend": {
     "title": "IUCN Red List Categories",
     "description": "The IUCN Red List categories represent the extinction risk level of species globally."
+  },
+  "lookup": {
+    "legal": "Vietnamese legal documents",
+    "treaty": "International treaties",
+    "assessment": "Conservation assessments",
+    "viewDetails": "View details",
+    "opensInNewTab": "(opens in a new tab)",
+    "dataLastUpdated": "Data last updated {date}"
   }
 }

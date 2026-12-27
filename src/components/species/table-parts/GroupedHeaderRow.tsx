@@ -15,10 +15,8 @@ interface GroupedHeaderRowProps {
 }
 
 export function GroupedHeaderRow({ table }: GroupedHeaderRowProps) {
-  const imageColumnWidth = table.getAllColumns()[0]?.getSize() || 120;
-
   return (
-    <TableRow className="sticky top-0 z-30 bg-background border-b">
+    <TableRow className="bg-background border-b">
       {table.getAllColumns().map((column, index) => {
         const isImageColumn = index === 0;
         const isScientificNameColumn = index === 1;
@@ -41,7 +39,7 @@ export function GroupedHeaderRow({ table }: GroupedHeaderRowProps) {
             key={column.id}
             colSpan={groupColSpan}
             className={`
-              relative text-center
+              text-center
               ${
                 isImageColumn
                   ? "sticky left-0 bg-background z-40 border-r shadow-md"
@@ -55,13 +53,7 @@ export function GroupedHeaderRow({ table }: GroupedHeaderRowProps) {
               ${index === 2 ? "bg-background border-r shadow-md" : ""}
               ${column.id.includes("-") ? "border-l" : ""}
             `}
-            style={{
-              width:
-                groupColSpan > 1
-                  ? column.getSize() * groupColSpan
-                  : column.getSize(),
-              ...(isScientificNameColumn && { left: `${imageColumnWidth}px` }),
-            }}
+            style={isScientificNameColumn ? { left: "var(--scientific-column-left)" } : undefined}
           >
             {isGroupHeader ? (
               <div className="flex items-center justify-center gap-1">

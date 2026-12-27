@@ -18,8 +18,10 @@ export function getIUCNBadgeColor(category: string): string {
       return "bg-yellow-600 text-white";
     case "NT": // Near Threatened
     case "LR/nt": // Lower Risk/near threatened (old IUCN category)
+    case "V": // Vulnerable (legacy shorthand)
       return "bg-yellow-400 text-black";
     case "LC": // Least Concern
+    case "LR/lc": // Lower Risk/least concern (old IUCN category)
       return "bg-green-600 text-white";
     case "DD": // Data Deficient
       return "bg-gray-500 text-white";
@@ -35,10 +37,10 @@ export function getIUCNBadgeColor(category: string): string {
  * Get the badge color for Vietnamese legal categories
  */
 export function getVietnameseLegalBadgeColor(status: string): string {
-  if (status === "IB" || status === "IA") {
+  if (status === "CITES I" || status === "I" || status === "IB" || status === "IA") {
     return "bg-red-600";
   }
-  if (status === "IIA" || status === "IIB") {
+  if (status === "CITES II" || status === "II" || status === "IIA" || status === "IIB") {
     return "bg-yellow-600";
   }
   return "bg-transparent text-black";

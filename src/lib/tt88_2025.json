@@ -1,0 +1,3468 @@
+[
+  {
+    "id": "I-1",
+    "taxonId": "sp_delphinidae",
+    "publishedCommonName": "Họ cá heo biển (tất cả các loài, trừ cá heo trắng trung hoa - Sousa chinensis)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 1,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-2",
+    "taxonId": "sp_phocoenidae",
+    "publishedCommonName": "Họ cá heo chuột (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 2,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-3",
+    "taxonId": "sp_platanistidae",
+    "publishedCommonName": "Họ cá heo nước ngọt (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 3,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-4",
+    "taxonId": "sp_balaenopteridae",
+    "publishedCommonName": "Họ cá voi lưng gù (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 4,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-5",
+    "taxonId": "sp_ziphiidae",
+    "publishedCommonName": "Họ cá voi mõm khoằm (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 5,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-6",
+    "taxonId": "sp_physeteridae",
+    "publishedCommonName": "Họ cá voi nhỏ (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 6,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-7",
+    "taxonId": "sp_anguilla-bicolor",
+    "publishedCommonName": "Cá chình mun",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 7,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-8",
+    "taxonId": "sp_anguilla-japonica",
+    "publishedCommonName": "Cá chình nhật",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 8,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-9",
+    "taxonId": "sp_tenualosa-reevesii",
+    "publishedCommonName": "Cá cháy bắc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 9,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-10",
+    "taxonId": "sp_albula-vulpes",
+    "publishedCommonName": "Cá mòi đường",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 10,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-11",
+    "taxonId": "sp_ilisha-elongata",
+    "publishedCommonName": "Cá đé",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 11,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-12",
+    "taxonId": "sp_chitala-lopis",
+    "publishedCommonName": "Cá thát lát khổng lồ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 12,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-13",
+    "taxonId": "sp_semilabeo-obscurus",
+    "publishedCommonName": "Cá anh vũ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 13,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-14",
+    "taxonId": "sp_procypris-merus",
+    "publishedCommonName": "Cá chép gốc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 14,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-15",
+    "taxonId": "sp_catlocarpio-siamensis",
+    "publishedCommonName": "Cá hô",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 15,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-16",
+    "taxonId": "sp_balantiocheilos-ambusticauda",
+    "publishedCommonName": "Cá học trò",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 16,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-17",
+    "taxonId": "sp_cyprinus-hyperdorsalis",
+    "publishedCommonName": "Cá lợ thân cao (Cá lợ)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 17,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-18",
+    "taxonId": "sp_cyprinus-multitaeniata",
+    "publishedCommonName": "Cá lợ thân thấp",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 18,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-19",
+    "taxonId": "sp_luciocyprinus-langsoni",
+    "publishedCommonName": "Cá măng giả",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 19,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-20",
+    "taxonId": "sp_gyrinocheilus-aymonieri",
+    "publishedCommonName": "Cá may",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 20,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-21",
+    "taxonId": "sp_chanodichthys-flavipinnis",
+    "publishedCommonName": "Cá mè huế",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 21,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-22",
+    "taxonId": "sp_scleropages-formosus",
+    "publishedCommonName": "Cá mơn (Cá rồng)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 22,
+      "page": 58
+    },
+    "publishedName": "Scleropages Formosus",
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-23",
+    "taxonId": "sp_sinilabeo-graffeuilli",
+    "publishedCommonName": "Cá pạo (Cá mị)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 23,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-24",
+    "taxonId": "sp_neolisochilus-benasi",
+    "publishedCommonName": "Cá rai",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 24,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-25",
+    "taxonId": "sp_acrossocheilus-annamensis",
+    "publishedCommonName": "Cá trốc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 25,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-26",
+    "taxonId": "sp_cyprinus-dai",
+    "publishedCommonName": "Cá trữ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 26,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-27",
+    "taxonId": "sp_plecoglossus-altivelis",
+    "publishedCommonName": "Cá thơm",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 27,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-28",
+    "taxonId": "sp_pterocryptis-cucphuongensis",
+    "publishedCommonName": "Cá niết cúc phương",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 28,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-29",
+    "taxonId": "sp_pangasianodon-gigas",
+    "publishedCommonName": "Cá tra dầu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 29,
+      "page": 58
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-30",
+    "taxonId": "sp_ompok-bimaculatus",
+    "publishedCommonName": "Cá chen bầu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 30,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-31",
+    "taxonId": "sp_pangasius-sanitwongsei",
+    "publishedCommonName": "Cá vồ cờ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 31,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-32",
+    "taxonId": "sp_ompok-miostoma",
+    "publishedCommonName": "Cá sơn đài",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 32,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-33",
+    "taxonId": "sp_gyrinocheilus-pennocki",
+    "publishedCommonName": "Cá bám đá",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 33,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-33a",
+    "taxonId": "sp_probarbus-jullieni",
+    "publishedCommonName": "Cá trà sóc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": "33a",
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-34",
+    "taxonId": "sp_clarias-meladerma",
+    "publishedCommonName": "Cá trê tối",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 34,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-35",
+    "taxonId": "sp_clarias-batrachus",
+    "publishedCommonName": "Cá trê trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 35,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-36",
+    "taxonId": "sp_channa-asiatica",
+    "publishedCommonName": "Cá trèo đồi",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 36,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-37",
+    "taxonId": "sp_cheilinus-undulatus",
+    "publishedCommonName": "Cá bàng chài vân sóng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 37,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-38",
+    "taxonId": "sp_solenostomus-paradoxus",
+    "publishedCommonName": "Cá dao cạo",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 38,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-39",
+    "taxonId": "sp_cyttopsis-cypho",
+    "publishedCommonName": "Cá dây lưng gù",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 39,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-40",
+    "taxonId": "sp_aulostomus-chinensis",
+    "publishedCommonName": "Cá kèn trung quốc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 40,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-41",
+    "taxonId": "sp_scorpaenopsis-diabolus",
+    "publishedCommonName": "Cá mặt quỷ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 41,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-42",
+    "taxonId": "sp_mola-mola",
+    "publishedCommonName": "Cá mặt trăng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 42,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-43",
+    "taxonId": "sp_masturus-lanceolatus",
+    "publishedCommonName": "Cá mặt trăng đuôi nhọn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 43,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-44",
+    "taxonId": "sp_ateleopus-japonicus",
+    "publishedCommonName": "Cá nòng nọc nhật bản",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 44,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-45",
+    "taxonId": "sp_hippocampus-japonicus",
+    "publishedCommonName": "Cá ngựa nhật",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 45,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-46",
+    "taxonId": "sp_otolithoides-biauratus",
+    "publishedCommonName": "Cá đường (Cá sủ giấy)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 46,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-47",
+    "taxonId": "sp_plectorhynchus-flavomaculatus",
+    "publishedCommonName": "Cá kẽm chấm vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 47,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-48",
+    "taxonId": "sp_plectorhynchus-gibbosus",
+    "publishedCommonName": "Cá kẽm mép vẩy đen",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 48,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-49",
+    "taxonId": "sp_epinephelus-undulatostriatus",
+    "publishedCommonName": "Cá song vân giun",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 49,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-50",
+    "taxonId": "sp_bolbometopon-muricatum",
+    "publishedCommonName": "Cá mó đầu u",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 50,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-51",
+    "taxonId": "sp_cromileptes-altivelis",
+    "publishedCommonName": "Cá mú dẹt",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 51,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-52",
+    "taxonId": "sp_plectropomus-leopardus",
+    "publishedCommonName": "Cá mú chấm bé",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 52,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-53",
+    "taxonId": "sp_anyperodon-leucogrammicus",
+    "publishedCommonName": "Cá mú sọc trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 53,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-54",
+    "taxonId": "sp_pomacanthus-imperator",
+    "publishedCommonName": "Cá hoàng đế",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 54,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-55",
+    "taxonId": "sp_mobula-spp",
+    "publishedCommonName": "Các loài cá đuối nạng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 55,
+      "page": 59
+    },
+    "publishedName": "Mobula ssp.",
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-56",
+    "taxonId": "sp_manta-spp",
+    "publishedCommonName": "Các loài cá đuối ó mặt quỷ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 56,
+      "page": 59
+    },
+    "publishedName": "Manta ssp.",
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-57",
+    "taxonId": "sp_okamejei-kenojei",
+    "publishedCommonName": "Cá đuối quạt",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 57,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-59",
+    "taxonId": "sp_carcharhinus-albimarginatus",
+    "publishedCommonName": "Cá mập đầu bạc",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 59,
+      "page": 59
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-60",
+    "taxonId": "sp_sphyrna-lewini",
+    "publishedCommonName": "Cá mập đầu búa hình vỏ sò",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 60,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-61",
+    "taxonId": "sp_sphyrna-mokarran",
+    "publishedCommonName": "Cá mập đầu búa lớn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 61,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-62",
+    "taxonId": "sp_sphyrna-zygaena",
+    "publishedCommonName": "Cá mập đầu búa trơn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 62,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-62a",
+    "taxonId": "sp_eusphyra-blochii",
+    "publishedCommonName": "Cá mập đầu búa",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": "62a",
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-63",
+    "taxonId": "sp_carcharhinus-longimanus",
+    "publishedCommonName": "Cá mập đầu vây trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 63,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-64",
+    "taxonId": "sp_carcharhinus-melanopterus",
+    "publishedCommonName": "Cá mập đốm đen đỉnh đuôi",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 64,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-65",
+    "taxonId": "sp_carcharhinus-amblyrhynchoides",
+    "publishedCommonName": "Cá mập hiền",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 65,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-66",
+    "taxonId": "sp_carcharhinus-leucas",
+    "publishedCommonName": "Cá mập lơ cát",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 66,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-66a",
+    "taxonId": "sp_isurus-oxyrinchus",
+    "publishedCommonName": "Cá mập Mako vây ngắn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": "66a",
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-66b",
+    "taxonId": "sp_isurus-paucus",
+    "publishedCommonName": "Cá mập Mako vây dài",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": "66b",
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-67",
+    "taxonId": "sp_carcharhinus-falciformis",
+    "publishedCommonName": "Cá mập lụa",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 67,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-68",
+    "taxonId": "sp_carcharodon-carcharias",
+    "publishedCommonName": "Cá mập trắng lớn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 68,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-69",
+    "taxonId": "sp_cephaloscyllium-umbratile",
+    "publishedCommonName": "Cá nhám lông nhung",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 69,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-70",
+    "taxonId": "sp_etmopterus-lucifer",
+    "publishedCommonName": "Cá nhám nâu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 70,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-71",
+    "taxonId": "sp_stegostoma-fasciatum",
+    "publishedCommonName": "Cá nhám nhu mì",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 71,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-72",
+    "taxonId": "sp_rhizoprionodon-acutus",
+    "publishedCommonName": "Cá nhám răng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 72,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-73",
+    "taxonId": "sp_lamna-nasus",
+    "publishedCommonName": "Cá nhám thu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 73,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-74",
+    "taxonId": "sp_pseudocarcharias-kamoharai",
+    "publishedCommonName": "Cá nhám thu/cá mập sâu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 74,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-75",
+    "taxonId": "sp_rhincodon-typus",
+    "publishedCommonName": "Cá nhám voi",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 75,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-76",
+    "taxonId": "sp_pristidae-spp",
+    "publishedCommonName": "Các loài cá đao",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 76,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-77",
+    "taxonId": "sp_alopias-spp",
+    "publishedCommonName": "Các loài cá mập đuôi dài",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 77,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-77a",
+    "taxonId": "sp_prionace-glauca",
+    "publishedCommonName": "Cá mập xanh",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": "77a",
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-77b",
+    "taxonId": "sp_glaucostegus-spp",
+    "publishedCommonName": "Các loài cá giống thường",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": "77b",
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-77c",
+    "taxonId": "sp_rhinidae-spp",
+    "publishedCommonName": "Các loài thuộc họ cá giống sao",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": "77c",
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-78",
+    "taxonId": "sp_margaritanopsis-laosensis",
+    "publishedCommonName": "Trai bầu dục cánh cung",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 78,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-79",
+    "taxonId": "sp_gibbosula-crassa",
+    "publishedCommonName": "Trai cóc dày",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 79,
+      "page": 60
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-80",
+    "taxonId": "sp_lamprotula-blaisei",
+    "publishedCommonName": "Trai cóc hình lá",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 80,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-81",
+    "taxonId": "sp_cuneopsis-demangei",
+    "publishedCommonName": "Trai cóc nhẵn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 81,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-82",
+    "taxonId": "sp_protunio-messageri",
+    "publishedCommonName": "Trai cóc vuông",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 82,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-83",
+    "taxonId": "sp_contradens-fultoni",
+    "publishedCommonName": "Trai mẫu sơn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 83,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-84",
+    "taxonId": "sp_pseudobaphia-banggiangensis",
+    "publishedCommonName": "Trai sông bằng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 84,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-85",
+    "taxonId": "sp_tridacna-spp",
+    "publishedCommonName": "Các loài trai tai tượng",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 85,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-86",
+    "taxonId": "sp_nautilidae",
+    "publishedCommonName": "Họ ốc anh vũ (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 86,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-87",
+    "taxonId": "sp_tectus-niloticus",
+    "publishedCommonName": "Ốc đụn cái",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 87,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-88",
+    "taxonId": "sp_tectus-pyramis",
+    "publishedCommonName": "Ốc đụn đực",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 88,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-89",
+    "taxonId": "sp_cremnoconchus-messageri",
+    "publishedCommonName": "Ốc mút vệt nâu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 89,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-90",
+    "taxonId": "sp_cypraea-argus",
+    "publishedCommonName": "Ốc sứ mắt trĩ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 90,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-91",
+    "taxonId": "sp_charonia-tritonis",
+    "publishedCommonName": "Ốc tù và",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 91,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-92",
+    "taxonId": "sp_turbo-marmoratus",
+    "publishedCommonName": "Ốc xà cừ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 92,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-93",
+    "taxonId": "sp_scleractinia",
+    "publishedCommonName": "Bộ san hô đá (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 93,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-94",
+    "taxonId": "sp_stolonifera",
+    "publishedCommonName": "Bộ san hô cứng (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 94,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-95",
+    "taxonId": "sp_antipatharia",
+    "publishedCommonName": "Bộ san hô đen (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 95,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-96",
+    "taxonId": "sp_gorgonacea",
+    "publishedCommonName": "Bộ san hô sừng (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 96,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-97",
+    "taxonId": "sp_helioporacea",
+    "publishedCommonName": "Bộ san hô xanh (tất cả các loài)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 97,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-98",
+    "taxonId": "sp_heterocentrotus-mammillatus",
+    "publishedCommonName": "Cầu gai đá",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 98,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-99",
+    "taxonId": "sp_thelenota-anax",
+    "publishedCommonName": "Hải sâm hổ phách",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 99,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-100",
+    "taxonId": "sp_thelenota-ananas",
+    "publishedCommonName": "Hải sâm lựu",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 100,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-101",
+    "taxonId": "sp_actinopyga-mauritiana",
+    "publishedCommonName": "Hải sâm mít hoa (Hải sâm dừa)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 101,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-102",
+    "taxonId": "sp_holothuria-scabra",
+    "publishedCommonName": "Hải sâm trắng (Hải sâm cát)",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 102,
+      "page": 61
+    },
+    "publishedName": "Holothuria (Metriatyla) scabra",
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-103",
+    "taxonId": "sp_microthele-nobilis",
+    "publishedCommonName": "Hải sâm vú",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 103,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-104",
+    "taxonId": "sp_halophila-beccarii",
+    "publishedCommonName": "Cỏ nàn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 104,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-105",
+    "taxonId": "sp_halophila-decipiens",
+    "publishedCommonName": "Cỏ xoan đơn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 105,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-106",
+    "taxonId": "sp_syringodium-izoetifolium",
+    "publishedCommonName": "Cỏ lăn biển",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 106,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-107",
+    "taxonId": "sp_kappaphycus-striatum",
+    "publishedCommonName": "Rong bắp sú",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 107,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-108",
+    "taxonId": "sp_scinaia-boergesenii",
+    "publishedCommonName": "Rong bong bóng đỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 108,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-109",
+    "taxonId": "sp_hydropuntia-eucheumoides",
+    "publishedCommonName": "Rong câu chân vịt",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 109,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-110",
+    "taxonId": "sp_gracilaria-arcuata",
+    "publishedCommonName": "Rong câu cong",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 110,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-111",
+    "taxonId": "sp_gracilaria-textorii",
+    "publishedCommonName": "Rong câu dẹp",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 111,
+      "page": 61
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-112",
+    "taxonId": "sp_gracilaria-rubra",
+    "publishedCommonName": "Rong câu đỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 112,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-113",
+    "taxonId": "sp_gracilaria-blodgettii",
+    "publishedCommonName": "Rong câu gậy",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 113,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-114",
+    "taxonId": "sp_cryptonemia-undulata",
+    "publishedCommonName": "Rong chân vịt nhăn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 114,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-115",
+    "taxonId": "sp_hypnea-boergesenii",
+    "publishedCommonName": "Rong đông gai dày",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 115,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-116",
+    "taxonId": "sp_hypnea-cornuta",
+    "publishedCommonName": "Rong đông sao",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 116,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-117",
+    "taxonId": "sp_halymenia-dilatata",
+    "publishedCommonName": "Rong hồng mạc nhăn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 117,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-118",
+    "taxonId": "sp_halymenia-maculata",
+    "publishedCommonName": "Rong hồng mạc trơn",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 118,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-119",
+    "taxonId": "sp_betaphycus-gelatinum",
+    "publishedCommonName": "Rong hồng vân",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 119,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-120",
+    "taxonId": "sp_eucheuma-arnoldii",
+    "publishedCommonName": "Rong hồng vân thỏi",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 120,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-121",
+    "taxonId": "sp_kappaphycus-cottonii",
+    "publishedCommonName": "Rong kỳ lân",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 121,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-122",
+    "taxonId": "sp_sargassum-quinhonensis",
+    "publishedCommonName": "Rong mơ",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 122,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-123",
+    "taxonId": "sp_sargassum-tenerrimum",
+    "publishedCommonName": "Rong mơ mềm",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 123,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-124",
+    "taxonId": "sp_helminthocladia-australis",
+    "publishedCommonName": "Rong nhớt",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 124,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-125",
+    "taxonId": "sp_eucheuma-denticulatum",
+    "publishedCommonName": "Rong sụn gai",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 125,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "I-126",
+    "taxonId": "sp_bangia-fuscopurpurea",
+    "publishedCommonName": "Rong tóc tiên",
+    "reference": {
+      "appendix": "III",
+      "section": "I",
+      "number": 126,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "I"
+      }
+    ]
+  },
+  {
+    "id": "II-1",
+    "taxonId": "sp_spinibarbus-denticulatus",
+    "publishedCommonName": "Cá bỗng",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 1,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-2",
+    "taxonId": "sp_paraspinibarbus-macracanthus",
+    "publishedCommonName": "Cá cầy",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 2,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 40
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-3",
+    "taxonId": "sp_elops-saurus",
+    "publishedCommonName": "Cá cháo biển",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 3,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-4",
+    "taxonId": "sp_megalops-cyprinoides",
+    "publishedCommonName": "Cá cháo lớn",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 4,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/3–1/6",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-5",
+    "taxonId": "sp_spinibarbus-hollandi",
+    "publishedCommonName": "Cá chày đất",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 5,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-6",
+    "taxonId": "sp_bagarius-rutilus",
+    "publishedCommonName": "Cá chiên",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 6,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/7",
+          "minimumSizeCm": 45
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-7",
+    "taxonId": "sp_bagarius-yarrelli",
+    "publishedCommonName": "Cá chiên bạc",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 7,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 45
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-8",
+    "taxonId": "sp_anguilla-marmorata",
+    "publishedCommonName": "Cá chình hoa",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 8,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/3–30/4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-9",
+    "taxonId": "sp_anguilla-borneensis",
+    "publishedCommonName": "Cá chình nhọn",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 9,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/3–30/4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-10",
+    "taxonId": "sp_chitala-ornata",
+    "publishedCommonName": "Cá còm (cá nàng hai)",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 10,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/5–30/10",
+          "minimumSizeCm": 40
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-11",
+    "taxonId": "sp_chitala-blanci",
+    "publishedCommonName": "Cá còm hoa (Thát lát cườm)",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 11,
+      "page": 62
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/5–30/10",
+          "minimumSizeCm": 40
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-12",
+    "taxonId": "sp_puntioplites-bulu",
+    "publishedCommonName": "Cá dảnh bông",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 12,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/6–31/10",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-13",
+    "taxonId": "sp_cirrhinus-microlepis",
+    "publishedCommonName": "Cá duồng",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 13,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-14",
+    "taxonId": "sp_cosmochilus-harmandi",
+    "publishedCommonName": "Cá duồng bay",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 14,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/6–31/9",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-15",
+    "taxonId": "sp_morulius-chrysophekadion",
+    "publishedCommonName": "Cá ét mọi",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 15,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/5–31/9",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-16",
+    "taxonId": "sp_barbonymus-altus",
+    "publishedCommonName": "Cá he vàng",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 16,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/6–31/9",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-17",
+    "taxonId": "sp_barbonymus-schwanenfeldii",
+    "publishedCommonName": "Cá he đỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 17,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/9",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-18",
+    "taxonId": "sp_sinilabeo-tonkinensis",
+    "publishedCommonName": "Cá hỏa",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 18,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "minimumSizeCm": 43
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-19",
+    "taxonId": "sp_datnioides-microlepis",
+    "publishedCommonName": "Cá hường",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 19,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-20",
+    "taxonId": "sp_datnioides-quadrifasciatus",
+    "publishedCommonName": "Cá hường vện",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 20,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/6–31/8",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-21",
+    "taxonId": "sp_hemibagrus-guttatus",
+    "publishedCommonName": "Cá lăng (Cá lăng chấm)",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 21,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/7",
+          "minimumSizeCm": 56
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-22",
+    "taxonId": "sp_hemibagrus-pluriradiatus",
+    "publishedCommonName": "Cá lăng đen",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 22,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/7",
+          "minimumSizeCm": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-23",
+    "taxonId": "sp_elopichthys-bambusa",
+    "publishedCommonName": "Cá măng (Cá măng đậm)",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 23,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/7"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-24",
+    "taxonId": "sp_chanos-chanos",
+    "publishedCommonName": "Cá măng sữa",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 24,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/3–31/5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-25",
+    "taxonId": "sp_knonsirus-punctatus",
+    "publishedCommonName": "Cá mòi cờ chấm",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 25,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-26",
+    "taxonId": "sp_clupanodon-thrissa",
+    "publishedCommonName": "Cá mòi cờ hoa (Cá mòi cờ)",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 26,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-27",
+    "taxonId": "sp_anodontosma-chacunda",
+    "publishedCommonName": "Cá mòi không răng",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 27,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/11–30/1",
+          "minimumSizeCm": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-28",
+    "taxonId": "sp_nematalosa-nasus",
+    "publishedCommonName": "Cá mòi mõm tròn",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 28,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/7"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-29",
+    "taxonId": "sp_bangana-behri",
+    "publishedCommonName": "Cá mõm trâu",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 29,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/5–31/9",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-30",
+    "taxonId": "sp_cranoglamis-bouderius",
+    "publishedCommonName": "Cá ngạnh",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 30,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "minimumSizeCm": 21
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-31",
+    "taxonId": "sp_tor-mekongensis",
+    "publishedCommonName": "Cá ngựa",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 31,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/6–31/10",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-32",
+    "taxonId": "sp_tor-brevifilis",
+    "publishedCommonName": "Cá ngựa bắc",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 32,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-33",
+    "taxonId": "sp_hampala-macrolepidota",
+    "publishedCommonName": "Cá ngựa nam",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 33,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "minimumSizeCm": 18
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-34",
+    "taxonId": "sp_tor-tambroides",
+    "publishedCommonName": "Cá ngựa xám",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 34,
+      "page": 63
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-35",
+    "taxonId": "sp_sinilabeo-lemassoni",
+    "publishedCommonName": "Cá rầm xanh",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 35,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "minimumSizeCm": 25
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-36",
+    "taxonId": "sp_onychostoma-gerlachi",
+    "publishedCommonName": "Cá sỉnh (niên)",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 36,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-37",
+    "taxonId": "sp_onychostoma-laticeps",
+    "publishedCommonName": "Cá sỉnh gai",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 37,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-38",
+    "taxonId": "sp_boesemania-microlepis",
+    "publishedCommonName": "Cá sủ",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 38,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 60
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-39",
+    "taxonId": "sp_datnioides-pulcher",
+    "publishedCommonName": "Cá thái hổ",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 39,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/6–31/8",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-41",
+    "taxonId": "sp_ompok-siluroides",
+    "publishedCommonName": "Cá trèn",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 41,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–31/8",
+          "minimumSizeCm": 40
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-42",
+    "taxonId": "sp_megalobrama-terminalis",
+    "publishedCommonName": "Cá vền",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 42,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "minimumSizeCm": 23
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-43",
+    "taxonId": "sp_schindleria-praematura",
+    "publishedCommonName": "Cá kim",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 43,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/6–31/7"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-44",
+    "taxonId": "sp_hippocampus-trimaculatus",
+    "publishedCommonName": "Cá ngựa chấm",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 44,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/5–1/8",
+          "minimumSizeCm": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-45",
+    "taxonId": "sp_hippocampus-kuda",
+    "publishedCommonName": "Cá ngựa đen",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 45,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/9–1/12",
+          "minimumSizeCm": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-46",
+    "taxonId": "sp_hippocampus-histrix",
+    "publishedCommonName": "Cá ngựa gai",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 46,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/5–1/8",
+          "minimumSizeCm": 15
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-47",
+    "taxonId": "sp_hippocampus-kelloggi",
+    "publishedCommonName": "Cá ngựa ken lô",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 47,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/5–1/8",
+          "minimumSizeCm": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-48",
+    "taxonId": "sp_epinephelus-fuscoguttatus",
+    "publishedCommonName": "Cá mú hoa nâu",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 48,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/3–1/6",
+          "minimumSizeCm": 40
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-49",
+    "taxonId": "sp_collichthys-lucidus",
+    "publishedCommonName": "Cá đù đầu lớn",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 49,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/1–30/4",
+          "minimumSizeCm": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-50",
+    "taxonId": "sp_gecarcoidea-lalandii",
+    "publishedCommonName": "Cua đá",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 50,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "minimumSizeCm": 7,
+          "sizeMarker": "*"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-51",
+    "taxonId": "sp_ranina-ranina",
+    "publishedCommonName": "Cua hoàng đế",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 51,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "minimumSizeCm": 10,
+          "sizeMarker": "*"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-52",
+    "taxonId": "sp_panulirus-ornatus",
+    "publishedCommonName": "Tôm hùm bông",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 52,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-53",
+    "taxonId": "sp_panulirus-homarus",
+    "publishedCommonName": "Tôm hùm đá",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 53,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-54",
+    "taxonId": "sp_panulirus-longipes",
+    "publishedCommonName": "Tôm hùm đỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 54,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-55",
+    "taxonId": "sp_linuparus-trigonus",
+    "publishedCommonName": "Tôm hùm kiếm ba góc",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 55,
+      "page": 64
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-56",
+    "taxonId": "sp_palinurellus-gundlachi-wieneckii",
+    "publishedCommonName": "Tôm hùm lông đỏ",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 56,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-57",
+    "taxonId": "sp_panulirus-versicolor",
+    "publishedCommonName": "Tôm hùm sen",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 57,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-58",
+    "taxonId": "sp_ibacus-ciliatus",
+    "publishedCommonName": "Tôm vỗ biển sâu",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 58,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-59",
+    "taxonId": "sp_thenus-orientalis",
+    "publishedCommonName": "Tôm vỗ dẹp trắng",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 59,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "II-60",
+    "taxonId": "sp_parribacus-antarcticus",
+    "publishedCommonName": "Tôm vỗ xanh",
+    "reference": {
+      "appendix": "III",
+      "section": "II",
+      "number": 60,
+      "page": 65
+    },
+    "statuses": [
+      {
+        "categoryId": "aquatic-group",
+        "code": "II",
+        "harvest": {
+          "closedSeason": "1/4–30/5"
+        }
+      }
+    ]
+  }
+]

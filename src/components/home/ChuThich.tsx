@@ -102,8 +102,22 @@ export default function ChuThich({ selectedDocuments = [] }: ChuThichProps) {
                     <ExternalLink className="h-4 w-4" />
                   </a>
                 </div>
-                <p className="text-xs mb-2">{doc.name[locale]}</p>
-                {/* <p className="text-xs">{doc.description[locale]}</p> */}
+                {doc.name[locale] !== doc.shortName[locale] && (
+                  <p className="text-xs mb-2">{doc.name[locale]}</p>
+                )}
+                {doc.lastUpdatedOn && (
+                  <p className="mb-2 text-xs text-muted-foreground">
+                    {t("lookup.dataLastUpdated", {
+                      date: new Intl.DateTimeFormat(locale, {
+                        dateStyle: "medium",
+                        timeZone: "UTC",
+                      }).format(new Date(doc.lastUpdatedOn)),
+                    })}
+                  </p>
+                )}
+                {doc.description?.[locale] && (
+                  <p className="mb-2 text-xs">{doc.description[locale]}</p>
+                )}
               </div>
             ))}
           </div>

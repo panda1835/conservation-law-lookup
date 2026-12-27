@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState, type CSSProperties } from "react";
 import {
   useReactTable,
   getCoreRowModel,
@@ -42,7 +42,6 @@ import { SpeciesTableBody } from "./table-parts/SpeciesTableBody";
 interface SpeciesTableProps {
   filteredData: ExtendedSpecies[];
   selectedDocuments: string[];
-  documentLawCategories: Record<string, string[]>;
   showTaxonomicDetails: TaxonomicDetails;
   searchTerm: string;
   locale: string;
@@ -53,7 +52,6 @@ interface SpeciesTableProps {
 export const SpeciesTable = ({
   filteredData,
   selectedDocuments,
-  documentLawCategories,
   showTaxonomicDetails,
   searchTerm,
   locale,
@@ -62,6 +60,8 @@ export const SpeciesTable = ({
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   onExportCSV,
 }: SpeciesTableProps) => {
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const headerRef = useRef<HTMLTableSectionElement>(null);
   const [sorting, setSorting] = useState<SortingState>([]);
   const [columnFilters, setColumnFilters] = useState<ColumnFiltersState>([]);
   const [columnResizeMode] = useState<ColumnResizeMode>("onChange");
@@ -83,7 +83,6 @@ export const SpeciesTable = ({
     cols.push(
       ...createLegalDocumentColumns(
         selectedDocuments,
-        documentLawCategories,
         locale,
         t
       )
@@ -93,7 +92,6 @@ export const SpeciesTable = ({
   }, [
     selectedDocuments,
     showTaxonomicDetails,
-    documentLawCategories,
     locale,
     t,
   ]);
@@ -114,6 +112,16 @@ export const SpeciesTable = ({
     enableColumnResizing: true,
   });
 
+  const visibleColumns = table.getVisibleLeafColumns();
+  const tableWidth = table.getTotalSize();
+  const extraColumnWidth = `max(0px, (100cqw - ${tableWidth}px) / ${visibleColumns.length})`;
+  const imageWidth = table.getColumn("image")?.getSize() ?? 120;
+  const tableStyle = {
+    minWidth: tableWidth,
+    tableLayout: "fixed",
+    "--scientific-column-left": `calc(${imageWidth}px + ${extraColumnWidth})`,
+  } as CSSProperties;
+
   if (selectedDocuments.length === 0) {
     return (
       <Card>
@@ -127,8 +135,8 @@ export const SpeciesTable = ({
   }
 
   return (
-    <Card>
-      <CardHeader>
+    <Card className="h-[calc(100dvh-3rem)] min-h-0 scroll-my-6">
+      <CardHeader className="shrink-0">
         <div className="flex justify-between items-start">
           <div className="flex-1">
             <CardTitle>{t("table.title")}</CardTitle>
@@ -162,22 +170,31 @@ export const SpeciesTable = ({
           </Button> */}
         </div>
       </CardHeader>
-      <CardContent>
-        <div className="w-full overflow-x-auto overflow-y-auto max-h-[600px] border rounded-md">
-          <div style={{ minWidth: "1200px" }}>
-            <Table style={{ tableLayout: "fixed" }}>
-              <TableHeader>
-                <GroupedHeaderRow table={table} />
-                <ColumnHeaderRow table={table} />
-                <FilterRow table={table} locale={locale} />
-              </TableHeader>
-              <SpeciesTableBody
-                table={table}
-                columnsLength={columns.length}
-                t={t}
-              />
-            </Table>
-          </div>
+      <CardContent className="flex min-h-0 flex-1 flex-col">
+        <div ref={scrollRef} className="min-h-0 w-full flex-1 overflow-auto rounded-md border [container-type:inline-size]">
+          <Table
+            containerClassName="overflow-visible"
+            className="border-separate border-spacing-0 [&_tbody_td]:border-b [&_tbody_tr:last-child_td]:border-b-0"
+            style={tableStyle}
+          >
+            <colgroup>
+              {visibleColumns.map((column) => (
+                <col key={column.id} style={{ width: `calc(${column.getSize()}px + ${extraColumnWidth})` }} />
+              ))}
+            </colgroup>
+            <TableHeader ref={headerRef} className="sticky top-0 z-30 bg-card [&_th]:border-b [&_th]:bg-card">
+              <GroupedHeaderRow table={table} />
+              <ColumnHeaderRow table={table} />
+              <FilterRow table={table} locale={locale} />
+            </TableHeader>
+            <SpeciesTableBody
+              table={table}
+              columnsLength={columns.length}
+              scrollRef={scrollRef}
+              headerRef={headerRef}
+              t={t}
+            />
+          </Table>
         </div>
       </CardContent>
     </Card>

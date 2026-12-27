@@ -9,10 +9,8 @@ interface FilterRowProps {
 }
 
 export function FilterRow({ table, locale }: FilterRowProps) {
-  const imageColumnWidth = table.getAllColumns()[0]?.getSize() || 90;
-
   return (
-    <TableRow className="sticky top-[80px] z-30 bg-background border-b">
+    <TableRow className="bg-background border-b">
       {table.getAllColumns().map((column, index) => {
         const isImageColumn = index === 0;
         const isScientificNameColumn = index === 1;
@@ -35,10 +33,7 @@ export function FilterRow({ table, locale }: FilterRowProps) {
               ${index === 2 ? "bg-background border-r shadow-md" : ""}
               ${column.id.includes("-") ? "border-l" : ""}
             `}
-            style={{
-              width: column.getSize(),
-              ...(isScientificNameColumn && { left: `${imageColumnWidth}px` }),
-            }}
+            style={isScientificNameColumn ? { left: "var(--scientific-column-left)" } : undefined}
           >
             {column.getCanFilter() ? (
               <ColumnFilter

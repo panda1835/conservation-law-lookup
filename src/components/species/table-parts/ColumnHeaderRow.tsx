@@ -7,14 +7,12 @@ interface ColumnHeaderRowProps {
 }
 
 export function ColumnHeaderRow({ table }: ColumnHeaderRowProps) {
-  const imageColumnWidth = table.getAllColumns()[0]?.getSize() || 120;
-
   return (
     <>
       {table.getHeaderGroups().map((headerGroup) => (
         <TableRow
           key={headerGroup.id}
-          className="sticky top-[40px] z-30 bg-background"
+          className="bg-background"
         >
           {headerGroup.headers.map((header, index) => {
             const isImageColumn = index === 0;
@@ -24,7 +22,7 @@ export function ColumnHeaderRow({ table }: ColumnHeaderRowProps) {
               <TableHead
                 key={header.id}
                 className={`
-                  relative
+                  ${isImageColumn || isScientificNameColumn ? "" : "relative"}
                   ${
                     isImageColumn
                       ? "sticky left-0 bg-background z-40 border-r shadow-md"
@@ -39,12 +37,7 @@ export function ColumnHeaderRow({ table }: ColumnHeaderRowProps) {
                   ${index > 2 ? "text-center" : ""}
                   ${header.column.id.includes("-") ? "border-l" : ""}
                 `}
-                style={{
-                  width: header.getSize(),
-                  ...(isScientificNameColumn && {
-                    left: `${imageColumnWidth}px`,
-                  }),
-                }}
+                style={isScientificNameColumn ? { left: "var(--scientific-column-left)" } : undefined}
               >
                 {header.isPlaceholder
                   ? null

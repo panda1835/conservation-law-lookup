@@ -56,7 +56,7 @@ export function createScientificNameColumn(t: TranslationFunction) {
         </div>
       );
     },
-    size: 200,
+    size: 160,
     minSize: 120,
     maxSize: 400,
   });
@@ -70,6 +70,7 @@ export function createCommonNameColumn(t: TranslationFunction) {
     ),
     cell: (info) => {
       const species = info.row.original;
+      const commonAliases = species.aliases?.common_name || [];
       return (
         <div className="text-sm">
           <div className="text-wrap">{info.getValue()}</div>
@@ -78,10 +79,15 @@ export function createCommonNameColumn(t: TranslationFunction) {
               {species.common_name.note}
             </div>
           )}
+          {commonAliases.length > 0 && (
+            <div className="text-blue-400 text-xs text-wrap mt-1">
+              {commonAliases.join(", ")}
+            </div>
+          )}
         </div>
       );
     },
-    size: 220,
+    size: 160,
     minSize: 120,
     maxSize: 400,
   });
