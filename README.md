@@ -171,3 +171,33 @@ after retries stops the run before publishing.
   catalog records. Review the preview before replacing the source's listing file.
 - Run `python src/scripts/utils/images_csv_to_json.py input.csv output.json`
   to build the image index from an attribution CSV.
+
+## Public API
+
+The read-only JSON API uses the same catalog and source listings as the website. It requires no API key. The interactive reference is available at `/en/api-docs` and `/vi/api-docs`.
+
+| Endpoint | Response |
+| --- | --- |
+| `GET /api/v1/sources` | `data` contains source IDs, bilingual names, official URLs, status categories, and available dates. |
+| `GET /api/v1/species` | `data` contains species summaries with stable IDs, scientific and common names, and matching source IDs. `pagination` contains `page`, `limit`, `total`, and `totalPages`. |
+| `GET /api/v1/species/{id}` | `data` contains the species summary, taxonomy, aliases, name notes, source-specific listings, and image credits. |
+
+Species search accepts the following optional parameters.
+
+| Parameter | Behavior |
+| --- | --- |
+| `q` | Matches part of a scientific, common, published, or alternate name. Matches ignore case and Vietnamese diacritics. |
+| `source` | Filters to one ID from `/api/v1/sources`, such as `tt85-2025`, `iucn`, or `cites`. Omit it to include all enabled sources. |
+| `status` | Matches a whole source status code, ignoring case. For example, `IB` only matches a listing with the code `IB`. Omit it to include all status codes. |
+| `page` | A positive page number. Defaults to `1`. |
+| `limit` | The page size, between `1` and `100`. Defaults to `25`. |
+
+```sh
+curl 'http://localhost:3000/api/v1/sources'
+curl 'http://localhost:3000/api/v1/species?q=elephas&source=tt85-2025&limit=10'
+curl 'http://localhost:3000/api/v1/species/sp_elephas-maximus'
+```
+
+Each detail listing includes its `sourceId` and an array of statuses. Join each status’s `categoryId` to the categories for the same source. When a source and a status are both specified, they must match the same listing.
+
+Invalid search parameters return HTTP 400. Unknown species IDs return HTTP 404. Both use a JSON `error` field. Successful responses can be cached for five minutes in browsers and one hour in shared caches.

@@ -12,10 +12,7 @@ import { useCSVExport } from "@/hooks/useCSVExport";
 import { LEGAL_DOCUMENTS, documentsById, type Language } from "@/data/legalDocuments";
 import type { TaxonomicDetails } from "@/types/species";
 
-const sourceSlugs = new Map(LEGAL_DOCUMENTS.map(({ id, kind, issuedOn }) => [
-  id,
-  kind === "legal" && issuedOn ? `${id}-${issuedOn.slice(0, 4)}` : id,
-]));
+const sourceSlugs = new Map(LEGAL_DOCUMENTS.map(({ id, slug }) => [id, slug]));
 const sourceIdsBySlug = new Map([...sourceSlugs].map(([id, slug]) => [slug, id]));
 
 function writeSources(sources: string, replace: boolean) {

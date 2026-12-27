@@ -36,6 +36,13 @@ export interface Listing {
   publishedCommonName?: string;
   sourceScientificName?: string;
   note?: string;
+  assessment?: {
+    assessmentId?: number;
+    sisId?: number;
+    year?: string;
+    scientificName?: string;
+    scope?: string;
+  };
   reference?: {
     appendix: string;
     section: string;
@@ -85,6 +92,7 @@ interface SourceCategory {
 
 interface LegalDocument {
   id: string;
+  slug: string;
   kind: string;
   name: LocalizedName;
   shortName: LocalizedName;
@@ -93,6 +101,7 @@ interface LegalDocument {
   listings: Listing[];
   url: string;
   issuedOn?: string;
+  effectiveOn?: string;
   lastUpdatedOn?: string;
   description?: LocalizedName;
 }
@@ -114,15 +123,19 @@ const listingFiles: Record<string, Listing[]> = {
 
 const taxa = new Map(speciesMasterData.map(({ id, ...taxon }) => [id, taxon]));
 
+export function getCatalogSpecies(id: string): Species | undefined {
+  const taxon = taxa.get(id);
+  return taxon && { ...taxon, species_id: id };
+}
+
 export function speciesForListing(listing: Listing): Species {
-  const taxon = taxa.get(listing.taxonId);
+  const taxon = getCatalogSpecies(listing.taxonId);
   if (!taxon) {
     throw new Error(`Unknown taxon ${listing.taxonId} in listing ${listing.id}`);
   }
 
   return {
     ...taxon,
-    species_id: listing.taxonId,
     scientific_name: {
       ...taxon.scientific_name,
       value: listing.publishedName ?? taxon.scientific_name.value,
@@ -141,7 +154,10 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = sources
     if (!listings) {
       throw new Error(`Missing listings for source ${source.id}`);
     }
-    return { ...source, listings };
+    const slug = source.kind === "legal" && "issuedOn" in source && source.issuedOn
+      ? `${source.id}-${source.issuedOn.slice(0, 4)}`
+      : source.id;
+    return { ...source, slug, listings };
   });
 
 export const documentsById = new Map(LEGAL_DOCUMENTS.map((doc) => [doc.id, doc]));
