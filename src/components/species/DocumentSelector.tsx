@@ -18,33 +18,43 @@ export const DocumentSelector = ({
   locale,
   t,
 }: DocumentSelectorProps) => (
-  <div className="space-y-2">
+  <div className="space-y-6">
     <Label className="text-base font-semibold mb-3">
       {t("controls.legalDocuments")}
     </Label>
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-3 space-y-2 md:space-y-0">
-      {LEGAL_DOCUMENTS.map((doc) => (
-        <div key={doc.id} className="flex items-center space-x-2">
-          <Checkbox
-            id={doc.id}
-            checked={selectedDocuments.includes(doc.id)}
-            onCheckedChange={(checked) =>
-              handleDocumentChange(doc.id, checked as boolean)
-            }
-          />
-          <Label
-            htmlFor={doc.id}
-            className="text-sm font-medium leading-snug peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
-          >
-            {doc.speciesGroup
-              ? `${doc.shortName[locale as Language]} · ${doc.speciesGroup[locale as Language]}`
-              : doc.name[locale as Language].split(":")[0]} ({doc.kind === "treaty"
-              ? new Set(doc.listings.map((listing) => listing.taxonId)).size
-              : doc.listings.length}{" "}
-            {t("results.species")})
-          </Label>
-        </div>
-      ))}
-    </div>
+    {(["legal", "treaty", "assessment"] as const).map((kind) => {
+      const documents = LEGAL_DOCUMENTS.filter((doc) => doc.kind === kind);
+      if (documents.length === 0) return null;
+
+      return (
+        <fieldset key={kind} className="space-y-2">
+          <legend className="mb-2 text-sm font-semibold">{t(`lookup.${kind}`)}</legend>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 space-y-2 md:space-y-0">
+            {documents.map((doc) => (
+              <div key={doc.id} className="flex items-center space-x-2">
+                <Checkbox
+                  id={doc.id}
+                  checked={selectedDocuments.includes(doc.id)}
+                  onCheckedChange={(checked) =>
+                    handleDocumentChange(doc.id, checked as boolean)
+                  }
+                />
+                <Label
+                  htmlFor={doc.id}
+                  className="text-sm font-medium leading-snug peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                >
+                  {doc.speciesGroup
+                    ? `${doc.shortName[locale as Language]} · ${doc.speciesGroup[locale as Language]}`
+                    : doc.name[locale as Language].split(":")[0]} ({doc.kind === "treaty"
+                    ? new Set(doc.listings.map((listing) => listing.taxonId)).size
+                    : doc.listings.length}{" "}
+                  {t("results.species")})
+                </Label>
+              </div>
+            ))}
+          </div>
+        </fieldset>
+      );
+    })}
   </div>
 );

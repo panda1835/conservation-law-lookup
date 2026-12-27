@@ -56,7 +56,7 @@ export function createScientificNameColumn(t: TranslationFunction) {
         </div>
       );
     },
-    size: 200,
+    size: 160,
     minSize: 120,
     maxSize: 400,
   });
@@ -87,7 +87,7 @@ export function createCommonNameColumn(t: TranslationFunction) {
         </div>
       );
     },
-    size: 220,
+    size: 160,
     minSize: 120,
     maxSize: 400,
   });

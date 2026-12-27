@@ -1,4 +1,5 @@
 import { Badge } from "@/components/ui/badge";
+import { ExternalLink } from "lucide-react";
 import {
   getIUCNBadgeColor,
   getVietnameseLegalBadgeColor,
@@ -56,8 +57,14 @@ export function StatusBadgeCell({
             target="_blank"
             rel="noopener noreferrer"
             title={iucnLabel}
+            className="group inline-flex flex-col items-center gap-1"
           >
             {badgeContent}
+            <span className="flex items-center gap-1 text-xs text-blue-600 group-hover:underline dark:text-blue-400">
+              {t("lookup.viewDetails")}
+              <ExternalLink className="size-3 shrink-0" aria-hidden="true" />
+              <span className="sr-only">{t("lookup.opensInNewTab")}</span>
+            </span>
           </a>
         ) : (
           badgeContent

@@ -112,5 +112,12 @@
   "iucnLegend": {
     "title": "Các hạng mục Danh sách Đỏ IUCN",
     "description": "Các hạng mục của Danh sách Đỏ IUCN thể hiện mức độ nguy cơ tuyệt chủng của các loài trên toàn cầu."
+  },
+  "lookup": {
+    "legal": "Văn bản pháp luật Việt Nam",
+    "treaty": "Điều ước quốc tế",
+    "assessment": "Đánh giá bảo tồn",
+    "viewDetails": "Xem chi tiết",
+    "opensInNewTab": "(mở trong thẻ mới)"
   }
 }

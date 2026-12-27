@@ -17,7 +17,7 @@ export default function LanguageSwitcher({
   const switchLanguage = () => {
     const newLocale = currentLocale === "vi" ? "en" : "vi";
     const newPath = pathname.replace(`/${currentLocale}`, `/${newLocale}`);
-    router.push(newPath);
+    router.push(`${newPath}${window.location.search}${window.location.hash}`);
   };
 
   return (
