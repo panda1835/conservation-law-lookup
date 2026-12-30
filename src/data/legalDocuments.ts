@@ -166,25 +166,35 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = sources
 
 export const documentsById = new Map(LEGAL_DOCUMENTS.map((doc) => [doc.id, doc]));
 
-export function getDocumentGroups() {
+type LegalStatus = "expired" | "in_force" | "upcoming";
+
+export function getLegalDocumentStatuses(asOf = new Date()) {
   const today = new Intl.DateTimeFormat("sv-SE", {
     timeZone: "Asia/Ho_Chi_Minh",
-  }).format(new Date());
+  }).format(asOf);
   const legalDocuments = LEGAL_DOCUMENTS.filter((doc) => doc.kind === "legal");
   const superseded = new Set(legalDocuments.flatMap((doc) =>
     doc.effectiveOn && doc.effectiveOn <= today ? (doc.supersedes ?? []) : []
   ));
-  const isUpcoming = (doc: (typeof legalDocuments)[number]) =>
-    Boolean(doc.effectiveOn && doc.effectiveOn > today);
-  const isExpired = (doc: (typeof legalDocuments)[number]) =>
-    superseded.has(doc.id) || Boolean(doc.expiresOn && doc.expiresOn <= today);
 
+  return new Map<string, LegalStatus>(legalDocuments.map((doc) => {
+    if (superseded.has(doc.id) || (doc.expiresOn && doc.expiresOn <= today)) {
+      return [doc.id, "expired"];
+    }
+    if (doc.effectiveOn && doc.effectiveOn > today) {
+      return [doc.id, "upcoming"];
+    }
+    return [doc.id, "in_force"];
+  }));
+}
+
+export function getDocumentGroups() {
+  const statuses = getLegalDocumentStatuses();
   return [
-    { label: "legalExpired", documents: legalDocuments.filter(isExpired) },
-    { label: "legalInForce", documents: legalDocuments.filter((doc) => !isUpcoming(doc) && !isExpired(doc)) },
-    { label: null, documents: legalDocuments.filter(isUpcoming) },
+    { label: "legalExpired", documents: LEGAL_DOCUMENTS.filter((doc) => statuses.get(doc.id) === "expired") },
+    { label: "legalInForce", documents: LEGAL_DOCUMENTS.filter((doc) => statuses.get(doc.id) === "in_force") },
+    { label: null, documents: LEGAL_DOCUMENTS.filter((doc) => statuses.get(doc.id) === "upcoming") },
     { label: "treaty", documents: LEGAL_DOCUMENTS.filter((doc) => doc.kind === "treaty") },
     { label: "assessment", documents: LEGAL_DOCUMENTS.filter((doc) => doc.kind === "assessment") },
   ];
-
 }

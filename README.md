@@ -185,9 +185,14 @@ The read-only JSON API uses the same catalog and source listings as the website.
 
 | Endpoint | Response |
 | --- | --- |
-| `GET /api/v1/sources` | `data` contains source IDs, bilingual names, official URLs, status categories, and available dates. |
+| `GET /api/v1/sources` | `data` contains source IDs, bilingual names, official URLs, status categories, dates, and legal status. |
 | `GET /api/v1/species` | `data` contains species summaries with stable IDs, scientific and common names, and matching source IDs. `pagination` contains `page`, `limit`, `total`, and `totalPages`. |
 | `GET /api/v1/species/{id}` | `data` contains the species summary, taxonomy, aliases, name notes, source-specific listings, and image credits. |
+
+`legalStatus` is `in_force`, `expired`, or `upcoming` for Vietnamese legal
+documents, using the current date in Vietnam. It is `null` for treaties and
+assessments. `expiresOn` gives the recorded expiry date when available, and
+`supersedes` lists the API source IDs the document replaces when it takes effect.
 
 Species search accepts the following optional parameters.
 
@@ -207,4 +212,4 @@ curl 'http://localhost:3000/api/v1/species/sp_elephas-maximus'
 
 Each detail listing includes its `sourceId` and an array of statuses. Join each status’s `categoryId` to the categories for the same source. When a source and a status are both specified, they must match the same listing.
 
-Invalid search parameters return HTTP 400. Unknown species IDs return HTTP 404. Both use a JSON `error` field. Successful responses can be cached for five minutes in browsers and one hour in shared caches.
+Invalid search parameters return HTTP 400. Unknown species IDs return HTTP 404. Both use a JSON `error` field. Successful species responses can be cached for five minutes in browsers and one hour in shared caches. Source responses are revalidated before reuse.

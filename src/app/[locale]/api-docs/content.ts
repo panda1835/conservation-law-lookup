@@ -21,11 +21,11 @@ export const docs = {
     invalidRequest: "Invalid query parameters, such as an unknown source or a limit above 100.",
     notFound: "The species ID is unknown.",
     errorResponse: "Error responses contain a JSON error field.",
-    caching: "Successful results can be cached for five minutes in browsers and one hour in shared caches.",
+    caching: "Successful species responses can be cached for five minutes in browsers and one hour in shared caches. Source responses are revalidated before reuse.",
     sources: {
       title: "List sources",
       description: "Get the IDs of Vietnamese legal documents, international treaties, and conservation assessments. Use these IDs to filter species searches.",
-      response: "data is an array of sources with id, kind, bilingual names, official URL, categories, and available issue, effective, and last-updated dates.",
+      response: "data is an array of sources with IDs, bilingual names, categories, and available dates, including expiresOn. The legalStatus field is in_force, expired, or upcoming as of the current date in Vietnam, and null for treaties and assessments. The supersedes array contains the IDs of laws the source replaces when it takes effect.",
     },
     species: {
       title: "Search species",
@@ -67,11 +67,11 @@ export const docs = {
     invalidRequest: "Tham số truy vấn không hợp lệ, chẳng hạn như mã nguồn không tồn tại hoặc limit lớn hơn 100.",
     notFound: "Không tìm thấy mã loài.",
     errorResponse: "Phản hồi lỗi chứa trường error trong JSON.",
-    caching: "Kết quả thành công có thể được lưu trong bộ nhớ đệm của trình duyệt trong 5 phút và bộ nhớ đệm dùng chung trong 1 giờ.",
+    caching: "Kết quả tra cứu loài có thể được lưu trong bộ nhớ đệm của trình duyệt trong 5 phút và bộ nhớ đệm dùng chung trong 1 giờ. Phản hồi danh sách nguồn được xác thực lại trước khi sử dụng.",
     sources: {
       title: "Danh sách nguồn",
       description: "Lấy mã nguồn của các văn bản pháp luật Việt Nam, điều ước quốc tế và đánh giá bảo tồn. Dùng các mã này để lọc kết quả tìm kiếm loài.",
-      response: "data là mảng các nguồn gồm id, kind, tên song ngữ, URL chính thức, các nhóm tình trạng và ngày ban hành, hiệu lực hoặc cập nhật nếu có.",
+      response: "data là mảng các nguồn gồm mã, tên song ngữ, nhóm tình trạng và các ngày có sẵn, gồm ngày hết hiệu lực expiresOn. Trường legalStatus có giá trị in_force (đang có hiệu lực), expired (hết hiệu lực) hoặc upcoming (chưa có hiệu lực) theo ngày hiện tại tại Việt Nam và có giá trị null đối với điều ước và đánh giá bảo tồn. Mảng supersedes chứa mã các văn bản bị thay thế khi văn bản này có hiệu lực.",
     },
     species: {
       title: "Tìm kiếm loài",
