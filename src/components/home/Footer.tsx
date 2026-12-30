@@ -16,22 +16,6 @@ export function Footer() {
           >
             lehoangphuc1820@gmail.com
           </a>
-          <span>•</span>
-          <a
-            href="tel:+84941090606"
-            className="hover:text-foreground transition-colors"
-          >
-            0941 09 0606
-          </a>
-          <span>•</span>
-          <a
-            href={`https://www.borua.dev/${locale}`}
-            className="hover:text-foreground transition-colors"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Website
-          </a>
         </div>
         <div className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs">
           <a href={`/${locale}/api-docs`} className="hover:text-foreground transition-colors">
