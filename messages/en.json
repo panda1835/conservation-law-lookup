@@ -29,7 +29,7 @@
     "selectedDocuments": "selected legal documents"
   },
   "table": {
-    "title": "Species Legal Status Comparison Table",
+    "title": "Species Legal Status",
     "description": "Data from {count} selected legal documents",
     "image": "Photo",
     "scientificName": "Scientific Name",
