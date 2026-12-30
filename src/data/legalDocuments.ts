@@ -7,6 +7,7 @@ import tt85Data from "@/lib/tt85_2025.json";
 import tt88Data from "@/lib/tt88_2025.json";
 import investmentData from "@/lib/luat143_2025.json";
 import tt47Data from "@/lib/tt47_2026.json";
+import tt66Data from "@/lib/tt66_2026.json";
 import iucnData from "@/lib/iucn_status.json";
 import vnredlistData from "@/lib/vnredlist_status.json";
 import speciesMasterData from "@/lib/species_master.json";
@@ -102,6 +103,8 @@ interface LegalDocument {
   url: string;
   issuedOn?: string;
   effectiveOn?: string;
+  expiresOn?: string;
+  supersedes?: string[];
   lastUpdatedOn?: string;
   description?: LocalizedName;
 }
@@ -116,6 +119,7 @@ const listingFiles: Record<string, Listing[]> = {
   "tt88_2025.json": tt88Data,
   "luat143_2025.json": investmentData,
   "tt47_2026.json": tt47Data,
+  "tt66_2026.json": tt66Data,
   "iucn_status.json": iucnData,
   "vnredlist_status.json": vnredlistData,
   "cites_listings.json": citesData,
@@ -161,3 +165,36 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = sources
   });
 
 export const documentsById = new Map(LEGAL_DOCUMENTS.map((doc) => [doc.id, doc]));
+
+type LegalStatus = "expired" | "in_force" | "upcoming";
+
+export function getLegalDocumentStatuses(asOf = new Date()) {
+  const today = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Asia/Ho_Chi_Minh",
+  }).format(asOf);
+  const legalDocuments = LEGAL_DOCUMENTS.filter((doc) => doc.kind === "legal");
+  const superseded = new Set(legalDocuments.flatMap((doc) =>
+    doc.effectiveOn && doc.effectiveOn <= today ? (doc.supersedes ?? []) : []
+  ));
+
+  return new Map<string, LegalStatus>(legalDocuments.map((doc) => {
+    if (superseded.has(doc.id) || (doc.expiresOn && doc.expiresOn <= today)) {
+      return [doc.id, "expired"];
+    }
+    if (doc.effectiveOn && doc.effectiveOn > today) {
+      return [doc.id, "upcoming"];
+    }
+    return [doc.id, "in_force"];
+  }));
+}
+
+export function getDocumentGroups() {
+  const statuses = getLegalDocumentStatuses();
+  return [
+    { label: "legalExpired", documents: LEGAL_DOCUMENTS.filter((doc) => statuses.get(doc.id) === "expired") },
+    { label: "legalInForce", documents: LEGAL_DOCUMENTS.filter((doc) => statuses.get(doc.id) === "in_force") },
+    { label: null, documents: LEGAL_DOCUMENTS.filter((doc) => statuses.get(doc.id) === "upcoming") },
+    { label: "treaty", documents: LEGAL_DOCUMENTS.filter((doc) => doc.kind === "treaty") },
+    { label: "assessment", documents: LEGAL_DOCUMENTS.filter((doc) => doc.kind === "assessment") },
+  ];
+}

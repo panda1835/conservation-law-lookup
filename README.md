@@ -120,6 +120,13 @@ Listings use a stable taxon ID and category IDs, and can include the name printe
 in the source, a page reference, and conditions. A null code preserves a blank
 status cell. Keep separate listings when the same taxon appears more than once.
 
+Use one capitalized scientific name per higher rank, from kingdom through
+family. Reuse the catalog's Vietnamese label for that rank and name when
+available. Use `Tracheophyta` at phylum rank for vascular plants, following
+the [GBIF classification](https://www.gbif.org/taxon/TP). Leave a rank blank
+when the classification is unresolved or a listing spans several taxa at that
+rank. Keep the source's published name in its listing record.
+
 Use a current Python installation with OpenSSL, such as Python 3.12 or newer.
 Install the data tools and validate the catalog from the repository root.
 
@@ -178,9 +185,14 @@ The read-only JSON API uses the same catalog and source listings as the website.
 
 | Endpoint | Response |
 | --- | --- |
-| `GET /api/v1/sources` | `data` contains source IDs, bilingual names, official URLs, status categories, and available dates. |
+| `GET /api/v1/sources` | `data` contains source IDs, bilingual names, official URLs, status categories, dates, and legal status. |
 | `GET /api/v1/species` | `data` contains species summaries with stable IDs, scientific and common names, and matching source IDs. `pagination` contains `page`, `limit`, `total`, and `totalPages`. |
 | `GET /api/v1/species/{id}` | `data` contains the species summary, taxonomy, aliases, name notes, source-specific listings, and image credits. |
+
+`legalStatus` is `in_force`, `expired`, or `upcoming` for Vietnamese legal
+documents, using the current date in Vietnam. It is `null` for treaties and
+assessments. `expiresOn` gives the recorded expiry date when available, and
+`supersedes` lists the API source IDs the document replaces when it takes effect.
 
 Species search accepts the following optional parameters.
 
@@ -200,4 +212,4 @@ curl 'http://localhost:3000/api/v1/species/sp_elephas-maximus'
 
 Each detail listing includes its `sourceId` and an array of statuses. Join each status’s `categoryId` to the categories for the same source. When a source and a status are both specified, they must match the same listing.
 
-Invalid search parameters return HTTP 400. Unknown species IDs return HTTP 404. Both use a JSON `error` field. Successful responses can be cached for five minutes in browsers and one hour in shared caches.
+Invalid search parameters return HTTP 400. Unknown species IDs return HTTP 404. Both use a JSON `error` field. Successful species responses can be cached for five minutes in browsers and one hour in shared caches. Source responses are revalidated before reuse.

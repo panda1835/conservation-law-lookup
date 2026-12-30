@@ -135,7 +135,7 @@ export const SpeciesTable = ({
   }
 
   return (
-    <Card className="h-[calc(100dvh-3rem)] min-h-0 scroll-my-6">
+    <Card className="h-[calc(100dvh-3rem)] min-h-0 gap-3 scroll-my-6">
       <CardHeader className="shrink-0">
         <div className="flex justify-between items-start">
           <div className="flex-1">

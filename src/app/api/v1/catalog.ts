@@ -4,17 +4,13 @@ import {
   type Listing,
   type Species,
 } from "@/data/legalDocuments";
+import { normalizeSearch } from "@/lib/utils";
 import { getSpeciesImages } from "@/utils/species";
 
 interface SourceListing {
   sourceId: string;
   listing: Listing;
   publishedNames: string[];
-}
-
-function normalizeSearch(text: string) {
-  return text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
-    .replace(/đ/g, "d").trim().replace(/\s+/g, " ");
 }
 
 function namesForSearch(...names: (string | undefined)[]) {

@@ -70,18 +70,27 @@ export function createCommonNameColumn(t: TranslationFunction) {
     ),
     cell: (info) => {
       const species = info.row.original;
-      const commonAliases = species.aliases?.common_name || [];
+      const normalizeName = (name: string) => name.normalize().replace(/\s+/g, " ").trim().toLowerCase();
+      const mainName = info.getValue();
+      const seenNames = new Set([
+        normalizeName(mainName),
+        ...mainName.split(/[(),;/]/).map(normalizeName),
+      ]);
+      const otherNames = [
+        ...species.common_name.note.split(","),
+        ...(species.aliases?.common_name ?? []),
+      ].map((name) => name.trim()).filter((name) => {
+        const key = normalizeName(name);
+        if (!key || seenNames.has(key)) return false;
+        seenNames.add(key);
+        return true;
+      });
       return (
         <div className="text-sm">
           <div className="text-wrap">{info.getValue()}</div>
-          {species.common_name.note && (
+          {otherNames.length > 0 && (
             <div className="text-blue-400 text-xs text-wrap mt-1">
-              {species.common_name.note}
-            </div>
-          )}
-          {commonAliases.length > 0 && (
-            <div className="text-blue-400 text-xs text-wrap mt-1">
-              {commonAliases.join(", ")}
+              {otherNames.join(", ")}
             </div>
           )}
         </div>

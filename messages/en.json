@@ -12,7 +12,7 @@
     "searchDescription": "Select legal documents to compare and search for specific species",
     "legalDocuments": "Legal Documents",
     "searchSpecies": "Search Species",
-    "searchPlaceholder": "Search by scientific name, common name, class, order, or family...",
+    "searchPlaceholder": "Search by species name or taxonomic group...",
     "taxonomicDetails": "Taxonomic Details",
     "show": "Show",
     "kingdom": "Kingdom",
@@ -29,7 +29,7 @@
     "selectedDocuments": "selected legal documents"
   },
   "table": {
-    "title": "Species Legal Status Comparison Table",
+    "title": "Species Legal Status",
     "description": "Data from {count} selected legal documents",
     "image": "Photo",
     "scientificName": "Scientific Name",
@@ -115,6 +115,9 @@
   },
   "lookup": {
     "legal": "Vietnamese legal documents",
+    "legalInForce": "Documents in force",
+    "legalExpired": "Expired documents",
+    "legalUpcoming": "Effective from {date}",
     "treaty": "International treaties",
     "assessment": "Conservation assessments",
     "viewDetails": "View details",
