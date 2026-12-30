@@ -52948,5 +52948,532 @@
       "common_name": [],
       "common_name_en": []
     }
+  },
+  {
+    "id": "sp_accipiter-spp",
+    "scientific_name": {
+      "value": "Accipiter spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Ưng thuộc giống Accipiter",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "ACCIPITRIFORMES",
+    "order_vi": "BỘ ƯNG",
+    "family_latin": "Accipitridae",
+    "family_vi": "Họ Ưng",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_aquila-spp",
+    "scientific_name": {
+      "value": "Aquila spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Đại bàng thuộc giống Aquila",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "ACCIPITRIFORMES",
+    "order_vi": "BỘ ƯNG",
+    "family_latin": "Accipitridae",
+    "family_vi": "Họ Ưng",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_aviceda-spp",
+    "scientific_name": {
+      "value": "Aviceda spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Diều thuộc giống Aviceda",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "ACCIPITRIFORMES",
+    "order_vi": "BỘ ƯNG",
+    "family_latin": "Accipitridae",
+    "family_vi": "Họ Ưng",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_butastur-spp",
+    "scientific_name": {
+      "value": "Butastur spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Diều thuộc giống Butastur",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "ACCIPITRIFORMES",
+    "order_vi": "BỘ ƯNG",
+    "family_latin": "Accipitridae",
+    "family_vi": "Họ Ưng",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_circus-spp",
+    "scientific_name": {
+      "value": "Circus spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Diều thuộc giống Circus",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "ACCIPITRIFORMES",
+    "order_vi": "BỘ ƯNG",
+    "family_latin": "Accipitridae",
+    "family_vi": "Họ Ưng",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_falco-spp",
+    "scientific_name": {
+      "value": "Falco spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Cắt thuộc giống Falco",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "FALCONIFORMES",
+    "order_vi": "BỘ CẮT",
+    "family_latin": "Falconidae",
+    "family_vi": "Họ Cắt",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_glaucidium-spp",
+    "scientific_name": {
+      "value": "Glaucidium spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Cú vọ thuộc giống Glaucidium",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "STRIGIFORMES",
+    "order_vi": "BỘ CÚ",
+    "family_latin": "Strigidae",
+    "family_vi": "Họ Cú mèo",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_haliaeetus-spp",
+    "scientific_name": {
+      "value": "Haliaeetus spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Đại bàng biển thuộc giống Haliaeetus",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "ACCIPITRIFORMES",
+    "order_vi": "BỘ ƯNG",
+    "family_latin": "Accipitridae",
+    "family_vi": "Họ Ưng",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_hydrornis-spp",
+    "scientific_name": {
+      "value": "Hydrornis spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Đuôi cụt thuộc giống Hydrornis",
+      "note": ""
+    },
+    "kingdom_latin": "",
+    "kingdom_vi": "",
+    "phylum_latin": "",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "PASSERIFORMES",
+    "order_vi": "BỘ SẺ",
+    "family_latin": "Pittidae",
+    "family_vi": "Họ Đuôi cụt",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_icthyophaga-spp",
+    "scientific_name": {
+      "value": "Icthyophaga spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Diều cá thuộc giống Icthyophaga",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "ACCIPITRIFORMES",
+    "order_vi": "BỘ ƯNG",
+    "family_latin": "Accipitridae",
+    "family_vi": "Họ Ưng",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_ketupa-spp",
+    "scientific_name": {
+      "value": "Ketupa spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Dù dì thuộc giống Ketupa",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "STRIGIFORMES",
+    "order_vi": "BỘ CÚ",
+    "family_latin": "Strigidae",
+    "family_vi": "Họ Cú mèo",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_leiothrix-spp",
+    "scientific_name": {
+      "value": "Leiothrix spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Kim oanh thuộc giống Leiothrix",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "PASSERIFORMES",
+    "order_vi": "BỘ SẺ",
+    "family_latin": "Leiothrichidae",
+    "family_vi": "Họ Khướu",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_microhierax-spp",
+    "scientific_name": {
+      "value": "Microhierax spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Cắt nhỏ thuộc giống Microhierax",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "FALCONIFORMES",
+    "order_vi": "BỘ CẮT",
+    "family_latin": "Falconidae",
+    "family_vi": "Họ Cắt",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_muntiacus-vaginalis",
+    "scientific_name": {
+      "value": "Muntiacus vaginalis",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Mang thường (Hoẵng)",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "MAMMALIA",
+    "class_vi": "",
+    "order_latin": "ARTIODACTYLA",
+    "order_vi": "",
+    "family_latin": "CERVIDAE",
+    "family_vi": "",
+    "note": ""
+  },
+  {
+    "id": "sp_otus-spp",
+    "scientific_name": {
+      "value": "Otus spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Cú mèo thuộc giống Otus",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "STRIGIFORMES",
+    "order_vi": "BỘ CÚ",
+    "family_latin": "Strigidae",
+    "family_vi": "Họ Cú mèo",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_paphiopedilum-aspersum-var-trantuananhii",
+    "scientific_name": {
+      "value": "Paphiopedilum × aspersum var. trantuananhii",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Lan hài trần tuấn anh",
+      "note": ""
+    },
+    "kingdom_latin": "PLANTAE",
+    "kingdom_vi": "",
+    "phylum_latin": "ANGIOSPERMAE (MAGNOLIOPHYTA)",
+    "phylum_vi": "NGÀNH HẠT KÍN (NGÀNH MỘC LAN)",
+    "class_latin": "LILIOPSIDA",
+    "class_vi": "LỚP MỘT LÁ MẦM (LỚP HÀNH)",
+    "order_latin": "ASPARAGALES",
+    "order_vi": "",
+    "family_latin": "Orchidaceae",
+    "family_vi": "Họ Lan",
+    "note": ""
+  },
+  {
+    "id": "sp_petaurista-spp",
+    "scientific_name": {
+      "value": "Petaurista spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Sóc bay thuộc giống Petaurista",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "MAMMALIA",
+    "class_vi": "",
+    "order_latin": "RODENTIA",
+    "order_vi": "",
+    "family_latin": "SCIURIDAE",
+    "family_vi": "",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_pteropus-spp",
+    "scientific_name": {
+      "value": "Pteropus spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Dơi thuộc giống Pteropus",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "MAMMALIA",
+    "class_vi": "LỚP THÚ",
+    "order_latin": "CHIROPTERA",
+    "order_vi": "BỘ DƠI",
+    "family_latin": "Pteropodidae",
+    "family_vi": "Họ Dơi quả",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_pterorhinus-spp",
+    "scientific_name": {
+      "value": "Pterorhinus spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Khướu thuộc giống Pterorhinus",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "PASSERIFORMES",
+    "order_vi": "BỘ SẺ",
+    "family_latin": "Leiothrichidae",
+    "family_vi": "Họ Khướu",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_strix-spp",
+    "scientific_name": {
+      "value": "Strix spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Hù thuộc giống Strix",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "STRIGIFORMES",
+    "order_vi": "BỘ CÚ",
+    "family_latin": "Strigidae",
+    "family_vi": "Họ Cú mèo",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_trochalopteron-spp",
+    "scientific_name": {
+      "value": "Trochalopteron spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Khướu thuộc giống Trochalopteron",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "PASSERIFORMES",
+    "order_vi": "BỘ SẺ",
+    "family_latin": "Leiothrichidae",
+    "family_vi": "Họ Khướu",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_tyto-spp",
+    "scientific_name": {
+      "value": "Tyto spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Cú lợn thuộc giống Tyto",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "AVES",
+    "class_vi": "LỚP CHIM",
+    "order_latin": "STRIGIFORMES",
+    "order_vi": "BỘ CÚ",
+    "family_latin": "Tytonidae",
+    "family_vi": "Họ Cú lợn",
+    "note": "",
+    "kind": "taxon-group"
+  },
+  {
+    "id": "sp_xanthonycticebus-spp",
+    "scientific_name": {
+      "value": "Xanthonycticebus spp.",
+      "note": ""
+    },
+    "common_name": {
+      "value": "Các loài Cu li nhỏ thuộc giống Xanthonycticebus (trước đây là giống Nycticebus)",
+      "note": ""
+    },
+    "kingdom_latin": "ANIMALIA",
+    "kingdom_vi": "",
+    "phylum_latin": "CHORDATA",
+    "phylum_vi": "",
+    "class_latin": "MAMMALIA",
+    "class_vi": "",
+    "order_latin": "PRIMATES",
+    "order_vi": "",
+    "family_latin": "LORISIDAE",
+    "family_vi": "",
+    "note": "",
+    "kind": "taxon-group"
   }
 ]

@@ -7,6 +7,7 @@ import tt85Data from "@/lib/tt85_2025.json";
 import tt88Data from "@/lib/tt88_2025.json";
 import investmentData from "@/lib/luat143_2025.json";
 import tt47Data from "@/lib/tt47_2026.json";
+import tt66Data from "@/lib/tt66_2026.json";
 import iucnData from "@/lib/iucn_status.json";
 import vnredlistData from "@/lib/vnredlist_status.json";
 import speciesMasterData from "@/lib/species_master.json";
@@ -116,6 +117,7 @@ const listingFiles: Record<string, Listing[]> = {
   "tt88_2025.json": tt88Data,
   "luat143_2025.json": investmentData,
   "tt47_2026.json": tt47Data,
+  "tt66_2026.json": tt66Data,
   "iucn_status.json": iucnData,
   "vnredlist_status.json": vnredlistData,
   "cites_listings.json": citesData,

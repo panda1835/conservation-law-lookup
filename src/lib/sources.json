@@ -355,6 +355,60 @@
     "expectedListingCount": 70
   },
   {
+    "id": "tt66",
+    "kind": "legal",
+    "listingFile": "tt66_2026.json",
+    "name": {
+      "vi": "Thông tư số 66/2026/TT-BNNMT của Bộ Nông nghiệp và Môi trường: Quy định về Danh mục, chế độ quản lý loài nguy cấp, quý, hiếm và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
+      "en": "Circular No. 66/2026/TT-BNNMT of the Ministry of Agriculture and Environment: List and management of endangered, precious and rare species and implementation of CITES."
+    },
+    "shortName": {
+      "vi": "TT 66/2026",
+      "en": "Circular 66/2026"
+    },
+    "speciesGroup": {
+      "vi": "Loài ưu tiên & loài rừng nguy cấp",
+      "en": "Priority & threatened forest species"
+    },
+    "url": "https://sonnmt.hochiminhcity.gov.vn/document?item=642f7f5cf790f039057198dab53f68e7",
+    "listingUrl": "https://static3.luatvietnam.vn/uploaded/vietlawfile/2026/12/04/66-2026-tt-bnnmt-152433.pdf#page=46",
+    "issuedOn": "2026-11-28",
+    "effectiveOn": "2027-01-15",
+    "description": {
+      "vi": "Danh mục loài tại Phụ lục I. Có hiệu lực từ ngày 15/01/2027 và thay thế Thông tư 85/2025/TT-BNNMT.",
+      "en": "Species listed in Appendix I. Effective January 15, 2027, when it supersedes Circular 85/2025/TT-BNNMT."
+    },
+    "supersedes": [
+      "tt85"
+    ],
+    "categories": [
+      {
+        "id": "priority",
+        "name": {
+          "vi": "Loài nguy cấp, quý, hiếm được ưu tiên bảo vệ",
+          "en": "Endangered, precious, rare species prioritized for protection"
+        },
+        "codes": [
+          "X"
+        ]
+      },
+      {
+        "id": "forest-group",
+        "name": {
+          "vi": "Loài thực vật rừng, động vật rừng nguy cấp, quý, hiếm",
+          "en": "Endangered, precious, rare forest plants and animals"
+        },
+        "codes": [
+          "IA",
+          "IB",
+          "IIA",
+          "IIB"
+        ]
+      }
+    ],
+    "expectedListingCount": 333
+  },
+  {
     "id": "iucn",
     "kind": "assessment",
     "listingFile": "iucn_status.json",

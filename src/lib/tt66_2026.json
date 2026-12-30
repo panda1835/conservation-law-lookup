@@ -1,0 +1,6756 @@
+[
+  {
+    "id": "sp_huperzia-serrata",
+    "taxonId": "sp_huperzia-serrata",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 1,
+      "page": 1
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_alsophila-spp-gymnosphaera-spp-sphaeropteris-spp",
+    "taxonId": "sp_alsophila-spp-gymnosphaera-spp-sphaeropteris-spp",
+    "publishedCommonName": "Các loài Dương xỉ thân gỗ thuộc các chi Alsophila, Gymnosphaera, Sphaeropteris (Cyathea)",
+    "sourceScientificName": "Alsophila spp., Gymnosphaera spp., Sphaeropteris spp. (Cyathea spp.)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 2,
+      "page": 1
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_cibotium-barometz",
+    "taxonId": "sp_cibotium-barometz",
+    "publishedCommonName": "Lông cu li (Cẩu tích)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 3,
+      "page": 1
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_drynaria-bonii",
+    "taxonId": "sp_drynaria-bonii",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 4,
+      "page": 1
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_drynaria-roosii",
+    "taxonId": "sp_drynaria-roosii",
+    "sourceScientificName": "Drynaria roosii (trước đây là Drynaria fortunei)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 5,
+      "page": 2
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_cephalotaxus-mannii",
+    "taxonId": "sp_cephalotaxus-mannii",
+    "publishedCommonName": "Đỉnh tùng (Phỉ ba mũi)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 6,
+      "page": 2
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_calocedrus-macrolepis",
+    "taxonId": "sp_calocedrus-macrolepis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 7,
+      "page": 2
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_calocedrus-rupestris",
+    "taxonId": "sp_calocedrus-rupestris",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 8,
+      "page": 2
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_cunninghamia-konishii",
+    "taxonId": "sp_cunninghamia-konishii",
+    "sourceScientificName": "Cunninghamia konishiiP1",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 9,
+      "page": 2
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X",
+        "condition": "P1: Trừ mẫu vật có nguồn gốc nhập khẩu."
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_cupressus-tonkinensis",
+    "taxonId": "sp_cupressus-tonkinensis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 10,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_fokienia-hodginsii",
+    "taxonId": "sp_fokienia-hodginsii",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 11,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_glyptostrobus-pensilis",
+    "taxonId": "sp_glyptostrobus-pensilis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 12,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_taiwania-cryptomerioides",
+    "taxonId": "sp_taiwania-cryptomerioides",
+    "publishedCommonName": "Bách tán đài loan",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 13,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_xanthocyparis-vietnamensis",
+    "taxonId": "sp_xanthocyparis-vietnamensis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 14,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_abies-delavayi-subsp-fansipanensis",
+    "taxonId": "sp_abies-delavayi-subsp-fansipanensis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 15,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_keteleeria-davidiana",
+    "taxonId": "sp_keteleeria-davidiana",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 16,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_pinus-cernua",
+    "taxonId": "sp_pinus-cernua",
+    "publishedCommonName": "Thông xuân nha (Thông năm lá rủ)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 17,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_pinus-dalatensis",
+    "taxonId": "sp_pinus-dalatensis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 18,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_pinus-krempfii",
+    "taxonId": "sp_pinus-krempfii",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 19,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_pseudotsuga-sinensis-var-brevifolia",
+    "taxonId": "sp_pseudotsuga-sinensis-var-brevifolia",
+    "sourceScientificName": "Pseudotsuga sinensis var. brevifolia (Pseudotsuga brevifolia)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 20,
+      "page": 3
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_podocarpus-pilgeri",
+    "taxonId": "sp_podocarpus-pilgeri",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 21,
+      "page": 4
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_taxus-chinensis",
+    "taxonId": "sp_taxus-chinensis",
+    "publishedCommonName": "Thông đỏ lá ngắn (Thông đỏ bắc)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 22,
+      "page": 4
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_taxus-wallichiana",
+    "taxonId": "sp_taxus-wallichiana",
+    "publishedCommonName": "Thông đỏ lá dài (Thông đỏ nam)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 23,
+      "page": 4
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_cycas-spp",
+    "taxonId": "sp_cycas-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 24,
+      "page": 4
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_panax-stipuleanatus",
+    "taxonId": "sp_panax-stipuleanatus",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 25,
+      "page": 5
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_panax-vietnamensis",
+    "taxonId": "sp_panax-vietnamensis",
+    "publishedCommonName": "Sâm việt nam",
+    "sourceScientificName": "Panax vietnamensisP2P3",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 26,
+      "page": 5
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA",
+        "condition": "P2: Nhóm IA không áp dụng cho hạt, bào tử, hạt phấn (kể cả túi phấn), cây con hoặc mô in vitro vận chuyển trong bình vô trùng, hoa cắt từ cây trồng cấy nhân tạo, quả và bộ phận hoặc dẫn xuất từ quả của cây trồng cấy nhân tạo, hoa và các bộ phận dẫn xuất được trồng cấy nhân tạo, và sản phẩm hoàn chỉnh đóng gói sẵn để bán lẻ. P3: Gồm Panax vietnamensis var. vietnamensis, var. fuscidiscus và var. langbianensis."
+      }
+    ]
+  },
+  {
+    "id": "sp_asarum-spp",
+    "taxonId": "sp_asarum-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 27,
+      "page": 5
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_berberis-hypoxantha",
+    "taxonId": "sp_berberis-hypoxantha",
+    "publishedCommonName": "Hoàng liên gai lá tù (Hoàng liên gai lá tròn)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 28,
+      "page": 5
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_berberis-julianae",
+    "taxonId": "sp_berberis-julianae",
+    "publishedCommonName": "Hoàng liên gai lá nhỏ (Hoàng liên gai lá ngắn)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 29,
+      "page": 5
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_berberis-kawakamii",
+    "taxonId": "sp_berberis-kawakamii",
+    "publishedCommonName": "Hoàng liên gai lá mốc (Hoàng liên gai, Hoàng liên ba gai, Tiểu nghiệt bá)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 30,
+      "page": 6
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_berberis-sargentiana",
+    "taxonId": "sp_berberis-sargentiana",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 31,
+      "page": 6
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_berberis-subacuminata",
+    "taxonId": "sp_berberis-subacuminata",
+    "publishedCommonName": "Hoàng liên gai lá mềm (Hoàng liên gai lá nhọn dần)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 31,
+      "page": 6,
+      "part": 2
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_berberis-spp",
+    "taxonId": "sp_berberis-spp",
+    "publishedCommonName": "Các loài Hoàng liên ô rô (Mã hồ, Mật gấu) thuộc chi Berberis trừ các loài quy định thuộc Nhóm I (trước đây định loại là Mahonia)",
+    "sourceScientificName": "Berberis spp. (Mahonia spp.)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 32,
+      "page": 6
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA",
+        "condition": "Trừ các loài thuộc Nhóm I."
+      }
+    ]
+  },
+  {
+    "id": "sp_podophyllum-difforme",
+    "taxonId": "sp_podophyllum-difforme",
+    "sourceScientificName": "Podophyllum difforme (Podophyllum tonkinense)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 33,
+      "page": 6
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_fernandoa-spp",
+    "taxonId": "sp_fernandoa-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 34,
+      "page": 6
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_garcinia-fagraeoides",
+    "taxonId": "sp_garcinia-fagraeoides",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 35,
+      "page": 6
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_hopea-cordata",
+    "taxonId": "sp_hopea-cordata",
+    "publishedCommonName": "Sao lá hình tim",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 36,
+      "page": 6
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_hopea-pierrei",
+    "taxonId": "sp_hopea-pierrei",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 37,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_hopea-reticulata",
+    "taxonId": "sp_hopea-reticulata",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 38,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_shorea-falcata",
+    "taxonId": "sp_shorea-falcata",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 39,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_diospyros-mun",
+    "taxonId": "sp_diospyros-mun",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 40,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_diospyros-salletii",
+    "taxonId": "sp_diospyros-salletii",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 41,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_afzelia-xylocarpa",
+    "taxonId": "sp_afzelia-xylocarpa",
+    "publishedCommonName": "Gõ đỏ (Cà te)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 42,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_dalbergia-cochinchinensis",
+    "taxonId": "sp_dalbergia-cochinchinensis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 43,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_dalbergia-oliveri",
+    "taxonId": "sp_dalbergia-oliveri",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 44,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_dalbergia-rimosa",
+    "taxonId": "sp_dalbergia-rimosa",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 45,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_dalbergia-tonkinensis",
+    "taxonId": "sp_dalbergia-tonkinensis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 46,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_erythrophleum-fordii",
+    "taxonId": "sp_erythrophleum-fordii",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 47,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_pterocarpus-macrocarpus",
+    "taxonId": "sp_pterocarpus-macrocarpus",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 48,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_sindora-siamensis",
+    "taxonId": "sp_sindora-siamensis",
+    "publishedCommonName": "Gụ mật (Gõ mật)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 49,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_sindora-tonkinensis",
+    "taxonId": "sp_sindora-tonkinensis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 50,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_cinnamomum-balansae",
+    "taxonId": "sp_cinnamomum-balansae",
+    "publishedCommonName": "Gù hương (Quế balansa)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 51,
+      "page": 7
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_cinnamomum-glaucescens",
+    "taxonId": "sp_cinnamomum-glaucescens",
+    "sourceScientificName": "Cinnamomum glaucescens (Camphora glaucescens)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 52,
+      "page": 8
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_cinnamomum-parthenoxylon",
+    "taxonId": "sp_cinnamomum-parthenoxylon",
+    "publishedCommonName": "Vù hương (Xá xị, Re hương)",
+    "sourceScientificName": "Cinnamomum parthenoxylon (Camphora parthenoxylon)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 53,
+      "page": 8
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_burretiodendron-tonkinense",
+    "taxonId": "sp_burretiodendron-tonkinense",
+    "sourceScientificName": "Burretiodendron tonkinense (Excentrodendron tonkinense)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 54,
+      "page": 8
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_coscinium-fenestratum",
+    "taxonId": "sp_coscinium-fenestratum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 55,
+      "page": 8
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_fibraurea-recisa",
+    "taxonId": "sp_fibraurea-recisa",
+    "publishedCommonName": "Nam hoàng",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 56,
+      "page": 8
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_fibraurea-tinctoria",
+    "taxonId": "sp_fibraurea-tinctoria",
+    "publishedCommonName": "Hoàng đằng",
+    "sourceScientificName": "Fibraurea tinctoria (Fibraurea chloroleuca)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 57,
+      "page": 8
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_stephania-spp",
+    "taxonId": "sp_stephania-spp",
+    "sourceScientificName": "Stephania sppP4.",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 58,
+      "page": 8
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA",
+        "condition": "P4: Chỉ áp dụng đối với mẫu vật là củ."
+      }
+    ]
+  },
+  {
+    "id": "sp_coptis-chinensis",
+    "taxonId": "sp_coptis-chinensis",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 59,
+      "page": 9
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_coptis-quinquesecta",
+    "taxonId": "sp_coptis-quinquesecta",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 60,
+      "page": 9
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_thalictrum-foliolosum",
+    "taxonId": "sp_thalictrum-foliolosum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 61,
+      "page": 9
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_kadsura-spp",
+    "taxonId": "sp_kadsura-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 62,
+      "page": 9
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_calamus-inermis",
+    "taxonId": "sp_calamus-inermis",
+    "sourceScientificName": "Calamus inermis (trước đây là Calamus platyacanthus)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 63,
+      "page": 9
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_calamus-poilanei",
+    "taxonId": "sp_calamus-poilanei",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 64,
+      "page": 9
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_disporopsis-longifolia",
+    "taxonId": "sp_disporopsis-longifolia",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 65,
+      "page": 9
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_polygonatum-kingianum",
+    "taxonId": "sp_polygonatum-kingianum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 66,
+      "page": 9
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_lilium-poilanei",
+    "taxonId": "sp_lilium-poilanei",
+    "sourceScientificName": "Lilium poilanei (Lilium primulinum var. ochraceum)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 67,
+      "page": 10
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paris-spp",
+    "taxonId": "sp_paris-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 68,
+      "page": 10
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-calcareus",
+    "taxonId": "sp_anoectochilus-calcareus",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 69,
+      "page": 10
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_anoectochilus-roxburghii",
+    "taxonId": "sp_anoectochilus-roxburghii",
+    "publishedCommonName": "Lan kim tuyến tơ (Lan kim tuyến đỏ)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 70,
+      "page": 10
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_odontochilus-acalcaratus",
+    "taxonId": "sp_odontochilus-acalcaratus",
+    "sourceScientificName": "Odontochilus acalcaratus (Anoectochilus acalcaratus)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 71,
+      "page": 10
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-appletonianum",
+    "taxonId": "sp_paphiopedilum-appletonianum",
+    "publishedCommonName": "Lan hài đài cuốn",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 72,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-callosum",
+    "taxonId": "sp_paphiopedilum-callosum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 73,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-canhii",
+    "taxonId": "sp_paphiopedilum-canhii",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 74,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-concolor",
+    "taxonId": "sp_paphiopedilum-concolor",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 75,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-delenatii",
+    "taxonId": "sp_paphiopedilum-delenatii",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 76,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-dianthum",
+    "taxonId": "sp_paphiopedilum-dianthum",
+    "publishedCommonName": "Lan hài xoắn",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 77,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-emersonii",
+    "taxonId": "sp_paphiopedilum-emersonii",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 78,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-gratrixianum",
+    "taxonId": "sp_paphiopedilum-gratrixianum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 79,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-hangianum",
+    "taxonId": "sp_paphiopedilum-hangianum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 80,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-helenae",
+    "taxonId": "sp_paphiopedilum-helenae",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 81,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-henryanum",
+    "taxonId": "sp_paphiopedilum-henryanum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 82,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-hirsutissimum",
+    "taxonId": "sp_paphiopedilum-hirsutissimum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 83,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-malipoense",
+    "taxonId": "sp_paphiopedilum-malipoense",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 84,
+      "page": 11
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-micranthum",
+    "taxonId": "sp_paphiopedilum-micranthum",
+    "publishedCommonName": "Lan hài mốc (Lan hài hồng)",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 85,
+      "page": 12
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-purpuratum",
+    "taxonId": "sp_paphiopedilum-purpuratum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 86,
+      "page": 12
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-tranlienianum",
+    "taxonId": "sp_paphiopedilum-tranlienianum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 87,
+      "page": 12
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-aspersum-var-trantuananhii",
+    "taxonId": "sp_paphiopedilum-aspersum-var-trantuananhii",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 88,
+      "page": 12
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-vietnamense",
+    "taxonId": "sp_paphiopedilum-vietnamense",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 89,
+      "page": 12
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_paphiopedilum-villosum",
+    "taxonId": "sp_paphiopedilum-villosum",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 90,
+      "page": 12
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IA"
+      }
+    ]
+  },
+  {
+    "id": "sp_orchidaceae-spp",
+    "taxonId": "sp_orchidaceae-spp",
+    "publishedCommonName": "Các loài Lan thuộc họ Orchidaceae, trừ các loài nguy cấp, quý, hiếm được ưu tiên bảo vệ và các loài thực vật rừng, động vật rừng nguy cấp quý, hiếm Nhóm I",
+    "reference": {
+      "appendix": "I",
+      "section": "A",
+      "number": 91,
+      "page": 12
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIA",
+        "condition": "Trừ các loài được ưu tiên bảo vệ và các loài thuộc Nhóm I."
+      }
+    ]
+  },
+  {
+    "id": "sp_cheirotonus-battareli",
+    "taxonId": "sp_cheirotonus-battareli",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 1,
+      "page": 13
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cheirotonus-jansoni",
+    "taxonId": "sp_cheirotonus-jansoni",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 2,
+      "page": 13
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_teinopalpus-aureus",
+    "taxonId": "sp_teinopalpus-aureus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 3,
+      "page": 13
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_teinopalpus-imperialis",
+    "taxonId": "sp_teinopalpus-imperialis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 4,
+      "page": 13
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_troides-aeacus",
+    "taxonId": "sp_troides-aeacus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 5,
+      "page": 13
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_troides-helena",
+    "taxonId": "sp_troides-helena",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 6,
+      "page": 13
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_paramesotriton-spp",
+    "taxonId": "sp_paramesotriton-spp",
+    "publishedCommonName": "Các loài Cá cóc thuộc giống Paramesotriton",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 7,
+      "page": 13
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_tylototriton-spp",
+    "taxonId": "sp_tylototriton-spp",
+    "publishedCommonName": "Các loài Cá cóc thuộc giống Tylototriton",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 8,
+      "page": 13
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_crocodylus-porosus",
+    "taxonId": "sp_crocodylus-porosus",
+    "publishedCommonName": "Cá sấu nước lợ (Cá sấu hoa cà)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 9,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_crocodylus-siamensis",
+    "taxonId": "sp_crocodylus-siamensis",
+    "publishedCommonName": "Cá sấu nước ngọt (Cá sấu xiêm)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 10,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_physignathus-cocincinus",
+    "taxonId": "sp_physignathus-cocincinus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 11,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_goniurosaurus-spp",
+    "taxonId": "sp_goniurosaurus-spp",
+    "publishedCommonName": "Các loài Thạch sùng mí thuộc giống Goniurosaurus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 12,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cnemaspis-psychedelica",
+    "taxonId": "sp_cnemaspis-psychedelica",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 13,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_gekko-badenii",
+    "taxonId": "sp_gekko-badenii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 14,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_gekko-gecko",
+    "taxonId": "sp_gekko-gecko",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 15,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_gekko-reevesii",
+    "taxonId": "sp_gekko-reevesii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 16,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_shinisaurus-crocodilurus",
+    "taxonId": "sp_shinisaurus-crocodilurus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 17,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_varanus-nebulosus",
+    "taxonId": "sp_varanus-nebulosus",
+    "sourceScientificName": "Varanus nebulosus (trước đây là Varanus bengalensis)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 18,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_varanus-salvator",
+    "taxonId": "sp_varanus-salvator",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 19,
+      "page": 14
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_python-brongersmai",
+    "taxonId": "sp_python-brongersmai",
+    "sourceScientificName": "Python brongersmai (trước đây là Python curtus)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 20,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_python-bivittatus",
+    "taxonId": "sp_python-bivittatus",
+    "sourceScientificName": "Python bivittatus (trước đây là Python molurus)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 21,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_malayopython-reticulatus",
+    "taxonId": "sp_malayopython-reticulatus",
+    "publishedCommonName": "Trăn gấm Python reticulatus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 22,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_ptyas-mucosa",
+    "taxonId": "sp_ptyas-mucosa",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 23,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_ophiophagus-hannah",
+    "taxonId": "sp_ophiophagus-hannah",
+    "sourceScientificName": "Ophiophagus hannah (trừ các mẫu vật có nguồn gốc nhập khẩu thuộc Phụ lục II CITES)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 24,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB",
+        "condition": "trừ các mẫu vật có nguồn gốc nhập khẩu thuộc Phụ lục II CITES"
+      }
+    ]
+  },
+  {
+    "id": "sp_naja-atra",
+    "taxonId": "sp_naja-atra",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 25,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_naja-kaouthia",
+    "taxonId": "sp_naja-kaouthia",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 26,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_naja-siamensis",
+    "taxonId": "sp_naja-siamensis",
+    "publishedCommonName": "Rắn hổ mang xiêm (Rắn hổ mang thái lan)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 27,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_platysternon-megacephalum",
+    "taxonId": "sp_platysternon-megacephalum",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 28,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_batagur-affinis",
+    "taxonId": "sp_batagur-affinis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 29,
+      "page": 15
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-bourreti",
+    "taxonId": "sp_cuora-bourreti",
+    "publishedCommonName": "Rùa hộp bua-rê (Rùa hộp trán vàng miền trung)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 30,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-cyclornata",
+    "taxonId": "sp_cuora-cyclornata",
+    "publishedCommonName": "Rùa đẹp (Rùa hộp ba vạch)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 31,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-galbinifrons",
+    "taxonId": "sp_cuora-galbinifrons",
+    "publishedCommonName": "Rùa hộp trán vàng (Rùa hộp trán vàng miền bắc)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 32,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-picturata",
+    "taxonId": "sp_cuora-picturata",
+    "publishedCommonName": "Rùa hộp việt nam (Rùa hộp trán vàng miền nam)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 33,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_mauremys-annamensis",
+    "taxonId": "sp_mauremys-annamensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 34,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-amboinensis",
+    "taxonId": "sp_cuora-amboinensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 35,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuora-mouhotii",
+    "taxonId": "sp_cuora-mouhotii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 36,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cyclemys-atripons",
+    "taxonId": "sp_cyclemys-atripons",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 37,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cyclemys-dentata",
+    "taxonId": "sp_cyclemys-dentata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 38,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cyclemys-oldhamii",
+    "taxonId": "sp_cyclemys-oldhamii",
+    "publishedCommonName": "Rùa đất âu-ham (Rùa đất sê-pôn)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 39,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cyclemys-pulchristriata",
+    "taxonId": "sp_cyclemys-pulchristriata",
+    "publishedCommonName": "Rùa đất pulkin",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 40,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_geoemyda-spengleri",
+    "taxonId": "sp_geoemyda-spengleri",
+    "publishedCommonName": "Rùa đất spengler",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 41,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_heosemys-annandalii",
+    "taxonId": "sp_heosemys-annandalii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 42,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_heosemys-grandis",
+    "taxonId": "sp_heosemys-grandis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 43,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_malayemys-subtrijuga",
+    "taxonId": "sp_malayemys-subtrijuga",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 44,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_mauremys-mutica",
+    "taxonId": "sp_mauremys-mutica",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 45,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_mauremys-sinensis",
+    "taxonId": "sp_mauremys-sinensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 46,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_sacalia-quadriocellata",
+    "taxonId": "sp_sacalia-quadriocellata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 47,
+      "page": 16
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_siebenrockiella-crassicollis",
+    "taxonId": "sp_siebenrockiella-crassicollis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 48,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_indotestudo-elongata",
+    "taxonId": "sp_indotestudo-elongata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 49,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_manouria-impressa",
+    "taxonId": "sp_manouria-impressa",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 50,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pelochelys-cantorii",
+    "taxonId": "sp_pelochelys-cantorii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 51,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_rafetus-swinhoei",
+    "taxonId": "sp_rafetus-swinhoei",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 52,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_amyda-ornata",
+    "taxonId": "sp_amyda-ornata",
+    "publishedCommonName": "Cua đinh (Ba ba nam bộ)",
+    "sourceScientificName": "Amyda ornata (trước đây là Amyda cartilaginea)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 53,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_palea-steindachneri",
+    "taxonId": "sp_palea-steindachneri",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 54,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_caretta-caretta",
+    "taxonId": "sp_caretta-caretta",
+    "publishedCommonName": "Rùa biển đầu to (Quản đồng)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 55,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_chelonia-mydas",
+    "taxonId": "sp_chelonia-mydas",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 56,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_eretmochelys-imbricata",
+    "taxonId": "sp_eretmochelys-imbricata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 57,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_lepidochelys-olivacea",
+    "taxonId": "sp_lepidochelys-olivacea",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 58,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_dermochelys-coriacea",
+    "taxonId": "sp_dermochelys-coriacea",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 59,
+      "page": 17
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_arborophila-davidi",
+    "taxonId": "sp_arborophila-davidi",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 60,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_lophura-edwardsi",
+    "taxonId": "sp_lophura-edwardsi",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 61,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pavo-muticus",
+    "taxonId": "sp_pavo-muticus",
+    "sourceScientificName": "Pavo muticus (trừ các mẫu vật có nguồn gốc nhập khẩu thuộc Phụ lục II CITES)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 62,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X",
+        "condition": "trừ các mẫu vật có nguồn gốc nhập khẩu thuộc Phụ lục II CITES"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_polyplectron-bicalcaratum",
+    "taxonId": "sp_polyplectron-bicalcaratum",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 63,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_polyplectron-germaini",
+    "taxonId": "sp_polyplectron-germaini",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 64,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_rheinardia-ocellata",
+    "taxonId": "sp_rheinardia-ocellata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 65,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_tragopan-temminckii",
+    "taxonId": "sp_tragopan-temminckii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 66,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_lophura-nycthemera",
+    "taxonId": "sp_lophura-nycthemera",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 67,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_lophura-diardi",
+    "taxonId": "sp_lophura-diardi",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 68,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_arborophila-brunneopectus",
+    "taxonId": "sp_arborophila-brunneopectus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 69,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_arborophila-chloropus",
+    "taxonId": "sp_arborophila-chloropus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 70,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_arborophila-rufogularis",
+    "taxonId": "sp_arborophila-rufogularis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 71,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_arborophila-torqueola",
+    "taxonId": "sp_arborophila-torqueola",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 72,
+      "page": 18
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_asarcornis-scutulata",
+    "taxonId": "sp_asarcornis-scutulata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 73,
+      "page": 19
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_aythya-baeri",
+    "taxonId": "sp_aythya-baeri",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 74,
+      "page": 19
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_mergus-squamatus",
+    "taxonId": "sp_mergus-squamatus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 75,
+      "page": 19
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_houbaropsis-bengalensis",
+    "taxonId": "sp_houbaropsis-bengalensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 76,
+      "page": 19
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_caloenas-nicobarica",
+    "taxonId": "sp_caloenas-nicobarica",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 77,
+      "page": 19
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_columba-punicea",
+    "taxonId": "sp_columba-punicea",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 78,
+      "page": 19
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_carpococcyx-renauldi",
+    "taxonId": "sp_carpococcyx-renauldi",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 80,
+      "page": 19
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_heliopais-personata",
+    "taxonId": "sp_heliopais-personata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 81,
+      "page": 19
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_grus-antigone",
+    "taxonId": "sp_grus-antigone",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 82,
+      "page": 19
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_calidris-pygmaea",
+    "taxonId": "sp_calidris-pygmaea",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 83,
+      "page": 20
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_tringa-guttifer",
+    "taxonId": "sp_tringa-guttifer",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 84,
+      "page": 20
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_calidris-tenuirostris",
+    "taxonId": "sp_calidris-tenuirostris",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 85,
+      "page": 20
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_numenius-madagascariensis",
+    "taxonId": "sp_numenius-madagascariensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 86,
+      "page": 20
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_sterna-acuticauda",
+    "taxonId": "sp_sterna-acuticauda",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 87,
+      "page": 20
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_ciconia-episcopus",
+    "taxonId": "sp_ciconia-episcopus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 88,
+      "page": 20
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_leptoptilos-dubius",
+    "taxonId": "sp_leptoptilos-dubius",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 89,
+      "page": 20
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_leptoptilos-javanicus",
+    "taxonId": "sp_leptoptilos-javanicus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 90,
+      "page": 20
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_mycteria-cinerea",
+    "taxonId": "sp_mycteria-cinerea",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 91,
+      "page": 20
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_ciconia-nigra",
+    "taxonId": "sp_ciconia-nigra",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 92,
+      "page": 21
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_anastomus-oscitans",
+    "taxonId": "sp_anastomus-oscitans",
+    "publishedCommonName": "Cò nhạn, Cò ốc",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 93,
+      "page": 21
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_anhinga-melanogaster",
+    "taxonId": "sp_anhinga-melanogaster",
+    "publishedCommonName": "Cổ rắn (Điêng điểng)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 94,
+      "page": 21
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_platalea-minor",
+    "taxonId": "sp_platalea-minor",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 95,
+      "page": 21
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pseudibis-davisoni",
+    "taxonId": "sp_pseudibis-davisoni",
+    "publishedCommonName": "Quắm cánh xanh (Cò quắm cánh xanh)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 96,
+      "page": 21
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pseudibis-gigantea",
+    "taxonId": "sp_pseudibis-gigantea",
+    "publishedCommonName": "Quắm lớn (Cò quắm lớn)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 97,
+      "page": 21
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_threskiornis-melanocephalus",
+    "taxonId": "sp_threskiornis-melanocephalus",
+    "publishedCommonName": "Quắm đầu đen",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 98,
+      "page": 21
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_egretta-eulophotes",
+    "taxonId": "sp_egretta-eulophotes",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 99,
+      "page": 22
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_gorsachius-magnificus",
+    "taxonId": "sp_gorsachius-magnificus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 100,
+      "page": 22
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_pelecanus-philippensis",
+    "taxonId": "sp_pelecanus-philippensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 101,
+      "page": 22
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_aceros-undulatus",
+    "taxonId": "sp_aceros-undulatus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 102,
+      "page": 22
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_buceros-bicornis",
+    "taxonId": "sp_buceros-bicornis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 103,
+      "page": 22
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_aceros-nipalensis",
+    "taxonId": "sp_aceros-nipalensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 104,
+      "page": 22
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_anorrhinus-austeni",
+    "taxonId": "sp_anorrhinus-austeni",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 105,
+      "page": 22
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_anthracoceros-albirostris",
+    "taxonId": "sp_anthracoceros-albirostris",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 106,
+      "page": 22
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pandion-haliaetus",
+    "taxonId": "sp_pandion-haliaetus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 107,
+      "page": 22
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_aquila-heliaca",
+    "taxonId": "sp_aquila-heliaca",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 108,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_gyps-bengalensis",
+    "taxonId": "sp_gyps-bengalensis",
+    "publishedCommonName": "Kền kền ben-gan",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 109,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_sarcogyps-calvus",
+    "taxonId": "sp_sarcogyps-calvus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 110,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_spilornis-cheela",
+    "taxonId": "sp_spilornis-cheela",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 111,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_aegypius-monachus",
+    "taxonId": "sp_aegypius-monachus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 112,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_nisaetus-nipalensis",
+    "taxonId": "sp_nisaetus-nipalensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 113,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_aquila-spp",
+    "taxonId": "sp_aquila-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 114,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB",
+        "condition": "Trừ Đại bàng đầu nâu (Aquila heliaca)."
+      }
+    ]
+  },
+  {
+    "id": "sp_haliaeetus-spp",
+    "taxonId": "sp_haliaeetus-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 115,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_accipiter-spp",
+    "taxonId": "sp_accipiter-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 116,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_icthyophaga-spp",
+    "taxonId": "sp_icthyophaga-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 117,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_aviceda-spp",
+    "taxonId": "sp_aviceda-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 118,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_butastur-spp",
+    "taxonId": "sp_butastur-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 119,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_circus-spp",
+    "taxonId": "sp_circus-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 120,
+      "page": 23
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_buteo-burmanicus",
+    "taxonId": "sp_buteo-burmanicus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 121,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_circaetus-gallicus",
+    "taxonId": "sp_circaetus-gallicus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 122,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_elanus-caeruleus",
+    "taxonId": "sp_elanus-caeruleus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 123,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_haliastur-indus",
+    "taxonId": "sp_haliastur-indus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 124,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_lophotriorchis-kienerii",
+    "taxonId": "sp_lophotriorchis-kienerii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 125,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_milvus-migrans",
+    "taxonId": "sp_milvus-migrans",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 126,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_nisaetus-cirrhatus",
+    "taxonId": "sp_nisaetus-cirrhatus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 127,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pernis-ptilorhynchus",
+    "taxonId": "sp_pernis-ptilorhynchus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 128,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_falco-peregrinus",
+    "taxonId": "sp_falco-peregrinus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 129,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_falco-spp",
+    "taxonId": "sp_falco-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 130,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB",
+        "condition": "Trừ Cắt lớn (Falco peregrinus)."
+      }
+    ]
+  },
+  {
+    "id": "sp_microhierax-spp",
+    "taxonId": "sp_microhierax-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 131,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_polihierax-insignis",
+    "taxonId": "sp_polihierax-insignis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 132,
+      "page": 24
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_phodilus-badius",
+    "taxonId": "sp_phodilus-badius",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 133,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_tyto-spp",
+    "taxonId": "sp_tyto-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 134,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_bubo-nipalensis",
+    "taxonId": "sp_bubo-nipalensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 135,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_asio-flammeus",
+    "taxonId": "sp_asio-flammeus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 136,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_athene-brama",
+    "taxonId": "sp_athene-brama",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 137,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_glaucidium-spp",
+    "taxonId": "sp_glaucidium-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 138,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_ketupa-spp",
+    "taxonId": "sp_ketupa-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 139,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_ninox-scutulata",
+    "taxonId": "sp_ninox-scutulata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 140,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_otus-spp",
+    "taxonId": "sp_otus-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 141,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_strix-spp",
+    "taxonId": "sp_strix-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 142,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_psittacula-spp",
+    "taxonId": "sp_psittacula-spp",
+    "publishedCommonName": "Các loài Vẹt thuộc giống Psittacula",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 143,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_loriculus-vernalis",
+    "taxonId": "sp_loriculus-vernalis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 144,
+      "page": 25
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_garrulax-annamensis",
+    "taxonId": "sp_garrulax-annamensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 145,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_ianthocincla-konkakinhensis",
+    "taxonId": "sp_ianthocincla-konkakinhensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 146,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_laniellus-langbianus",
+    "taxonId": "sp_laniellus-langbianus",
+    "publishedCommonName": "Mi núi bà",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 147,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_trochalopteron-yersini",
+    "taxonId": "sp_trochalopteron-yersini",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 148,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_actinodura-sodangorum",
+    "taxonId": "sp_actinodura-sodangorum",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 149,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cutia-legalleni",
+    "taxonId": "sp_cutia-legalleni",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 150,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_garrulax-spp",
+    "taxonId": "sp_garrulax-spp",
+    "publishedCommonName": "Các loài Khướu và Họa mi thuộc giống Garrulax",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 151,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB",
+        "condition": "Trừ Khướu ngực cam (Garrulax annamensis)."
+      }
+    ]
+  },
+  {
+    "id": "sp_leiothrix-spp",
+    "taxonId": "sp_leiothrix-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 152,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_liocichla-ripponi",
+    "taxonId": "sp_liocichla-ripponi",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 153,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pterorhinus-spp",
+    "taxonId": "sp_pterorhinus-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 154,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_trochalopteron-spp",
+    "taxonId": "sp_trochalopteron-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 155,
+      "page": 26
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB",
+        "condition": "Trừ Khướu đầu đen má xám (Trochalopteron yersini)."
+      }
+    ]
+  },
+  {
+    "id": "sp_hydrornis-spp",
+    "taxonId": "sp_hydrornis-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 156,
+      "page": 27
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pitta-spp",
+    "taxonId": "sp_pitta-spp",
+    "publishedCommonName": "Các loài Đuôi cụt thuộc giống Pitta",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 157,
+      "page": 27
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_rimator-pasquieri",
+    "taxonId": "sp_rimator-pasquieri",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 158,
+      "page": 27
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_copsychus-malabaricus",
+    "taxonId": "sp_copsychus-malabaricus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 159,
+      "page": 27
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_gracula-religiosa",
+    "taxonId": "sp_gracula-religiosa",
+    "publishedCommonName": "Yểng",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 160,
+      "page": 27
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_emberiza-aureola",
+    "taxonId": "sp_emberiza-aureola",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 161,
+      "page": 27
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_nycticebus-bengalensis",
+    "taxonId": "sp_nycticebus-bengalensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 162,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_xanthonycticebus-spp",
+    "taxonId": "sp_xanthonycticebus-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 163,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pygathrix-cinerea",
+    "taxonId": "sp_pygathrix-cinerea",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 164,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_pygathrix-nemaeus",
+    "taxonId": "sp_pygathrix-nemaeus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 165,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_pygathrix-nigripes",
+    "taxonId": "sp_pygathrix-nigripes",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 166,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_rhinopithecus-avunculus",
+    "taxonId": "sp_rhinopithecus-avunculus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 167,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-crepusculus",
+    "taxonId": "sp_trachypithecus-crepusculus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 168,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-delacouri",
+    "taxonId": "sp_trachypithecus-delacouri",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 169,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-francoisi",
+    "taxonId": "sp_trachypithecus-francoisi",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 170,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-germaini",
+    "taxonId": "sp_trachypithecus-germaini",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 171,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-hatinhensis",
+    "taxonId": "sp_trachypithecus-hatinhensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 172,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-margarita",
+    "taxonId": "sp_trachypithecus-margarita",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 173,
+      "page": 28
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_trachypithecus-poliocephalus",
+    "taxonId": "sp_trachypithecus-poliocephalus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 174,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-arctoides",
+    "taxonId": "sp_macaca-arctoides",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 175,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-assamensis",
+    "taxonId": "sp_macaca-assamensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 176,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-fascicularis",
+    "taxonId": "sp_macaca-fascicularis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 177,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-leonina",
+    "taxonId": "sp_macaca-leonina",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 178,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_macaca-mulatta",
+    "taxonId": "sp_macaca-mulatta",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 179,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-annamensis",
+    "taxonId": "sp_nomascus-annamensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 180,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-concolor",
+    "taxonId": "sp_nomascus-concolor",
+    "publishedCommonName": "Vượn đen tuyền",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 181,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-gabriellae",
+    "taxonId": "sp_nomascus-gabriellae",
+    "publishedCommonName": "Vượn má vàng",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 182,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-leucogenys",
+    "taxonId": "sp_nomascus-leucogenys",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 183,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-nasutus",
+    "taxonId": "sp_nomascus-nasutus",
+    "publishedCommonName": "Vượn cao vít",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 184,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_nomascus-siki",
+    "taxonId": "sp_nomascus-siki",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 185,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_canis-aureus",
+    "taxonId": "sp_canis-aureus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 186,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_cuon-alpinus",
+    "taxonId": "sp_cuon-alpinus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 187,
+      "page": 29
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_vulpes-vulpes",
+    "taxonId": "sp_vulpes-vulpes",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 188,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_nyctereutes-procyonoides",
+    "taxonId": "sp_nyctereutes-procyonoides",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 189,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_helarctos-malayanus",
+    "taxonId": "sp_helarctos-malayanus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 190,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_ursus-thibetanus",
+    "taxonId": "sp_ursus-thibetanus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 191,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_aonyx-cinereus",
+    "taxonId": "sp_aonyx-cinereus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 192,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_lutra-lutra",
+    "taxonId": "sp_lutra-lutra",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 193,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_lutra-sumatrana",
+    "taxonId": "sp_lutra-sumatrana",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 194,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_lutrogale-perspicillata",
+    "taxonId": "sp_lutrogale-perspicillata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 195,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_arctonyx-collaris",
+    "taxonId": "sp_arctonyx-collaris",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 196,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_melogale-spp",
+    "taxonId": "sp_melogale-spp",
+    "publishedCommonName": "Các loài Chồn bạc má thuộc giống Melogale",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 197,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_arctictis-binturong",
+    "taxonId": "sp_arctictis-binturong",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 198,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_chrotogale-owstoni",
+    "taxonId": "sp_chrotogale-owstoni",
+    "publishedCommonName": "Cầy vằn",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 199,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_prionodon-pardicolor",
+    "taxonId": "sp_prionodon-pardicolor",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 200,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_viverra-megaspila",
+    "taxonId": "sp_viverra-megaspila",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 201,
+      "page": 30
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_arctogalidia-trivirgata",
+    "taxonId": "sp_arctogalidia-trivirgata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 202,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_paguma-larvata",
+    "taxonId": "sp_paguma-larvata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 203,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_paradoxurus-hermaphroditus",
+    "taxonId": "sp_paradoxurus-hermaphroditus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 204,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_viverra-zibetha",
+    "taxonId": "sp_viverra-zibetha",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 205,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_viverricula-indica",
+    "taxonId": "sp_viverricula-indica",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 206,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_catopuma-temminckii",
+    "taxonId": "sp_catopuma-temminckii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 207,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_neofelis-nebulosa",
+    "taxonId": "sp_neofelis-nebulosa",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 208,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_panthera-pardus",
+    "taxonId": "sp_panthera-pardus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 209,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_panthera-tigris",
+    "taxonId": "sp_panthera-tigris",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 210,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_pardofelis-marmorata",
+    "taxonId": "sp_pardofelis-marmorata",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 211,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_prionailurus-viverrinus",
+    "taxonId": "sp_prionailurus-viverrinus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 212,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_felis-chaus",
+    "taxonId": "sp_felis-chaus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 213,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_prionailurus-bengalensis",
+    "taxonId": "sp_prionailurus-bengalensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 214,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_elephas-maximus",
+    "taxonId": "sp_elephas-maximus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 215,
+      "page": 31
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_rhinoceros-sondaicus",
+    "taxonId": "sp_rhinoceros-sondaicus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 216,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_tragulus-versicolor",
+    "taxonId": "sp_tragulus-versicolor",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 217,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_tragulus-kanchil",
+    "taxonId": "sp_tragulus-kanchil",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 218,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_moschus-berezovskii",
+    "taxonId": "sp_moschus-berezovskii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 219,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_axis-porcinus",
+    "taxonId": "sp_axis-porcinus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 220,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_muntiacus-rooseveltorum",
+    "taxonId": "sp_muntiacus-rooseveltorum",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 221,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_muntiacus-truongsonensis",
+    "taxonId": "sp_muntiacus-truongsonensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 222,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_muntiacus-vuquangensis",
+    "taxonId": "sp_muntiacus-vuquangensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 223,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_rucervus-eldii",
+    "taxonId": "sp_rucervus-eldii",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 224,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_muntiacus-vaginalis",
+    "taxonId": "sp_muntiacus-vaginalis",
+    "sourceScientificName": "Muntiacus vaginalis (trước đây là Muntiacus muntjak)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 225,
+      "page": 32
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_rusa-unicolor",
+    "taxonId": "sp_rusa-unicolor",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 226,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_bos-gaurus",
+    "taxonId": "sp_bos-gaurus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 227,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_bos-javanicus",
+    "taxonId": "sp_bos-javanicus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 228,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_capricornis-milneedwardsii",
+    "taxonId": "sp_capricornis-milneedwardsii",
+    "sourceScientificName": "Capricornis milneedwardsii (Capricornis sumatraensis)",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 229,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_pseudoryx-nghetinhensis",
+    "taxonId": "sp_pseudoryx-nghetinhensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 230,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_manis-javanica",
+    "taxonId": "sp_manis-javanica",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 231,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_manis-pentadactyla",
+    "taxonId": "sp_manis-pentadactyla",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 232,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_nesolagus-timminsi",
+    "taxonId": "sp_nesolagus-timminsi",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 233,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IB"
+      }
+    ]
+  },
+  {
+    "id": "sp_lepus-sinensis",
+    "taxonId": "sp_lepus-sinensis",
+    "publishedCommonName": "Thỏ rừng trung hoa",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 234,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_galeopterus-variegatus",
+    "taxonId": "sp_galeopterus-variegatus",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 235,
+      "page": 33
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_pteropus-spp",
+    "taxonId": "sp_pteropus-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 236,
+      "page": 34
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_laonastes-aenigmamus",
+    "taxonId": "sp_laonastes-aenigmamus",
+    "publishedCommonName": "Chuột đá lào",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 237,
+      "page": 34
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_callosciurus-honkhoaiensis",
+    "taxonId": "sp_callosciurus-honkhoaiensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 238,
+      "page": 34
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_petaurista-spp",
+    "taxonId": "sp_petaurista-spp",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 239,
+      "page": 34
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_ratufa-bicolor",
+    "taxonId": "sp_ratufa-bicolor",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 240,
+      "page": 34
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": null
+      },
+      {
+        "categoryId": "forest-group",
+        "code": "IIB"
+      }
+    ]
+  },
+  {
+    "id": "sp_sousa-chinensis",
+    "taxonId": "sp_sousa-chinensis",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 241,
+      "page": 34
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  },
+  {
+    "id": "sp_dugong-dugon",
+    "taxonId": "sp_dugong-dugon",
+    "reference": {
+      "appendix": "I",
+      "section": "B",
+      "number": 242,
+      "page": 34
+    },
+    "statuses": [
+      {
+        "categoryId": "priority",
+        "code": "X"
+      },
+      {
+        "categoryId": "forest-group",
+        "code": null
+      }
+    ]
+  }
+]
