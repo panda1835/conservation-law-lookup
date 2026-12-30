@@ -8,6 +8,7 @@ import {
   type Listing,
   type ListingStatus,
 } from "@/data/legalDocuments";
+import { normalizeSearch } from "@/lib/utils";
 import type { ExtendedSpecies } from "@/types/species";
 
 interface UseSpeciesDataProps {
@@ -69,23 +70,31 @@ export const useSpeciesData = ({
     );
   }, [selectedDocuments]);
 
-  // Filter data based on search term
-  const filteredData = useMemo(() => {
-    if (!searchTerm) return combinedData;
+  const searchableFields = useMemo(() => combinedData.map((species) => [
+    species.scientific_name.value,
+    species.scientific_name.note,
+    species.common_name.value,
+    species.common_name.note,
+    species.note ?? "",
+    species.kingdom_latin,
+    species.kingdom_vi,
+    species.phylum_latin,
+    species.phylum_vi,
+    species.class_latin,
+    species.class_vi,
+    species.order_latin,
+    species.order_vi,
+    species.family_latin,
+    species.family_vi,
+  ].map(normalizeSearch)), [combinedData]);
 
-    const searchLower = searchTerm.toLowerCase();
-    return combinedData.filter(
-      (species) =>
-        species.scientific_name.value.toLowerCase().includes(searchLower) ||
-        species.scientific_name.note.toLowerCase().includes(searchLower) ||
-        species.common_name.value.toLowerCase().includes(searchLower) ||
-        species.common_name.note.toLowerCase().includes(searchLower) ||
-        species.note?.toLowerCase().includes(searchLower) ||
-        species.class_vi.toLowerCase().includes(searchLower) ||
-        species.order_vi.toLowerCase().includes(searchLower) ||
-        species.family_vi.toLowerCase().includes(searchLower)
+  const filteredData = useMemo(() => {
+    const query = normalizeSearch(searchTerm);
+    if (!query) return combinedData;
+    return combinedData.filter((_, index) =>
+      searchableFields[index].some((field) => field.includes(query))
     );
-  }, [combinedData, searchTerm]);
+  }, [combinedData, searchableFields, searchTerm]);
 
   return {
     combinedData,

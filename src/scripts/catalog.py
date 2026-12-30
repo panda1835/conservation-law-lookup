@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 SCRIPTS_DIR = Path(__file__).resolve().parent
 LIB_DIR = SCRIPTS_DIR.parent / "lib"
 RANKS = {"subsp.", "ssp.", "var.", "f.", "forma"}
+HIGHER_RANKS = ("kingdom", "phylum", "class", "order", "family")
 NON_ASSESSED_KINDS = {"cultivar", "domestic-breed", "taxon-group", "microorganism"}
 
 
@@ -224,8 +225,29 @@ def update_assessments(existing, updates):
     return sorted(merged, key=lambda row: (row["taxonId"], row["id"]))
 
 
+def validate_higher_taxonomy(taxa):
+    labels = {}
+    for taxon_id, taxon in taxa.items():
+        for rank in HIGHER_RANKS:
+            latin = taxon[f"{rank}_latin"]
+            vi = taxon[f"{rank}_vi"]
+            if latin and not re.fullmatch(r"[A-Z][a-z]+", latin):
+                raise ValueError(f"{taxon_id}: invalid {rank} name {latin!r}")
+            if not vi:
+                continue
+            if not latin or vi != " ".join(vi.split()):
+                raise ValueError(f"{taxon_id}: invalid Vietnamese {rank} label {vi!r}")
+            expected = labels.setdefault((rank, latin), vi)
+            if vi != expected:
+                raise ValueError(
+                    f"{taxon_id}: conflicting Vietnamese label for {latin}: "
+                    f"{vi!r} differs from {expected!r}"
+                )
+
+
 def validate_catalog(lib_dir=LIB_DIR):
     taxa = taxon_catalog(lib_dir)
+    validate_higher_taxonomy(taxa)
     sources = read_json(lib_dir / "sources.json")
     ids = set()
     for source in sources:

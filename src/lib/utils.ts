@@ -29,3 +29,8 @@ export const getLongestNote = (notes: string[]): string => {
 export const normalizeScientificName = (name: string): string => {
   return name.replace(/\s*\([^)]*\).*$/, "").trim();
 };
+
+export function normalizeSearch(text: string) {
+  return text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
+    .replace(/đ/g, "d").trim().replace(/\s+/g, " ");
+}

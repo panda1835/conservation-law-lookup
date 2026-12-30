@@ -120,6 +120,13 @@ Listings use a stable taxon ID and category IDs, and can include the name printe
 in the source, a page reference, and conditions. A null code preserves a blank
 status cell. Keep separate listings when the same taxon appears more than once.
 
+Use one capitalized scientific name per higher rank, from kingdom through
+family. Reuse the catalog's Vietnamese label for that rank and name when
+available. Use `Tracheophyta` at phylum rank for vascular plants, following
+the [GBIF classification](https://www.gbif.org/taxon/TP). Leave a rank blank
+when the classification is unresolved or a listing spans several taxa at that
+rank. Keep the source's published name in its listing record.
+
 Use a current Python installation with OpenSSL, such as Python 3.12 or newer.
 Install the data tools and validate the catalog from the repository root.
 
