@@ -115,6 +115,9 @@
   },
   "lookup": {
     "legal": "Văn bản pháp luật Việt Nam",
+    "legalInForce": "Văn bản còn hiệu lực",
+    "legalExpired": "Văn bản hết hiệu lực",
+    "legalUpcoming": "Có hiệu lực từ {date}",
     "treaty": "Điều ước quốc tế",
     "assessment": "Đánh giá bảo tồn",
     "viewDetails": "Xem chi tiết",

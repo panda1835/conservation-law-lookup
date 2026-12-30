@@ -115,6 +115,9 @@
   },
   "lookup": {
     "legal": "Vietnamese legal documents",
+    "legalInForce": "Documents in force",
+    "legalExpired": "Expired documents",
+    "legalUpcoming": "Effective from {date}",
     "treaty": "International treaties",
     "assessment": "Conservation assessments",
     "viewDetails": "View details",

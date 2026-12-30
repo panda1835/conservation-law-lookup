@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink } from "lucide-react";
-import { LEGAL_DOCUMENTS } from "@/data/legalDocuments";
+import { getDocumentGroups } from "@/data/legalDocuments";
 
 interface ChuThichProps {
   selectedDocuments?: string[];
@@ -67,63 +67,58 @@ export default function ChuThich({ selectedDocuments = [] }: ChuThichProps) {
         </Card>
       )}
 
-      <Card className="mt-8">
+      <Card className="mt-8" role="region" aria-labelledby="reference-documents">
         <CardHeader>
-          <CardTitle>{t("legalDocuments.title")}</CardTitle>
-          <CardDescription>{t("legalDocuments.description")}</CardDescription>
+          <h2 id="reference-documents" className="font-semibold">
+            {t("legalDocuments.title")}
+          </h2>
         </CardHeader>
+        <CardContent className="space-y-4">
+          {getDocumentGroups().map(({ label, documents }) => {
+            if (documents.length === 0) return null;
 
-        <CardContent>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {LEGAL_DOCUMENTS.map((doc) => (
-              <div
-                key={doc.id}
-                className="border rounded-lg p-4 hover:bg-muted/50 transition-colors"
-              >
-                <div className="flex items-center justify-between mb-2">
-                  <h4 className="font-semibold text-sm">
-                    <a
-                      href={doc.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-blue-600  hover:text-blue-500 dark:text-blue-400 dark:hover:text-blue-200 hover:underline"
-                      title={t("legalDocuments.openOfficialDocument")}
-                    >
-                      {doc.shortName[locale]}
-                    </a>
-                  </h4>
-                  <a
-                    href={doc.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-200"
-                    title={t("legalDocuments.openOfficialDocument")}
-                  >
-                    <ExternalLink className="h-4 w-4" />
-                  </a>
-                </div>
-                {doc.name[locale] !== doc.shortName[locale] && (
-                  <p className="text-xs mb-2">{doc.name[locale]}</p>
-                )}
-                {doc.lastUpdatedOn && (
-                  <p className="mb-2 text-xs text-muted-foreground">
-                    {t("lookup.dataLastUpdated", {
-                      date: new Intl.DateTimeFormat(locale, {
-                        dateStyle: "medium",
-                        timeZone: "UTC",
-                      }).format(new Date(doc.lastUpdatedOn)),
-                    })}
-                  </p>
-                )}
-                {doc.description?.[locale] && (
-                  <p className="mb-2 text-xs">{doc.description[locale]}</p>
-                )}
+            return (
+              <div key={label ?? "upcoming"}>
+                {label && <h3 className="mb-2 text-sm font-semibold">{t(`lookup.${label}`)}</h3>}
+                <ul className="list-disc space-y-2 pl-5 text-sm">
+                  {documents.map((doc) => {
+                    const [title, ...descriptionParts] = doc.name[locale].split(": ");
+                    const description = descriptionParts.join(": ");
+
+                    return (
+                      <li key={doc.id}>
+                        <a
+                          href={doc.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-blue-600 underline underline-offset-2 dark:text-blue-400"
+                        >
+                          {title}
+                          <ExternalLink aria-hidden="true" className="ml-1 inline size-3" />
+                          <span className="sr-only"> {t("lookup.opensInNewTab")}</span>
+                        </a>
+                        {description && <>: {description}</>}
+                        {doc.lastUpdatedOn && (
+                          <p className="text-xs text-muted-foreground">
+                            {t("lookup.dataLastUpdated", {
+                              date: new Intl.DateTimeFormat(locale, {
+                                dateStyle: "medium",
+                                timeZone: "UTC",
+                              }).format(new Date(doc.lastUpdatedOn)),
+                            })}
+                          </p>
+                        )}
+                        {doc.description?.[locale] && (
+                          <p className="text-xs text-muted-foreground">{doc.description[locale]}</p>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
               </div>
-            ))}
-          </div>
-          <div className="mt-4 text-xs text-muted-foreground">
-            <p>{t("legalDocuments.note")}</p>
-          </div>
+            );
+          })}
+          <p className="text-xs text-muted-foreground">{t("legalDocuments.note")}</p>
         </CardContent>
       </Card>
     </>

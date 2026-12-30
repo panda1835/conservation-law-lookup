@@ -103,6 +103,8 @@ interface LegalDocument {
   url: string;
   issuedOn?: string;
   effectiveOn?: string;
+  expiresOn?: string;
+  supersedes?: string[];
   lastUpdatedOn?: string;
   description?: LocalizedName;
 }
@@ -163,3 +165,26 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = sources
   });
 
 export const documentsById = new Map(LEGAL_DOCUMENTS.map((doc) => [doc.id, doc]));
+
+export function getDocumentGroups() {
+  const today = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Asia/Ho_Chi_Minh",
+  }).format(new Date());
+  const legalDocuments = LEGAL_DOCUMENTS.filter((doc) => doc.kind === "legal");
+  const superseded = new Set(legalDocuments.flatMap((doc) =>
+    doc.effectiveOn && doc.effectiveOn <= today ? (doc.supersedes ?? []) : []
+  ));
+  const isUpcoming = (doc: (typeof legalDocuments)[number]) =>
+    Boolean(doc.effectiveOn && doc.effectiveOn > today);
+  const isExpired = (doc: (typeof legalDocuments)[number]) =>
+    superseded.has(doc.id) || Boolean(doc.expiresOn && doc.expiresOn <= today);
+
+  return [
+    { label: "legalExpired", documents: legalDocuments.filter(isExpired) },
+    { label: "legalInForce", documents: legalDocuments.filter((doc) => !isUpcoming(doc) && !isExpired(doc)) },
+    { label: null, documents: legalDocuments.filter(isUpcoming) },
+    { label: "treaty", documents: LEGAL_DOCUMENTS.filter((doc) => doc.kind === "treaty") },
+    { label: "assessment", documents: LEGAL_DOCUMENTS.filter((doc) => doc.kind === "assessment") },
+  ];
+
+}
