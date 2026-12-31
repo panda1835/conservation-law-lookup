@@ -4,7 +4,7 @@ export interface RecognitionResult {
   scientificName: string;
   commonNames: { vi: string | null; en: string | null };
   similarity: number;
-  images: { url: string; attribution: string }[];
+  images: { url: string; attribution: string; source?: string | null }[];
   laws: {
     id: string;
     name: Record<Language, string>;
