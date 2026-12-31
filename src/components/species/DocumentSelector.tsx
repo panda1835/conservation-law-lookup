@@ -2,6 +2,7 @@
 
 import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
+import { BookText } from "lucide-react";
 import { getDocumentGroups, type Language } from "@/data/legalDocuments";
 import type { TranslationFunction } from "@/types/species";
 
@@ -35,7 +36,8 @@ export const DocumentSelector = ({
 
   return (
     <div className="space-y-6">
-      <Label className="text-base font-semibold mb-3">
+      <Label className="flex items-center gap-2 text-lg font-semibold mb-3">
+        <BookText className="size-5 shrink-0" aria-hidden="true" />
         {t("controls.legalDocuments")}
       </Label>
       {groups.map(({ label, documents }) => {

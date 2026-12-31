@@ -86,8 +86,6 @@ function Lookup() {
         handleDocumentChange={handleDocumentChange}
         searchTerm={searchTerm}
         setSearchTerm={setSearchTerm}
-        showTaxonomicDetails={showTaxonomicDetails}
-        setShowTaxonomicDetails={setShowTaxonomicDetails}
         locale={locale}
         t={t}
       />
@@ -106,6 +104,7 @@ function Lookup() {
         filteredData={filteredData}
         selectedDocuments={selectedDocuments}
         showTaxonomicDetails={showTaxonomicDetails}
+        setShowTaxonomicDetails={setShowTaxonomicDetails}
         searchTerm={searchTerm}
         locale={locale}
         t={t}

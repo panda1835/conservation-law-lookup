@@ -4,18 +4,13 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { DocumentSelector } from "./DocumentSelector";
 import { SearchInput } from "./SearchInput";
-import { TaxonomicDetailsToggle } from "./TaxonomicDetailsToggle";
-import type { TaxonomicDetails, TranslationFunction } from "@/types/species";
+import type { TranslationFunction } from "@/types/species";
 
 interface SpeciesControlsProps {
   selectedDocuments: string[];
   handleDocumentChange: (docId: string, checked: boolean) => void;
   searchTerm: string;
   setSearchTerm: (term: string) => void;
-  showTaxonomicDetails: TaxonomicDetails;
-  setShowTaxonomicDetails: React.Dispatch<
-    React.SetStateAction<TaxonomicDetails>
-  >;
   locale: string;
   t: TranslationFunction;
 }
@@ -25,8 +20,6 @@ export const SpeciesControls = ({
   handleDocumentChange,
   searchTerm,
   setSearchTerm,
-  showTaxonomicDetails,
-  setShowTaxonomicDetails,
   locale,
   t,
 }: SpeciesControlsProps) => (
@@ -49,14 +42,6 @@ export const SpeciesControls = ({
         t={t}
       />
 
-      <Separator />
-
-      {/* Taxonomic Details Toggle */}
-      <TaxonomicDetailsToggle
-        showTaxonomicDetails={showTaxonomicDetails}
-        setShowTaxonomicDetails={setShowTaxonomicDetails}
-        t={t}
-      />
     </CardContent>
   </Card>
 );

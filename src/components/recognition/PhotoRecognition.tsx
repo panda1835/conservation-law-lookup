@@ -86,7 +86,7 @@ export function PhotoRecognition() {
   }
 
   return (
-    <section className="my-6 rounded-xl border bg-card p-4 sm:p-6" aria-labelledby="photo-search-title">
+    <section className="my-6 rounded-xl border bg-card p-4 pb-5 sm:p-6 sm:pb-5" aria-labelledby="photo-search-title">
       <h2 id="photo-search-title" className="flex items-center gap-2 text-lg font-semibold"><Camera className="size-5" aria-hidden="true" />{t('title')}</h2>
       <p className="mt-1 w-full text-sm text-muted-foreground">{t('description')}{' '}<Link href={`/${locale}/ai-species`} className="underline underline-offset-4">{locale === 'vi' ? 'Xem danh sách các loài được AI nhận diện tại đây' : 'View the list of species supported by AI here'}</Link>.</p>
       <label htmlFor="species-photo" className="relative mx-auto mt-5 flex aspect-square w-52 cursor-pointer flex-col items-center justify-center overflow-hidden rounded-xl border-2 border-dashed bg-muted text-center focus-within:outline-2 focus-within:outline-ring">
@@ -94,7 +94,7 @@ export function PhotoRecognition() {
         <input id="species-photo" aria-label={t('choose')} type="file" accept="image/jpeg,image/png,image/webp" className="absolute inset-0 size-full cursor-pointer opacity-0" onChange={(event) => { choose(event.target.files?.[0]); event.target.value = ''; }} />
       </label>
       {error && <p role="alert" className="mt-3 text-sm text-destructive">{error}</p>}
-      <div role="status" className="mt-3 text-center text-sm text-muted-foreground">{loading ? t('loadingHint') : finished && !matches.length && t('empty')}</div>
+      <div role="status" className={`text-center text-sm text-muted-foreground${loading || (finished && !matches.length) ? " mt-3" : ""}`}>{loading ? t('loadingHint') : finished && !matches.length && t('empty')}</div>
       {!!matches.length && (
         <ol className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {matches.map((match) => (

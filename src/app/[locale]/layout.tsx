@@ -44,7 +44,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider>
           <div className="min-h-screen flex flex-col">
             <main className="flex-1">
-              <div className="container mx-auto p-6 space-y-6">
+              <div className="container mx-auto px-6 pt-6 space-y-6">
                 <Header />
                 {children}
               </div>
