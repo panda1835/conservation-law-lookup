@@ -407,8 +407,9 @@
   ],
   "Paphiopedilum callosum": [
     {
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4090635/medium.jpg",
-      "attribute": "(c) Dalton Holland Baptista, some rights reserved (CC BY-SA)"
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319042354/medium.jpeg",
+      "attribute": "(c) rongchapho_p, some rights reserved (CC BY-NC)",
+      "source": "https://www.inaturalist.org/observations/182926311"
     }
   ],
   "Thalictrum foliolosum": [
@@ -795,8 +796,9 @@
   ],
   "Prionailurus bengalensis": [
     {
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4274167/medium.jpg",
-      "attribute": "(c) Yu Ching Tam, some rights reserved (CC BY-NC-ND), uploaded by Yu Ching Tam to iNaturalist"
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111782166/medium.jpeg",
+      "attribute": "(c) Niran Anurakpongsathorn, some rights reserved (CC BY-NC)",
+      "source": "https://www.inaturalist.org/observations/68955169"
     }
   ],
   "Mauremys nigricans": [
@@ -1237,8 +1239,9 @@
   ],
   "Mauremys annamensis": [
     {
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27138188/medium.jpg",
-      "attribute": "(c) Tommy Hui, some rights reserved (CC BY-NC), uploaded by Tommy Hui to iNaturalist"
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655158663/medium.jpg",
+      "attribute": "(c) Kelly Ren, some rights reserved (CC BY-NC)",
+      "source": "https://www.inaturalist.org/observations/359102564"
     }
   ],
   "Berberis julianae": [
@@ -2199,9 +2202,9 @@
   ],
   "Shinisaurus crocodilurus": [
     {
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75415029/medium.jpg",
-      "attribute": "(c) Chriest, some rights reserved (CC BY-NC-SA)",
-      "source": "https://www.flickr.com/photos/christophlorse/27210751960/"
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570870926/medium.jpg",
+      "attribute": "(c) ZenJay, some rights reserved (CC BY-NC)",
+      "source": "https://www.inaturalist.org/observations/315982062"
     }
   ],
   "Spilornis cheela": [
@@ -3695,8 +3698,9 @@
   ],
   "Cycas multipinnata": [
     {
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548567091/medium.jpg",
-      "attribute": "(c) FIRE FLY, some rights reserved (CC BY-NC)"
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697093813/medium.jpg",
+      "attribute": "(c) tuirnee, some rights reserved (CC BY-NC)",
+      "source": "https://www.inaturalist.org/observations/380998649"
     }
   ],
   "Cycas pectinata": [
@@ -4625,8 +4629,9 @@
   ],
   "Hemigaleus microstoma": [
     {
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429259449/medium.jpeg",
-      "attribute": "(c) Danusorn Chu, some rights reserved (CC BY-NC)"
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733682745/medium.jpg",
+      "attribute": "(c) Nitiroj Boonsai, some rights reserved (CC BY-NC)",
+      "source": "https://www.inaturalist.org/observations/399864489"
     }
   ],
   "Hemipristis elongata": [
@@ -4745,8 +4750,9 @@
   ],
   "Holothuria nobilis": [
     {
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535431060/medium.jpg",
-      "attribute": "(c) diverosa, some rights reserved (CC BY-NC-ND)"
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425454843/medium.jpeg",
+      "attribute": "(c) Gonzalo Mucientes Sandoval, some rights reserved (CC BY-NC)",
+      "source": "https://www.inaturalist.org/observations/238934475"
     }
   ],
   "Holothuria scabra": [

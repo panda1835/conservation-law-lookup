@@ -1,0 +1,159 @@
+{
+  "checked_at": "2026-12-31T10:50:21.239305+00:00",
+  "scope": "All iNaturalist image references in src/lib/images.json and all recorded iNaturalist observation source IDs. Other image providers were not checked.",
+  "image_urls_checked": 1358,
+  "broken_image_urls": 7,
+  "existing_observation_sources_checked": 90,
+  "existing_observation_sources_found": 90,
+  "verification": "Original image URLs returned HTTP 404. Replacements returned HTTP 200 with image content and JPEG signatures. Observation API records confirm exact taxon names, photo IDs, attribution and licenses. Five replacement observations are research grade; Mauremys annamensis and Cycas multipinnata are needs_id. Original photo JSON lookups are inconclusive because a known working photo also returned Not found. Three old photo IDs remain available on static.inaturalist.org, but new licensed observation photos were selected for consistent provenance.",
+  "replacements": [
+    {
+      "species": "Paphiopedilum callosum",
+      "index": 0,
+      "old": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4090635/medium.jpg",
+        "attribute": "(c) Dalton Holland Baptista, some rights reserved (CC BY-SA)"
+      },
+      "new": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319042354/medium.jpeg",
+        "attribute": "(c) rongchapho_p, some rights reserved (CC BY-NC)",
+        "source": "https://www.inaturalist.org/observations/182926311"
+      },
+      "verification": {
+        "observation_id": 182926311,
+        "taxon_name": "Paphiopedilum callosum",
+        "quality_grade": "research",
+        "captive": false,
+        "photo_id": 319042354,
+        "license": "cc-by-nc"
+      }
+    },
+    {
+      "species": "Prionailurus bengalensis",
+      "index": 0,
+      "old": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4274167/medium.jpg",
+        "attribute": "(c) Yu Ching Tam, some rights reserved (CC BY-NC-ND), uploaded by Yu Ching Tam to iNaturalist"
+      },
+      "new": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111782166/medium.jpeg",
+        "attribute": "(c) Niran Anurakpongsathorn, some rights reserved (CC BY-NC)",
+        "source": "https://www.inaturalist.org/observations/68955169"
+      },
+      "verification": {
+        "observation_id": 68955169,
+        "taxon_name": "Prionailurus bengalensis",
+        "quality_grade": "research",
+        "captive": false,
+        "photo_id": 111782166,
+        "license": "cc-by-nc"
+      }
+    },
+    {
+      "species": "Mauremys annamensis",
+      "index": 0,
+      "old": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27138188/medium.jpg",
+        "attribute": "(c) Tommy Hui, some rights reserved (CC BY-NC), uploaded by Tommy Hui to iNaturalist"
+      },
+      "new": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655158663/medium.jpg",
+        "attribute": "(c) Kelly Ren, some rights reserved (CC BY-NC)",
+        "source": "https://www.inaturalist.org/observations/359102564"
+      },
+      "verification": {
+        "observation_id": 359102564,
+        "taxon_name": "Mauremys annamensis",
+        "quality_grade": "needs_id",
+        "captive": false,
+        "photo_id": 655158663,
+        "license": "cc-by-nc"
+      }
+    },
+    {
+      "species": "Shinisaurus crocodilurus",
+      "index": 0,
+      "old": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75415029/medium.jpg",
+        "attribute": "(c) Chriest, some rights reserved (CC BY-NC-SA)",
+        "source": "https://www.flickr.com/photos/christophlorse/27210751960/"
+      },
+      "new": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570870926/medium.jpg",
+        "attribute": "(c) ZenJay, some rights reserved (CC BY-NC)",
+        "source": "https://www.inaturalist.org/observations/315982062"
+      },
+      "verification": {
+        "observation_id": 315982062,
+        "taxon_name": "Shinisaurus crocodilurus",
+        "quality_grade": "research",
+        "captive": false,
+        "photo_id": 570870926,
+        "license": "cc-by-nc"
+      }
+    },
+    {
+      "species": "Cycas multipinnata",
+      "index": 0,
+      "old": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548567091/medium.jpg",
+        "attribute": "(c) FIRE FLY, some rights reserved (CC BY-NC)"
+      },
+      "new": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697093813/medium.jpg",
+        "attribute": "(c) tuirnee, some rights reserved (CC BY-NC)",
+        "source": "https://www.inaturalist.org/observations/380998649"
+      },
+      "verification": {
+        "observation_id": 380998649,
+        "taxon_name": "Cycas multipinnata",
+        "quality_grade": "needs_id",
+        "captive": false,
+        "photo_id": 697093813,
+        "license": "cc-by-nc"
+      }
+    },
+    {
+      "species": "Hemigaleus microstoma",
+      "index": 0,
+      "old": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429259449/medium.jpeg",
+        "attribute": "(c) Danusorn Chu, some rights reserved (CC BY-NC)"
+      },
+      "new": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733682745/medium.jpg",
+        "attribute": "(c) Nitiroj Boonsai, some rights reserved (CC BY-NC)",
+        "source": "https://www.inaturalist.org/observations/399864489"
+      },
+      "verification": {
+        "observation_id": 399864489,
+        "taxon_name": "Hemigaleus microstoma",
+        "quality_grade": "research",
+        "captive": false,
+        "photo_id": 733682745,
+        "license": "cc-by-nc"
+      }
+    },
+    {
+      "species": "Holothuria nobilis",
+      "index": 0,
+      "old": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535431060/medium.jpg",
+        "attribute": "(c) diverosa, some rights reserved (CC BY-NC-ND)"
+      },
+      "new": {
+        "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425454843/medium.jpeg",
+        "attribute": "(c) Gonzalo Mucientes Sandoval, some rights reserved (CC BY-NC)",
+        "source": "https://www.inaturalist.org/observations/238934475"
+      },
+      "verification": {
+        "observation_id": 238934475,
+        "taxon_name": "Holothuria nobilis",
+        "quality_grade": "research",
+        "captive": false,
+        "photo_id": 425454843,
+        "license": "cc-by-nc"
+      }
+    }
+  ]
+}
