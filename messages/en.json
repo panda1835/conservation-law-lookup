@@ -123,5 +123,29 @@
     "viewDetails": "View details",
     "opensInNewTab": "(opens in a new tab)",
     "dataLastUpdated": "Data last updated {date}"
+  },
+  "recognition": {
+    "title": "Search by photo",
+    "description": "Upload a photo to search with AI. AI currently supports only species appearing in legal documents and conservation assessments. Species outside the index, including alien species absent from the data, may not be identified correctly. Results are for reference only. Check carefully before confirming an identification.",
+    "choose": "Choose a photo · JPEG, PNG or WebP, up to 10 MB",
+    "recognize": "Find species",
+    "loading": "Recognizing…",
+    "loadingHint": "Comparing your photo with reference species…",
+    "yourPhoto": "Your photo",
+    "referencePhoto": "Reference photo",
+    "empty": "No matches were found in the reference index. Try a clearer photo.",
+    "unsupported_image": "Choose a JPEG, PNG or WebP image.",
+    "image_too_large": "The image exceeds 10 MB. Choose a smaller photo.",
+    "invalid_image": "This image could not be read. Try another photo.",
+    "busy": "Recognition is busy. Try again in a moment.",
+    "unavailable": "Recognition is temporarily unavailable. Please try again shortly.",
+    "noPhoto": "No reference photo is available for this species.",
+    "laws": "Applicable laws and CITES listings",
+    "scope": "Current catalog listings are shown. Identification is at species level. A listing naming a subspecies applies only if that subspecies is confirmed.",
+    "listedAs": "Listed as",
+    "source": "View source",
+    "noLaws": "No current legal or CITES listing was found for this candidate in the catalog.",
+    "quota_exceeded": "Recognition has reached its usage limit. Please try again later.",
+    "queue_timeout": "The recognition queue took too long. Please try again later."
   }
 }

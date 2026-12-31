@@ -24,7 +24,14 @@ export const DocumentSelector = ({
       timeZone: "UTC",
     }).format(new Date(date));
 
-  const groups = getDocumentGroups();
+  const documentGroups = getDocumentGroups();
+  const upcomingDocuments = documentGroups.find((group) => group.label === null)?.documents ?? [];
+  const upcomingIds = new Set(upcomingDocuments.map((doc) => doc.id));
+  const groups = documentGroups
+    .filter((group) => group.label !== null)
+    .map((group) => group.label === "legalInForce"
+      ? { ...group, documents: [...group.documents, ...upcomingDocuments] }
+      : group);
 
   return (
     <div className="space-y-6">
@@ -37,10 +44,11 @@ export const DocumentSelector = ({
         return (
           <fieldset key={label ?? "upcoming"} className="space-y-2">
             {label && <legend className="mb-2 text-sm font-semibold">{t(`lookup.${label}`)}</legend>}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 space-y-2 md:space-y-0">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {documents.map((doc) => (
-                <div key={doc.id} className="flex items-center space-x-2">
+                <div key={doc.id} className="flex items-start space-x-2">
                   <Checkbox
+                    className="mt-0.5"
                     id={doc.id}
                     checked={selectedDocuments.includes(doc.id)}
                     onCheckedChange={(checked) =>
@@ -57,7 +65,7 @@ export const DocumentSelector = ({
                       ? new Set(doc.listings.map((listing) => listing.taxonId)).size
                       : doc.listings.length}{" "}
                     {t("results.species")})
-                    {doc.effectiveOn && label === null && (
+                    {doc.effectiveOn && upcomingIds.has(doc.id) && (
                       <span className="mt-1 block text-xs font-normal text-muted-foreground">
                         {t("lookup.legalUpcoming", { date: formatDate(doc.effectiveOn) })}
                       </span>
