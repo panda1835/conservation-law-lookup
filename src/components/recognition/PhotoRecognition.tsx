@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { Camera } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
@@ -46,7 +47,7 @@ export function PhotoRecognition() {
       setError(t('unsupported_image'));
       return;
     }
-    if (next.size > 10 * 1024 * 1024) {
+    if (next.size > 4 * 1024 * 1024) {
       setError(t('image_too_large'));
       return;
     }
@@ -87,7 +88,7 @@ export function PhotoRecognition() {
   return (
     <section className="my-6 rounded-xl border bg-card p-4 sm:p-6" aria-labelledby="photo-search-title">
       <h2 id="photo-search-title" className="flex items-center gap-2 text-lg font-semibold"><Camera className="size-5" aria-hidden="true" />{t('title')}</h2>
-      <p className="mt-1 w-full text-sm text-muted-foreground">{t('description')}</p>
+      <p className="mt-1 w-full text-sm text-muted-foreground">{t('description')}{' '}<Link href={`/${locale}/ai-species`} className="underline underline-offset-4">{locale === 'vi' ? 'Xem danh sách các loài được AI nhận diện tại đây' : 'View the list of species supported by AI here'}</Link>.</p>
       <label htmlFor="species-photo" className="relative mx-auto mt-5 flex aspect-square w-52 cursor-pointer flex-col items-center justify-center overflow-hidden rounded-xl border-2 border-dashed bg-muted text-center focus-within:outline-2 focus-within:outline-ring">
         {preview ? <Image unoptimized src={preview} alt={t('yourPhoto')} fill className="object-contain" /> : <span className="p-4 text-sm"><Camera className="mx-auto mb-3 size-7" aria-hidden="true" />{t('choose')}</span>}
         <input id="species-photo" aria-label={t('choose')} type="file" accept="image/jpeg,image/png,image/webp" className="absolute inset-0 size-full cursor-pointer opacity-0" onChange={(event) => { choose(event.target.files?.[0]); event.target.value = ''; }} />

@@ -127,7 +127,7 @@
   "recognition": {
     "title": "Tra cứu bằng ảnh",
     "description": "Tải ảnh lên để tìm kiếm bằng AI. AI hiện chỉ hỗ trợ các loài xuất hiện trong các văn bản pháp luật và đánh giá bảo tồn. Các loài ngoài danh mục, kể cả loài ngoại lai chưa có trong dữ liệu, có thể không được nhận diện chính xác. Kết quả chỉ mang tính tham khảo; cần đối chiếu kỹ trước khi xác nhận.",
-    "choose": "Chọn ảnh · JPEG, PNG hoặc WebP, tối đa 10 MB",
+    "choose": "Chọn ảnh · JPEG, PNG hoặc WebP, tối đa 4 MB",
     "recognize": "Nhận diện loài",
     "loading": "Đang nhận diện…",
     "loadingHint": "Đang nhận diện…",
@@ -135,7 +135,7 @@
     "referencePhoto": "Ảnh tham chiếu",
     "empty": "Không tìm thấy kết quả trong dữ liệu tham chiếu. Hãy thử ảnh rõ hơn.",
     "unsupported_image": "Vui lòng chọn ảnh JPEG, PNG hoặc WebP.",
-    "image_too_large": "Ảnh vượt quá 10 MB. Vui lòng chọn ảnh nhỏ hơn.",
+    "image_too_large": "Ảnh vượt quá 4 MB. Vui lòng chọn ảnh nhỏ hơn.",
     "invalid_image": "Không đọc được ảnh này. Vui lòng thử ảnh khác.",
     "busy": "Hệ thống đang bận. Vui lòng thử lại sau giây lát.",
     "unavailable": "Tạm thời không thể nhận diện. Vui lòng thử lại sau.",

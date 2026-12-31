@@ -127,7 +127,7 @@
   "recognition": {
     "title": "Search by photo",
     "description": "Upload a photo to search with AI. AI currently supports only species appearing in legal documents and conservation assessments. Species outside the index, including alien species absent from the data, may not be identified correctly. Results are for reference only. Check carefully before confirming an identification.",
-    "choose": "Choose a photo · JPEG, PNG or WebP, up to 10 MB",
+    "choose": "Choose a photo · JPEG, PNG or WebP, up to 4 MB",
     "recognize": "Find species",
     "loading": "Recognizing…",
     "loadingHint": "Comparing your photo with reference species…",
@@ -135,7 +135,7 @@
     "referencePhoto": "Reference photo",
     "empty": "No matches were found in the reference index. Try a clearer photo.",
     "unsupported_image": "Choose a JPEG, PNG or WebP image.",
-    "image_too_large": "The image exceeds 10 MB. Choose a smaller photo.",
+    "image_too_large": "The image exceeds 4 MB. Choose a smaller photo.",
     "invalid_image": "This image could not be read. Try another photo.",
     "busy": "Recognition is busy. Try again in a moment.",
     "unavailable": "Recognition is temporarily unavailable. Please try again shortly.",
