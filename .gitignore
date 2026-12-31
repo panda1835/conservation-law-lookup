@@ -45,3 +45,10 @@ ai-agents
 # Data extraction environment
 .venv-data/
 *.iucn-checkpoint.json
+
+# Local AI inference and experiments
+/ai-recognition/
+/src/scripts/recognition/
+/reports/treeoflife-embeddings/
+.venv-recognition/
+__pycache__/

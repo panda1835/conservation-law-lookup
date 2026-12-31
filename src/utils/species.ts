@@ -35,7 +35,7 @@ export function getSpeciesLawEntries(
   return [...unique.values()];
 }
 
-function formatHarvestRestrictions(
+export function formatHarvestRestrictions(
   harvest: NonNullable<ListingStatus["harvest"]>,
   locale: Language
 ) {

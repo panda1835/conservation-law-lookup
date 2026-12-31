@@ -18,6 +18,9 @@ export function Footer() {
           </a>
         </div>
         <div className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs">
+          <a href={`/${locale}/ai-species`} className="hover:text-foreground transition-colors">
+            {locale === "vi" ? "Các loài được AI nhận diện" : "AI supported species"}
+          </a>
           <a href={`/${locale}/api-docs`} className="hover:text-foreground transition-colors">
             {locale === "vi" ? "Tài liệu API" : "API documentation"}
           </a>

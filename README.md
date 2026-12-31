@@ -213,3 +213,22 @@ curl 'http://localhost:3000/api/v1/species/sp_elephas-maximus'
 Each detail listing includes its `sourceId` and an array of statuses. Join each status’s `categoryId` to the categories for the same source. When a source and a status are both specified, they must match the same listing.
 
 Invalid search parameters return HTTP 400. Unknown species IDs return HTTP 404. Both use a JSON `error` field. Successful species responses can be cached for five minutes in browsers and one hour in shared caches. Source responses are revalidated before reuse.
+
+## Photo recognition on Vercel
+
+Photo recognition uses the external HTTP recognition service. Configure these
+server-side variables in Vercel for **Preview** and **Production**:
+
+- `RECOGNITION_SERVICE_URL`: the required public HTTPS URL of the recognition server.
+- `RECOGNITION_SERVICE_TOKEN`: the shared token from the recognition server's
+  `.env` file. Keep it server-side; do not use a `NEXT_PUBLIC_` prefix.
+
+Local `.env.local` values are not deployed to Vercel. Redeploy the preview after
+setting its environment variables. The Mac recognition server and its tunnel
+must be running. `HF_SPACE_ID` and `HF_TOKEN` are no longer used and can be
+removed from the Vercel project settings.
+
+Uploads are capped at 4 MB to stay below Vercel Functions' 4.5 MB request limit.
+A missing token or upstream HTTP error is recorded in the function logs without
+logging credentials. A 401 from the recognition service means the token is
+missing or does not match the server.

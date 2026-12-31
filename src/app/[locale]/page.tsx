@@ -3,6 +3,7 @@
 import { Suspense, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useTranslations, useLocale } from "next-intl";
+import { PhotoRecognition } from "@/components/recognition/PhotoRecognition";
 import { Footer } from "@/components/home/Footer";
 import { SpeciesControls } from "@/components/species/SpeciesControls";
 import { SpeciesTable } from "@/components/species/SpeciesTable";
@@ -77,6 +78,8 @@ function Lookup() {
 
   return (
     <>
+      <PhotoRecognition />
+
       {/* Controls */}
       <SpeciesControls
         selectedDocuments={selectedDocuments}
