@@ -130,24 +130,25 @@ export function SpeciesImageThumbnail({
           </div>
 
           <div className="rounded-lg absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
-            {currentImage.source && currentImage.source.trim() !== "" ? (
-              <Link
-                href={currentImage.source}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <h3 className="text-white font-semibold text-lg italic mb-2 hover:underline">
-                  {speciesName}
-                </h3>
-              </Link>
-            ) : (
-              <h3 className="text-white font-semibold text-lg italic mb-2">
-                {speciesName}
-              </h3>
-            )}
+            <h3 className="text-white font-semibold text-lg italic mb-2">
+              {speciesName}
+            </h3>
 
             {currentImage.attribute && (
-              <p className="text-gray-300 text-sm">{currentImage.attribute}</p>
+              <p className="text-gray-300 text-sm">
+                {currentImage.source?.trim() ? (
+                  <Link
+                    href={currentImage.source}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline underline-offset-2 hover:text-white"
+                  >
+                    {currentImage.attribute}
+                  </Link>
+                ) : (
+                  currentImage.attribute
+                )}
+              </p>
             )}
             {validImages.length > 1 && (
               <div className="flex items-center justify-center mt-4 space-x-2">

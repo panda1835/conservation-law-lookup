@@ -11,6 +11,8 @@ import {
   type ColumnResizeMode,
 } from "@tanstack/react-table";
 import { Table, TableHeader } from "@/components/ui/table";
+import { Scale } from "lucide-react";
+import { TaxonomicDetailsToggle } from "./TaxonomicDetailsToggle";
 import {
   Card,
   CardContent,
@@ -43,6 +45,7 @@ interface SpeciesTableProps {
   filteredData: ExtendedSpecies[];
   selectedDocuments: string[];
   showTaxonomicDetails: TaxonomicDetails;
+  setShowTaxonomicDetails: React.Dispatch<React.SetStateAction<TaxonomicDetails>>;
   searchTerm: string;
   locale: string;
   t: TranslationFunction;
@@ -53,6 +56,7 @@ export const SpeciesTable = ({
   filteredData,
   selectedDocuments,
   showTaxonomicDetails,
+  setShowTaxonomicDetails,
   searchTerm,
   locale,
   t,
@@ -139,7 +143,10 @@ export const SpeciesTable = ({
       <CardHeader className="shrink-0">
         <div className="flex justify-between items-start">
           <div className="flex-1">
-            <CardTitle>{t("table.title")}</CardTitle>
+            <CardTitle className="flex items-center gap-2 text-lg leading-7">
+              <Scale className="size-5 shrink-0" aria-hidden="true" />
+              {t("table.title")}
+            </CardTitle>
             <CardDescription className="mt-2">
               <p className="text">
                 {t("results.showing")}{" "}
@@ -156,6 +163,13 @@ export const SpeciesTable = ({
                 )}
               </p>
             </CardDescription>
+            <div className="mt-3">
+              <TaxonomicDetailsToggle
+                showTaxonomicDetails={showTaxonomicDetails}
+                setShowTaxonomicDetails={setShowTaxonomicDetails}
+                t={t}
+              />
+            </div>
           </div>
           {/* <Button
             onClick={onExportCSV}

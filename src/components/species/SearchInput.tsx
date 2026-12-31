@@ -2,6 +2,7 @@
 
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { Search } from "lucide-react";
 import type { TranslationFunction } from "@/types/species";
 
 interface SearchInputProps {
@@ -16,7 +17,8 @@ export const SearchInput = ({
   t,
 }: SearchInputProps) => (
   <div className="space-y-2">
-    <Label htmlFor="search" className="text-base font-semibold">
+    <Label htmlFor="search" className="flex items-center gap-2 text-lg font-semibold">
+      <Search className="size-5 shrink-0" aria-hidden="true" />
       {t("controls.searchSpecies")}
     </Label>
     <Input

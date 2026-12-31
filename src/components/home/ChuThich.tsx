@@ -9,7 +9,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { ExternalLink } from "lucide-react";
+import { BookOpen, ExternalLink, ListFilter } from "lucide-react";
 import { getDocumentGroups } from "@/data/legalDocuments";
 
 interface ChuThichProps {
@@ -42,7 +42,10 @@ export default function ChuThich({ selectedDocuments = [] }: ChuThichProps) {
       {showIUCNLegend && (
         <Card className="mt-8">
           <CardHeader>
-            <CardTitle>{t("iucnLegend.title")}</CardTitle>
+            <CardTitle className="flex items-center gap-2 text-lg leading-7">
+              <ListFilter className="size-5 shrink-0" aria-hidden="true" />
+              {t("iucnLegend.title")}
+            </CardTitle>
             <CardDescription>{t("iucnLegend.description")}</CardDescription>
           </CardHeader>
           <CardContent>
@@ -67,9 +70,10 @@ export default function ChuThich({ selectedDocuments = [] }: ChuThichProps) {
         </Card>
       )}
 
-      <Card className="mt-8" role="region" aria-labelledby="reference-documents">
+      <Card className="mt-8 gap-2" role="region" aria-labelledby="reference-documents">
         <CardHeader>
-          <h2 id="reference-documents" className="font-semibold">
+          <h2 id="reference-documents" className="flex items-center gap-2 text-lg font-semibold">
+            <BookOpen className="size-5 shrink-0" aria-hidden="true" />
             {t("legalDocuments.title")}
           </h2>
         </CardHeader>
