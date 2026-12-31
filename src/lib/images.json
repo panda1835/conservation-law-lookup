@@ -1234,7 +1234,8 @@
   "Malayemys subtrijuga": [
     {
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/918387/medium.jpg",
-      "attribute": "(c) Martin Grimm, some rights reserved (CC BY-NC)"
+      "attribute": "(c) Martin Grimm, some rights reserved (CC BY-NC)",
+      "source": "https://www.inaturalist.org/observations/730822"
     }
   ],
   "Mauremys annamensis": [

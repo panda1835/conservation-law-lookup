@@ -113,7 +113,13 @@ export function PhotoRecognition() {
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
             <figure><Image unoptimized width={640} height={480} src={preview} alt={t('yourPhoto')} className="h-64 w-full rounded-lg bg-muted object-contain" /><figcaption className="mt-2 break-words text-xs text-muted-foreground">{t('yourPhoto')}</figcaption></figure>
             <div className="min-w-0 space-y-4">
-              {selected.images.length ? selected.images.map((image) => <figure key={image.url}><Image unoptimized width={640} height={480} src={image.url} alt={selected.scientificName} loading="lazy" className="h-64 w-full rounded-lg bg-muted object-contain" /><figcaption className="mt-2 break-words text-xs text-muted-foreground">{t('referencePhoto')}: {image.attribution}</figcaption></figure>) : <p className="flex h-64 items-center justify-center rounded-lg bg-muted p-4 text-sm text-muted-foreground">{t('noPhoto')}</p>}
+              {selected.images.length ? selected.images.map((image) => <figure key={image.url}><Image unoptimized width={640} height={480} src={image.url} alt={selected.scientificName} loading="lazy" className="h-64 w-full rounded-lg bg-muted object-contain" /><figcaption className="mt-2 break-words text-xs text-muted-foreground">
+                  {t('referencePhoto')}: {image.source?.trim() ? (
+                    <a href={image.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-foreground">
+                      {image.attribution}
+                    </a>
+                  ) : image.attribution}
+                </figcaption></figure>) : <p className="flex h-64 items-center justify-center rounded-lg bg-muted p-4 text-sm text-muted-foreground">{t('noPhoto')}</p>}
             </div>
           </div>
           {selected.laws.length ? <ul className="mt-5 list-disc space-y-4 pl-5">
